@@ -1,0 +1,607 @@
+{
+  "revision": "SG-2026-12-06-v1",
+  "checked_pages": 10,
+  "native_geometry_checked": true,
+  "slot_fit": {
+    "status": "standard starting values; not physically measured",
+    "nominal_slots_released": 0,
+    "groups": {
+      "07_len_origin/3T": {
+        "a3_release/07_len_origin/3T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 8
+        },
+        "a3_release/07_len_origin/3T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 8
+        }
+      },
+      "07_len_origin/5T": {
+        "a3_release/07_len_origin/5T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 8
+        },
+        "a3_release/07_len_origin/5T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 8
+        }
+      },
+      "08_sooplin/3T": {
+        "a3_release/08_sooplin/3T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 12
+        },
+        "a3_release/08_sooplin/3T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 12
+        }
+      },
+      "08_sooplin/5T": {
+        "a3_release/08_sooplin/5T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 12
+        },
+        "a3_release/08_sooplin/5T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 12
+        }
+      },
+      "09_gachon_gil/3T": {
+        "a3_release/09_gachon_gil/3T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 6
+        },
+        "a3_release/09_gachon_gil/3T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 6
+        }
+      },
+      "09_gachon_gil/5T": {
+        "a3_release/09_gachon_gil/5T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 6
+        },
+        "a3_release/09_gachon_gil/5T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 6
+        }
+      },
+      "10_combined/3T": {
+        "a3_release/10_combined/3T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 14
+        },
+        "a3_release/10_combined/3T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 14
+        },
+        "a3_release/10_combined/3T/sheet_02/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 12
+        },
+        "a3_release/10_combined/3T/sheet_02/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 12
+        }
+      },
+      "10_combined/5T": {
+        "a3_release/10_combined/5T/sheet_01/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 14
+        },
+        "a3_release/10_combined/5T/sheet_01/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 14
+        },
+        "a3_release/10_combined/5T/sheet_02/03_CUT_ONLY.pdf": {
+          "nominal": 0,
+          "compensated": 12
+        },
+        "a3_release/10_combined/5T/sheet_02/03_CUT_ONLY.svg": {
+          "nominal": 0,
+          "compensated": 12
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "folder": "a3_release/07_len_origin/3T/sheet_01",
+      "pieces": 7,
+      "contours": 17,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 0.0005661779704732794,
+        "02_MASTER.pdf": 0.0005661779704732794,
+        "02_MASTER.ai": 0.0005661779704732794,
+        "02_MASTER.vectorcraft": 0.0005661779704732794
+      },
+      "png": [
+        {
+          "file": "a3_release/07_len_origin/3T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/07_len_origin/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "cbaa6782c654837087ab45cc3ec46acf84e33f9b9efa25ff4470735f8ca6d29c",
+        "validation.json": "9b091a9ec927409f735135251c1b6f2b699f9f16c88fa56f8c2b2009a941b834",
+        "README.md": "052378eb410cb844405f2413a20cb2b63e8ee556fe0abc9c46f0b7d1d90cee75",
+        "01_PRINT.pdf": "2c904ea0ca273f4d0106d472e56e91ff3f1473acfdeba86d561a68c2abd3738d",
+        "01_PRINT_300ppi.png": "39bbdd70182d382c24cc1f54ffffb2775f02c862ba2663d169ec66b8361f37d9",
+        "03_CUT_ONLY.pdf": "ea6530726027f719721c1da527cea306ba56c5014efc8a95f2e79a0a6427e402",
+        "04_WHITE_INK_MASK.pdf": "37326c57fbb79ebd2a9bc2f678a570bdf123433e8ececdc48e8642ebcb0ea787",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "f710dd5e0c020b99cacaea9849f5dd1947d63fb962ffe4875f64cd9e041bec0c",
+        "02_MASTER.vectorcraft": "e98604bc114dececcbff3c10fde39584cb5ba944c8b8c77d81539221ed40770e",
+        "02_MASTER.pdf": "46cc20cf7d6cecd5d87333e1ee39de2fb8d1cd8b9e34bb275df7d2ac8443096d",
+        "PREVIEW_NOT_FOR_CUT.pdf": "aa75d88d90ddc54508370b75c8bc62ed9e63ce5dffdaeb3d85db2a086e7a4a5d",
+        "preview.png": "b9566107209ee6d2c1c84f6ae806a27cf21c4c7cee3aac2966cc232049d90ed7",
+        "cut_detail.png": "0e62a0de1d5a9c992a9505df74bc4f8cbb7b04f2cf549092b0300ec73212b6c3"
+      }
+    },
+    {
+      "folder": "a3_release/07_len_origin/5T/sheet_01",
+      "pieces": 7,
+      "contours": 17,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 1.3965918248933407e-05,
+        "02_MASTER.pdf": 1.3965918248933407e-05,
+        "02_MASTER.ai": 2.264995033079818e-05,
+        "02_MASTER.vectorcraft": 2.264995033079818e-05
+      },
+      "png": [
+        {
+          "file": "a3_release/07_len_origin/5T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/07_len_origin/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "a6f854aefbeb1d8bcd29da01e91c5769db5d8754fb6bbcaa860491eafff54b7d",
+        "validation.json": "b2f719ef6e71af352e0f44e7631f4f45de8b46adc0cc790f0e282a6db82a563e",
+        "README.md": "052378eb410cb844405f2413a20cb2b63e8ee556fe0abc9c46f0b7d1d90cee75",
+        "01_PRINT.pdf": "8535e58b85234500d3f2129d8a58ad9ed807f354a8d40f5ccd849ad41879121b",
+        "01_PRINT_300ppi.png": "7d8a41cad752d1b84a7e30b6753543d27261c54ca5415fa6c12acfda074b9c4d",
+        "03_CUT_ONLY.pdf": "4690f976d3a99177dff7556f9bcc5352cc2bc709453b2ee696394046c781e531",
+        "04_WHITE_INK_MASK.pdf": "92cf6cfbed3a6aa07e7cc9ca0a9b95ef08efd81b1654350c1a57c0972c831fef",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "ae707672395c1dbef4c7e80776cacb8749f5b4893ef1da65366f14b8e76161f1",
+        "02_MASTER.vectorcraft": "e78bbd6ea3edc74445f68cbb3e9102cf1f8efe84a47acb38032af224a92ce6e5",
+        "02_MASTER.pdf": "545dc016811c77e54b259ea457c238eade3a4c2cac7cc12476f1ecea2a1f37f1",
+        "PREVIEW_NOT_FOR_CUT.pdf": "afdb318e8a27614b8f690ad14da3dccdf3758429e47c1efb34b87ba0b381718a",
+        "preview.png": "a5a8ab7c5a016f4c27108300578ee238055f54ae7b3b5fb29f51e01976c502a3",
+        "cut_detail.png": "eb84125a49fed595d7e5e28656d6d9558fb9aa24a9faa0747a092efbf908c71d"
+      }
+    },
+    {
+      "folder": "a3_release/08_sooplin/3T/sheet_01",
+      "pieces": 12,
+      "contours": 24,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 1.7381220476167778e-05,
+        "02_MASTER.pdf": 1.7381220476167778e-05,
+        "02_MASTER.ai": 2.5996831997098735e-05,
+        "02_MASTER.vectorcraft": 2.5996831997098735e-05
+      },
+      "png": [
+        {
+          "file": "a3_release/08_sooplin/3T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/08_sooplin/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "b0f4b0ca3f5b86312df15ed3f4e146531340a60b22277bd707e86af0abe5c6db",
+        "validation.json": "3e4365aa18809fb840fcf666ee55b772c8c548fab70a580eef92d59c8276d073",
+        "README.md": "4758810109dce95483627bebbd7aac2973f2f84a118368c27fef3c2739e5a433",
+        "01_PRINT.pdf": "b48a9e19762a2dd268cc838132cd8339137763bea19c869bf09390acabf5c297",
+        "01_PRINT_300ppi.png": "54cd4a47c32ebefa53b0fce39e415c82031a8ca60d86ed9ea00f64887fd99a0f",
+        "03_CUT_ONLY.pdf": "a563483376be7bf3b2a11e254411da2f23767e7613fc7481e619979c659bfd0b",
+        "04_WHITE_INK_MASK.pdf": "21da6f03a1243eb86fa9f7e7d5b740df0c12d59ae64948ca90fb73f547ac8bc2",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "4c56e436b653b35ebd8698968b009cb7e6e362394c55e93d073ee371c892c9dd",
+        "02_MASTER.vectorcraft": "81bd020aa6a18425873acc466165ca5528932843f2d606d7281f3d260cc9712b",
+        "02_MASTER.pdf": "e918c43d8ed010f7d73b01df8c19a7986c4227fd8a55beb2b2deecab4a6829dc",
+        "PREVIEW_NOT_FOR_CUT.pdf": "1567309ce25eafdb27f9a1af9df698660eb9392a0d69baff6fa65ca838be20a7",
+        "preview.png": "fc1683adbc56174900506445a934c909e2b3f0101f2e85054d15b67db721e2af",
+        "cut_detail.png": "39eccb12d1bf4151d8455ad63d52cb83325aa5b365fa476fc699624b29cb6d77"
+      }
+    },
+    {
+      "folder": "a3_release/08_sooplin/5T/sheet_01",
+      "pieces": 12,
+      "contours": 24,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 0.0005943444125721282,
+        "02_MASTER.pdf": 0.0005943444125721282,
+        "02_MASTER.ai": 0.0005955307874645929,
+        "02_MASTER.vectorcraft": 0.0005955307874645929
+      },
+      "png": [
+        {
+          "file": "a3_release/08_sooplin/5T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/08_sooplin/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "2b192977891c7af86e8e3eaea3fcb6b3b06dc49378ee4525d6fecaffa76f59b6",
+        "validation.json": "0abb45eb926df6b8f5aa03d6c8c21773c7824a9afe0b1b7049b73484eb99deda",
+        "README.md": "4758810109dce95483627bebbd7aac2973f2f84a118368c27fef3c2739e5a433",
+        "01_PRINT.pdf": "a9eb83296d4b7644ba4ea9073cfcb5e72dca57e7a3e3ece04f00b2ae5b5fd3d3",
+        "01_PRINT_300ppi.png": "56afe54aa3480d465171fe07e587bf35f82cd636f265e66dd159fdd9f347a8b5",
+        "03_CUT_ONLY.pdf": "a4e59ff247be7a46ea9cecf0b24e6e3c3900ad1934b379da7705f1c5e2510f8f",
+        "04_WHITE_INK_MASK.pdf": "6cc26369895d2da26795f130de8fd44a143262c64312ef069d7d8e328dbc145f",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "439e1883df629b64dae83f165f313d428e6d25d1683970e30ec5246236a9b15a",
+        "02_MASTER.vectorcraft": "46a27e2f2c472d1ecb65fd9e02e7474f640d37c7c7744c75308b4927d32d2e90",
+        "02_MASTER.pdf": "a47f3c1a6a851eb0c48aacccce613dcbfcaaea0b872c4936fcc981ffb4a20f25",
+        "PREVIEW_NOT_FOR_CUT.pdf": "d1ff1c9a6eea59882dd5bbb6c2f051c29e076e4d06d81e77abd5129fd5639d95",
+        "preview.png": "4f6b1e75dc98f969c73948eacee51a957d6e2d479a7f476acce3c844b3ff019b",
+        "cut_detail.png": "bbfaf7522ad3d245ded1f9faad4bf78658097019ce493ef8e9d46e76b650145b"
+      }
+    },
+    {
+      "folder": "a3_release/09_gachon_gil/3T/sheet_01",
+      "pieces": 5,
+      "contours": 12,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 1.7203725413103977e-05,
+        "02_MASTER.pdf": 1.7203725413103977e-05,
+        "02_MASTER.ai": 2.4626471365221833e-05,
+        "02_MASTER.vectorcraft": 2.4626471365221833e-05
+      },
+      "png": [
+        {
+          "file": "a3_release/09_gachon_gil/3T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/09_gachon_gil/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "641790ec30e0de07bd02a9520b494d361303fc9475916f834c85f21b9a9d5f96",
+        "validation.json": "170682b7f0ca5e5272143deabe41c358f8b6fea8ee63b7edec235ee653874481",
+        "README.md": "bbdd5f8ab9422a041121b6bb4073f233ed118ab0a9ee8e7554fef67f249e93be",
+        "01_PRINT.pdf": "00395b6c84c89139197663d9892b85c6ad71bfb1cf162f18a01938733ca3e6b2",
+        "01_PRINT_300ppi.png": "69dc87a1c66b1102770dddda930196841214a322b661dcf90fa955c56f2be900",
+        "03_CUT_ONLY.pdf": "e48d23f0f17314332e1eb9c52d827df0a643e22dac6f405be5cb3fb509b38705",
+        "04_WHITE_INK_MASK.pdf": "7d5cb9221dfe5b6238d27e03d71b4f795d1e13db242b3508ff0a9ff9819d22bb",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "c85f87c542c26286b47e7e8324db60b006f2018f5acc23eef8fd3c302b704905",
+        "02_MASTER.vectorcraft": "db4401167132d34ef8c61291e24853d894d2c26a7d138dc76f0263ab82b7cf47",
+        "02_MASTER.pdf": "7a7ebade964eb9fb936fd10142efc76e15a09ae471b144df2687cf1af3f8ce8e",
+        "PREVIEW_NOT_FOR_CUT.pdf": "e365d977528f322506ec98d80184d7aa7037ba9df8a3ed8db53495e1268f2421",
+        "preview.png": "c3d38c4238bff7282c510ad0f692da58e39ea05973cdc96202c2ee3cc9441ec7",
+        "cut_detail.png": "9780c92e9e0b8f7c8f7e6c75a646a428f49a13e6274dd637b5bbde2b312000c6"
+      }
+    },
+    {
+      "folder": "a3_release/09_gachon_gil/5T/sheet_01",
+      "pieces": 5,
+      "contours": 12,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 1.661097424407225e-05,
+        "02_MASTER.pdf": 1.661097424407225e-05,
+        "02_MASTER.ai": 2.4626471365221833e-05,
+        "02_MASTER.vectorcraft": 2.4626471365221833e-05
+      },
+      "png": [
+        {
+          "file": "a3_release/09_gachon_gil/5T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/09_gachon_gil/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "8cd32b675a2da75994d2b0663dfce6e0321e750096146ede2e0c04382600e8ac",
+        "validation.json": "eb18f26d5ff9e714b00feb9db4f8284504c15ebb97db1f4894a8a8f8e9d6f206",
+        "README.md": "bbdd5f8ab9422a041121b6bb4073f233ed118ab0a9ee8e7554fef67f249e93be",
+        "01_PRINT.pdf": "d35df4ce1fd0f770b47476f7deecfd8a41107b143d05b655e5fc45aecc2b3336",
+        "01_PRINT_300ppi.png": "efd137e82049a1e2586ad51b4d965e57c6bd972b01573b2d0632e6487560d840",
+        "03_CUT_ONLY.pdf": "6474727f590ba1e53f9eb82b17751da02640b387f470c4cefc89ea96046ca4d5",
+        "04_WHITE_INK_MASK.pdf": "8b30da5dc8c79cb1cf39b912f650e946c35b2dd2606837b6204da3b899a6a4d0",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "fde55e833893784a9b9c5b1156a931841807d863de476d8bf43d39383defc85d",
+        "02_MASTER.vectorcraft": "60edbff6b6beb0a5b3c12414836f01fcddf5b675869b290f572bed10d42ca358",
+        "02_MASTER.pdf": "031919e3aa8d59a4832e99f6ff41bae071d898ddc98f503b7af1accd6f54a3ef",
+        "PREVIEW_NOT_FOR_CUT.pdf": "21c28d54d366b80aec376c2ca2d51f34a2e0f2ddb241b96edf3ec63b145bcc6a",
+        "preview.png": "382d05752e5eaa362f6f961e453f17df233d14bb44815d4747bbac23b2f55e22",
+        "cut_detail.png": "fe55fc8bb5033d76745f6790d127595bbaad31259e11500d337b55e2d7b05cab"
+      }
+    },
+    {
+      "folder": "a3_release/10_combined/3T/sheet_01",
+      "pieces": 12,
+      "contours": 28,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 2.3327212559667894e-05,
+        "02_MASTER.pdf": 2.3327212559667894e-05,
+        "02_MASTER.ai": 2.517636821514909e-05,
+        "02_MASTER.vectorcraft": 2.517636821514909e-05
+      },
+      "png": [
+        {
+          "file": "a3_release/10_combined/3T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/10_combined/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "0b408406b9a214025708b7330c0cf5bfdd8747049d544f24c051d7f225aac0cb",
+        "validation.json": "1e92de416ef2f6a00a136876c2f018b240f82d0f4688a08e2e4cb79a372707b8",
+        "README.md": "25aafe61ddb2d695d0eba9fc8d0e012f09c35d6aea113ca8aa3e5005c19a4a41",
+        "01_PRINT.pdf": "8143d91fe7120ea9ac293d0f373f4a97ff4883750af3e69358a8fe7d6f205c92",
+        "01_PRINT_300ppi.png": "7b21e4a9cabc380f9c5350f375d6fd8a4b7ebf27b236bdd9ad8653453d3a4d2a",
+        "03_CUT_ONLY.pdf": "08b08fdb9fd17dce24479689a7eb435a5863f31fbf984609db01cac19e4c1e77",
+        "04_WHITE_INK_MASK.pdf": "88b16a4f86784d547d515cb85ef985555c0ee608d4c20d47707e246a917c5041",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "9e9f7c469aaafb5b7c341d26113efef2ffcdbc1dc569bae1bd8fa1adeb678996",
+        "02_MASTER.vectorcraft": "64b3d3ea7f1330d045228dbbf4777520ddcef80f7376b2e24ee25b8600aaa4c3",
+        "02_MASTER.pdf": "9ad09b4fc25ed43cfba8aaac2026fc54762f8576bcd67219ac5cc05b8735db92",
+        "PREVIEW_NOT_FOR_CUT.pdf": "576ddc72593a922b9b77b4359ff04f6fdd9024140ae95fd07a585c94c283505f",
+        "preview.png": "6b7b0fef9e47fc4af5205b87adaa57ce319bcd796deaf175bf8b8b4918aaca4d",
+        "cut_detail.png": "dafd7ba909ae4f40f484aa5f5c4184dc3b73c0de254f820b0e44e000049ccc0d"
+      }
+    },
+    {
+      "folder": "a3_release/10_combined/3T/sheet_02",
+      "pieces": 12,
+      "contours": 25,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 0.0006596052147977119,
+        "02_MASTER.pdf": 0.0006596052147977119,
+        "02_MASTER.ai": 0.0006569894937757094,
+        "02_MASTER.vectorcraft": 0.0006569894937757094
+      },
+      "png": [
+        {
+          "file": "a3_release/10_combined/3T/sheet_02/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/10_combined/3T/sheet_02/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "d1094c0b0f543ac78a069558d01b817882e99329600a013be0474d2ef16afbe5",
+        "validation.json": "b71d327cc0c5c5f579b4c1e0e6a1c2c23ca84699c1dc1075de0f05762f623839",
+        "README.md": "205e566ef048a03847a7731ce582432f42b69837e1797362fc8733ca14a143ac",
+        "01_PRINT.pdf": "1f9d6f0dbf5ae99ba03a947928c891cfabddb7b40bae5d15b2b6abcae1555e25",
+        "01_PRINT_300ppi.png": "493af101099775ff57e060f3fbf6c00927f75e99745f55306d133a946c8367c8",
+        "03_CUT_ONLY.pdf": "114c3df1f55bce5e1a77c001e5b789c341388a8aed3eb61ebdc1112474664cef",
+        "04_WHITE_INK_MASK.pdf": "9ed689f0a40088bd774a93b029165ae33784d77efeef1449e1352e20eeb931e1",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "c4b607a978db55578212445d4680854adfffe8f9f68d2e82e5a18b06b37bf769",
+        "02_MASTER.vectorcraft": "3a8267f30f1d072c579da583a87d6b6114153dddfb09a3d658a2d816cdba7001",
+        "02_MASTER.pdf": "fc48092cbf2d2fed1ab742374c1a78ab3001ba6972fe05a8474f59480874e3b3",
+        "PREVIEW_NOT_FOR_CUT.pdf": "cbfe12966172a3ff6c02b9758b6da989070ba981cd55dabf4650bb8ccf116016",
+        "preview.png": "12f9acd3c808a874b7b3cb9600c95c13cb41507307dc922330a6886aaf238dcf",
+        "cut_detail.png": "115c7142a84fc29b27daee495476c4fe0924c2348ca68f9cb9d1d21407c9a2c9"
+      }
+    },
+    {
+      "folder": "a3_release/10_combined/5T/sheet_01",
+      "pieces": 11,
+      "contours": 27,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 0.0007420986900279243,
+        "02_MASTER.pdf": 0.0007420986900279243,
+        "02_MASTER.ai": 0.0007420986900279243,
+        "02_MASTER.vectorcraft": 0.0007420986900279243
+      },
+      "png": [
+        {
+          "file": "a3_release/10_combined/5T/sheet_01/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/10_combined/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "6ebef6c8afaee35ffee713fac82268bc8b291b1684761975693657c1948c00f6",
+        "validation.json": "a617f1b87dbdc5c13e87b5d56840fc4d936a707f23f6be386648d0354835c3e7",
+        "README.md": "e6de755fad64d0cb171377b35dda18ffdfd7021e24c673fb4587121cb2e23644",
+        "01_PRINT.pdf": "c082918dc6a5ea411fee716d9a1f133b7e5db17e1c68fcf7e32c3e14c617c384",
+        "01_PRINT_300ppi.png": "a35edcb5d5da9a845116d9e79462532727b82e04fcd9894350d81205f405c7c3",
+        "03_CUT_ONLY.pdf": "127c551f17d35944fdca4fd8dbbd7c2493c292aecc3efbfbad0390456a101114",
+        "04_WHITE_INK_MASK.pdf": "90bc7dacda63f258612dffd591c69648f6269485f780be7226e8318a092afc15",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "2cb0e519976321cb0a3998fb883a71973cd12236156fe4c7608892c573ef9dd6",
+        "02_MASTER.vectorcraft": "3620ec4e764e6f64b8765c6062cd03e18a39c4e88cf9677b66ad9fb4341d2649",
+        "02_MASTER.pdf": "c431ea313ad717a8213db1193a681d994cee88b7202c48c596ed1ea02097d0c2",
+        "PREVIEW_NOT_FOR_CUT.pdf": "2c007e9e091962eed54993f57905fc3a5c20b5ea22e3d71e5b64c82227acb496",
+        "preview.png": "81db6a91550a49701d3be3ea22bfbd7d1c7934cf311bf47729a91db559029aeb",
+        "cut_detail.png": "eb84125a49fed595d7e5e28656d6d9558fb9aa24a9faa0747a092efbf908c71d"
+      }
+    },
+    {
+      "folder": "a3_release/10_combined/5T/sheet_02",
+      "pieces": 13,
+      "contours": 26,
+      "max_export_deviation_mm": {
+        "03_CUT_ONLY.pdf": 2.3131179660392313e-05,
+        "02_MASTER.pdf": 2.3131179660392313e-05,
+        "02_MASTER.ai": 2.6796177418493134e-05,
+        "02_MASTER.vectorcraft": 2.6796177418493134e-05
+      },
+      "png": [
+        {
+          "file": "a3_release/10_combined/5T/sheet_02/01_PRINT_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        },
+        {
+          "file": "a3_release/10_combined/5T/sheet_02/04_WHITE_INK_MASK_300ppi.png",
+          "pixels": [
+            4961,
+            3508
+          ]
+        }
+      ],
+      "sha256": {
+        "03_CUT_ONLY.svg": "b46f97cafd0c85f14e5a7fd85601fbc371c759b5d02bd082978f92c3b64d6bf6",
+        "validation.json": "299da371da452bda33f789051d2b45affc1c35222d261f482258890aa6faf54b",
+        "README.md": "78cde5707aee51c915da9840d5fe5df2ab7c7e8f444910ca3e0839e694adb2e5",
+        "01_PRINT.pdf": "af18fd19cb84b1a8bb44f6da4e20caac93856fcc7b2df1e816ce790670265a1f",
+        "01_PRINT_300ppi.png": "34bc37fda71b1430cc92f3d6780f479235b19d84d2138a956cf0cdf42da58001",
+        "03_CUT_ONLY.pdf": "78bfd9bfbcb17e8adbb95f94659f72af81a5e0671dad32127a389e00abd52ced",
+        "04_WHITE_INK_MASK.pdf": "3455a33d46143b77fdac267d4c8524f0b2d74647dbd6361eb7562aa8171d4e45",
+        "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+        "02_MASTER.ai": "793579bf190afcab369ebc64c9b5025ceea9808c7bf2bbc9fd6779f55415bd42",
+        "02_MASTER.vectorcraft": "7badcff29abf86c5853279d4b445cf9d934eb28f94a664c3685c0ea0316c4c45",
+        "02_MASTER.pdf": "5e32dd646b24aba8dd37259b964e21961bb8707df9e1bfab1669814065067b46",
+        "PREVIEW_NOT_FOR_CUT.pdf": "3bd28a823f135a4d032c788821eca5663be2c9c4c7e7453e885a2373a49990de",
+        "preview.png": "d99c459d9df9d90f35866dafd6aff9f955d635306a8fb4f36f910d749e6bf08c",
+        "cut_detail.png": "88aee1a29991f0c691461b2d8e63072b078dcfd064d83c7a701da21d70fcdbe4"
+      }
+    }
+  ],
+  "packages": [
+    {
+      "file": "a3_release/07_len_origin_3T_A3.zip",
+      "bytes": 13338963,
+      "sha256": "14d87e35bcd520d01be2f7ed95b42c1fa5a8749e85cb3eb9cac39eec469cc925"
+    },
+    {
+      "file": "a3_release/07_len_origin_5T_A3.zip",
+      "bytes": 13284199,
+      "sha256": "680ca78e4a1a60df6383a00ec6f4f1595a6a27d2c11d0280f28eb0bf4c189874"
+    },
+    {
+      "file": "a3_release/08_sooplin_3T_A3.zip",
+      "bytes": 13449357,
+      "sha256": "42f8d901a3c21d5e2bfa7b031f2f2f431e44935936e2c7e22dbda1977627858a"
+    },
+    {
+      "file": "a3_release/08_sooplin_5T_A3.zip",
+      "bytes": 12960357,
+      "sha256": "62b62433955be4f86972d3ebf7c9437f87132ec9e54da0e8c484767fe2f47005"
+    },
+    {
+      "file": "a3_release/09_gachon_gil_3T_A3.zip",
+      "bytes": 1857841,
+      "sha256": "d4aa65ad563e14ec0c43467278884938e5ddc62dec26980a27178469f3f859fd"
+    },
+    {
+      "file": "a3_release/09_gachon_gil_5T_A3.zip",
+      "bytes": 1855561,
+      "sha256": "105d795c0addaf9b34f13dd18f612e5f8074ccf18264c5052b146adc786128a2"
+    },
+    {
+      "file": "a3_release/10_combined_3T_A3.zip",
+      "bytes": 28659473,
+      "sha256": "9de59eb36a357a491a82828e7c9dd307c95c6117e361b033564fce6947b1ca7a"
+    },
+    {
+      "file": "a3_release/10_combined_5T_A3.zip",
+      "bytes": 28739653,
+      "sha256": "1d7e68529013c47efd75f4a8df364f19bb8ab63c39cd2df9dfd33b8244bb3ab4"
+    }
+  ],
+  "errors": [],
+  "selected_thickness": "3T",
+  "combined_minimum_sheet_proof": {
+    "3T": {
+      "net_material_area_mm2": 161611.90300969165,
+      "single_A3_area_mm2": 124740,
+      "area_lower_bound_sheets": 2,
+      "feasible_sheets": 2,
+      "optimal_sheet_count_proven": true
+    },
+    "5T": {
+      "net_material_area_mm2": 161637.2433239941,
+      "single_A3_area_mm2": 124740,
+      "area_lower_bound_sheets": 2,
+      "feasible_sheets": 2,
+      "optimal_sheet_count_proven": true
+    }
+  },
+  "source_artwork_scale": 1,
+  "physical_cut_test": false,
+  "test_pieces_included": false,
+  "limitations": [
+    "Software checks do not validate physical kerf, material thickness or printer registration.",
+    "Kerf compensation values are standard starting values, not physically measured.",
+    "Native editing state is in .vectorcraft. Compact .ai retains PDF-compatible vector layers."
+  ]
+}

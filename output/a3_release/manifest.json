@@ -1,0 +1,78 @@
+{
+  "canvas_mm": [
+    420,
+    297
+  ],
+  "groups": {
+    "07_len_origin/3T": [
+      {
+        "folder": "a3_release/07_len_origin/3T/sheet_01",
+        "pieces": 7,
+        "contours": 17
+      }
+    ],
+    "07_len_origin/5T": [
+      {
+        "folder": "a3_release/07_len_origin/5T/sheet_01",
+        "pieces": 7,
+        "contours": 17
+      }
+    ],
+    "08_sooplin/3T": [
+      {
+        "folder": "a3_release/08_sooplin/3T/sheet_01",
+        "pieces": 12,
+        "contours": 24
+      }
+    ],
+    "08_sooplin/5T": [
+      {
+        "folder": "a3_release/08_sooplin/5T/sheet_01",
+        "pieces": 12,
+        "contours": 24
+      }
+    ],
+    "09_gachon_gil/3T": [
+      {
+        "folder": "a3_release/09_gachon_gil/3T/sheet_01",
+        "pieces": 5,
+        "contours": 12
+      }
+    ],
+    "09_gachon_gil/5T": [
+      {
+        "folder": "a3_release/09_gachon_gil/5T/sheet_01",
+        "pieces": 5,
+        "contours": 12
+      }
+    ],
+    "10_combined/3T": [
+      {
+        "folder": "a3_release/10_combined/3T/sheet_01",
+        "pieces": 12,
+        "contours": 28
+      },
+      {
+        "folder": "a3_release/10_combined/3T/sheet_02",
+        "pieces": 12,
+        "contours": 25
+      }
+    ],
+    "10_combined/5T": [
+      {
+        "folder": "a3_release/10_combined/5T/sheet_01",
+        "pieces": 11,
+        "contours": 27
+      },
+      {
+        "folder": "a3_release/10_combined/5T/sheet_02",
+        "pieces": 13,
+        "contours": 26
+      }
+    ]
+  },
+  "physical_cut_test": false,
+  "revision": "SG-2026-12-06-v1",
+  "test_pieces_included": false,
+  "selected_thickness": "3T"
+}
