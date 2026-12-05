@@ -1,0 +1,51 @@
+{
+  "product": "Gachon-gil Diorama V1",
+  "source_pack": "assets/gachon-gil",
+  "concept": "00_source_screenshot.jpg",
+  "output_dir": "gachon_gil_diorama_v1",
+  "mm_per_png_pixel": 0.085,
+  "board_mm": [340, 280],
+  "base_mm": [180, 58],
+  "base_corner_radius_mm": 6,
+  "base_board_xy_mm": [10, 168],
+  "presets": [
+    {"name": "3T", "part_thickness_mm": 3, "base_thickness_mm": 3, "slot_width_mm": 3},
+    {"name": "5T", "part_thickness_mm": 5, "base_thickness_mm": 5, "slot_width_mm": 5,
+     "board_xy_shift_mm": {"base": [0, 2.5], "character": [0, 2.5], "platform": [0, 2.5]}}
+  ],
+  "clear_border_mm": 1.0,
+  "contour_sigma_px": 5.5,
+  "tab_width_mm": 18,
+  "tab_bottom_clearance_mm": 0.4,
+  "slot_length_mm": 18.8,
+  "slot_corner_radius_mm": 0.35,
+  "load_path_floor_mm": 12,
+  "min_feature_mm": 2.5,
+  "same_row_clearance_mm": 2,
+  "depth_air_mm": 0.4,
+  "pieces": [
+    {
+      "id": "backdrop", "file": "04_backdrop.png", "source_px": [2000, 1730],
+      "scene_x_mm": 5, "art_top_mm": 148.2, "row_mm": 47, "tabs_scene_x_mm": [47, 133],
+      "support_top_mm": 7, "support_width_mm": 24, "board_xy_mm": [10, 10],
+      "silhouette_close_mm": 2.5
+    },
+    {
+      "id": "book", "file": "02_book.png", "source_px": [1500, 790],
+      "scene_x_mm": 25, "art_top_mm": 147.5, "row_mm": 35, "tabs_scene_x_mm": [85],
+      "support_top_mm": 107, "support_width_mm": 40, "board_xy_mm": [193, 10],
+      "stem_fillet_radius_mm": 4.5, "stem_opening_mm": [14, 50],
+      "stem_min_leg_mm": 12
+    },
+    {
+      "id": "character", "file": "01_character.png", "source_px": [600, 850],
+      "scene_x_mm": 62, "art_top_mm": 93.9, "row_mm": 23, "tabs_scene_x_mm": [86],
+      "support_top_mm": 27, "support_width_mm": 18, "board_xy_mm": [212, 168]
+    },
+    {
+      "id": "platform", "file": "03_platform.png", "source_px": [1990, 250],
+      "scene_x_mm": 5.5, "art_top_mm": 22.4, "row_mm": 11, "tabs_scene_x_mm": [44, 136],
+      "support_top_mm": 5, "support_width_mm": 24, "board_xy_mm": [10, 234]
+    }
+  ]
+}

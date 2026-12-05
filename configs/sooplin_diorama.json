@@ -1,0 +1,261 @@
+{
+ "revision": 3,
+ "product": "Sooplin Diorama V2",
+ "output_dir": "sooplin_diorama_v2",
+ "deprecated_assets": [
+  {
+   "file": "07_bench.png",
+   "deprecated": "2026-11-30 owner decision: '벤치 에셋 deprecated' (bench asset deprecated)",
+   "note": "The bench piece is out of the design from V2 on; the PNG stays in assets/Sooplin/ but no build uses it."
+  }
+ ],
+ "concept_title": "별빛 창가의 수프린 (Sooplin at the starlit window)",
+ "character": {
+  "name": "수프린 (Sup Rin)",
+  "world": "Sooplin"
+ },
+ "source_pack": "assets/Sooplin",
+ "concept_art": "15_diorama_concept_art.png",
+ "revision_note": "V2: the bench piece is out of the design (owner iteration, see the tail of this note) and every other piece keeps its V1a placement; the layout follows the supplied concept art (15_diorama_concept_art.png, left = assembled render, right = labelled parts sheet): the arched window as the back panel upper centre-right, the large cherry tree on the left and the smaller one on the right (its trunk right of the window), the street lamp at the left in front of the left tree, Sup Rin holding the pink cat front-centre with the heart-effect frame standing in front of her upper body, the books and flower parts along the front edge left and right of centre, and the long ribbon with the bow emblem across the front centre of the base. The base art's five outlined rectangles suggest its own simpler five-slot map (a centred window on the back pair, two trees on the mid pair, the character front-centre); the concept layers a heart AND a ribbon in front of the character, which physically needs a deeper row ladder at 5T, so the rectangles stay as printed decoration and the twelve real slots are cut at the concept-driven positions (see drawn_slot_rectangles in the validation report). V2 is the V1a layout minus the bench: the owner deprecated the bench asset on 2026-11-30 ('벤치 에셋 deprecated' - see deprecated_assets), so the bench piece and its base slot are gone and every other piece keeps its V1a position (V1a and V1b differed only in the bench position). Config revision 3 (2026-11-30): Sup Rin's stand is doubled per the owner's stability request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자') - a 36 mm tab in a 36.8 mm slot under her seat (44 mm plinth foot) at the same centre (scene x 141) and row 36, nearly the base art's own drawn front-centre rectangle (x 126.1-159.4); every other piece, tab and slot keeps its V2 dimensions.",
+ "board_mm": [
+  340,
+  420
+ ],
+ "clear_border_mm": 1.0,
+ "contour_sigma_px": 2.5,
+ "tab_width_mm": 18,
+ "tab_bottom_clearance_mm": 0.4,
+ "slot_length_mm": 18.8,
+ "slot_corner_radius_mm": 0.35,
+ "load_path_floor_mm": 12.0,
+ "min_feature_mm": 2.5,
+ "base_art_width_mm": 275.0,
+ "base_rim_mm": 1.0,
+ "base_slot_ink_clearance_mm": 1.5,
+ "depth_air_mm": 0.4,
+ "same_row_clearance_mm": 2.0,
+ "finished_size_note": "Reported from the real cut polygons in validation_report.json (base plate cut bounds + the tallest standing cut + base thickness).",
+ "pieces": [
+  {
+   "id": "window",
+   "file": "02_window_background.png",
+   "art_height_mm": 95.0,
+   "tab_x_mm": 50.55,
+   "mounts_mm": [
+    [
+     174.0,
+     62.0
+    ],
+    [
+     226.0,
+     62.0
+    ]
+   ],
+   "board_xy_mm": [
+    10,
+    290
+   ],
+   "note": "Back panel: the arched window with the night city and star, upper centre-right per the concept. Deepest row 62, two 18 mm tabs under its lower sides (scene x 174/226) so the wide plate stands stable. Shifted right of the scene centre so its golden star (scene x ~191-212) clears Sup Rin's hair silhouette and stays visible."
+  },
+  {
+   "id": "tree_left",
+   "file": "04_tree_left.png",
+   "art_height_mm": 76.0,
+   "tab_x_mm": 64.4,
+   "mounts_mm": [
+    [
+     66.0,
+     51.0
+    ]
+   ],
+   "board_xy_mm": [
+    10,
+    200
+   ],
+   "note": "The large cherry tree on the left ('배경 파츠 (수목)'), behind and beside the window's left side, in front of it on row 51. Trunk tab at scene x 66, canopy spanning ~1-135."
+  },
+  {
+   "id": "tree_right",
+   "file": "05_tree_right.png",
+   "art_height_mm": 62.0,
+   "tab_x_mm": 50.5,
+   "mounts_mm": [
+    [
+     225.0,
+     51.0
+    ]
+   ],
+   "board_xy_mm": [
+    155,
+    200
+   ],
+   "note": "The smaller cherry tree on the right, its trunk (scene x 225) at the window's right side, sharing row 51 with tree_left (38 mm of standing-cut air between them)."
+  },
+  {
+   "id": "lamp",
+   "file": "06_lamp.png",
+   "art_height_mm": 72.0,
+   "tab_x_mm": 10.5,
+   "mounts_mm": [
+    [
+     52.0,
+     40.0
+    ]
+   ],
+   "board_xy_mm": [
+    258,
+    100
+   ],
+   "note": "The street lamp ('가로등') on the left, row 40, in front of tree_left's canopy. Its tab sits under the pedestal (left-of-centre in the art), so the lantern and hook spread up-right into the tree."
+  },
+  {
+   "id": "character",
+   "file": "01_sup_rin.png",
+   "art_height_mm": 88.0,
+   "tab_x_mm": 60.7,
+   "tab_width_mm": 36.0,
+   "mounts_mm": [
+    [
+     141.0,
+     36.0
+    ]
+   ],
+   "board_xy_mm": [
+    10,
+    98
+   ],
+   "note": "Sup Rin ('캐릭터 (전면)'), the hero holding the pink cat, front-centre at the drawn front-centre rectangle's x axis (scene x 141), row 36. The tab sits under her seat centre. Whole figure, no crop. 2026-11-30 owner request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자'): the stand under her seat is doubled - a 36 mm tab in a 36.8 mm slot (44 mm plinth foot), same centre and row, so the tall figure does not wobble."
+  },
+  {
+   "id": "heart",
+   "file": "03_heart_effect.png",
+   "art_height_mm": 76.0,
+   "tab_x_mm": 47.3,
+   "mounts_mm": [
+    [
+     137.0,
+     24.5
+    ]
+   ],
+   "board_xy_mm": [
+    150,
+    100
+   ],
+   "plinth_rise_mm": 8,
+   "note": "The heart effect ('하트 이펙트') standing in FRONT of her upper body and reaching hand, row 24.5. A hollow frame: the rainbow border is printed, the big inner heart stays CLEAR acrylic (no cut-out opening), so Sup Rin shows through the middle. The tab under the heart's lower point gets the 8 mm plinth bridge so the point's load path meets the 12 mm floor."
+  },
+  {
+   "id": "flower_cluster",
+   "file": "09_flower_cluster.png",
+   "art_height_mm": 20.0,
+   "tab_x_mm": 21.3,
+   "mounts_mm": [
+    [
+     84.0,
+     30.0
+    ]
+   ],
+   "board_xy_mm": [
+    263,
+    240
+   ],
+   "note": "The left flower bed ('화단'): low blue/purple mound, row 30, left of centre in front of her skirt."
+  },
+  {
+   "id": "flower_left",
+   "file": "10_flower_left.png",
+   "art_height_mm": 16.0,
+   "tab_x_mm": 8.5,
+   "mounts_mm": [
+    [
+     68.0,
+     19.0
+    ]
+   ],
+   "board_xy_mm": [
+    305,
+    100
+   ],
+   "plinth_rise_mm": 0,
+   "note": "Single small flower, front edge left of centre (scene x 68), front-most row 19. Round silhouette: no plinth bridge (its 26 mm band would poke out sideways); the bud guard raises a slim 12.25 mm clear pad instead."
+  },
+  {
+   "id": "flower_right",
+   "file": "11_flower_right.png",
+   "art_height_mm": 16.0,
+   "tab_x_mm": 8.5,
+   "mounts_mm": [
+    [
+     213.0,
+     19.0
+    ]
+   ],
+   "board_xy_mm": [
+    305,
+    130
+   ],
+   "plinth_rise_mm": 0,
+   "note": "Single small flower, front edge right of centre (scene x 213), front-most row 19."
+  },
+  {
+   "id": "books",
+   "file": "08_books_butterfly.png",
+   "art_height_mm": 26.0,
+   "tab_x_mm": 15.1,
+   "mounts_mm": [
+    [
+     36.0,
+     19.0
+    ]
+   ],
+   "board_xy_mm": [
+    263,
+    200
+   ],
+   "note": "The book stack with the butterfly ('소품 (책)') at the front-left edge (scene x 36), front-most row 19, left of the lamp's pedestal."
+  },
+  {
+   "id": "ribbon",
+   "file": "14_ribbon_long.png",
+   "art_height_mm": 24.0,
+   "tab_x_mm": 75.8,
+   "mounts_mm": [
+    [
+     160.0,
+     19.0
+    ]
+   ],
+   "board_xy_mm": [
+    125,
+    290
+   ],
+   "plinth_rise_mm": 8,
+   "overlays": [
+    {
+     "file": "12_bow_emblem.png",
+     "art_height_mm": 24.0,
+     "anchor": "top_center",
+     "top_margin_mm": 0.0,
+     "note": "the bow emblem ('장식 리본') merged at the ribbon's centre: the star emblem rises above the band and the tails hang below it, one cut piece"
+    }
+   ],
+   "note": "The decorative ribbon ('장식 리본') across the front centre of the base, front-most row 19, centred at scene x 141 with the bow at its middle; the tab sits right of the bow (scene x 160) where the band is solid, so it does not share a slot line with the heart's tab."
+  }
+ ],
+ "presets": [
+  {
+   "name": "3T",
+   "part_thickness_mm": 3,
+   "base_thickness_mm": 3,
+   "slot_width_mm": 3
+  },
+  {
+   "name": "5T",
+   "part_thickness_mm": 5,
+   "base_thickness_mm": 5,
+   "slot_width_mm": 5
+  }
+ ],
+ "board_layout_note": "Product master board 340 x 420 mm: cloud base top-centre, character lower-left with the heart beside it and the lamp/flowers right, the two trees and books centre, window bottom-left with the ribbon beside it.",
+ "drawn_slot_note": "13_base.png draws five outlined rectangles (transparent centres) - back pair x 84.7-112.8 / 174.0-202.2 at row ~59.7, mid pair x 52.9-81.8 / 204.3-233.4 at row ~33.4, front-centre x 126.1-159.4 at row ~22.3 (see drawn_slot_rectangles). They would host a simpler five-slot layout (a centred window on two tabs, two trees, the character); the concept art's deeper stack (heart and ribbon in front of the character, plus lamp, books, flowers) needs twelve slots on a wider row ladder (19/24.5/30/36/40/51/62), so the rectangles remain printed label-field decoration and the real slots are ink-cleared wherever they land. The x axes still honour the drawn map where they can: the character (141 vs 142.8 drawn), the trees (66/225 vs 67.4/218.8) and the window's right tab (226 vs drawn back-right 174-202)."
+}

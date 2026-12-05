@@ -1,0 +1,41 @@
+# Rules for every agent working in this repository
+
+Products: Len Origin (07_len_origin), Sooplin (08_sooplin), Gachon-gil (09_gachon_gil)
+and their combined A3 sheet (10_combined). Owner: sleegme.
+
+## Kerf compensation is always on
+- Product masters are built with nominal mounting slots (18.8 x T, plus any declared
+  wide/stem slot); that is the input convention, not a defect.
+- Every RELEASED cut path is drawn kerf-compensated instead: 3T 17.9 x 2.9 mm
+  (kerf 0.15), 5T 17.8 x 4.85 mm (kerf 0.2), from 18 mm tabs, thickness clearance
+  0.05, side clearance 0.2, corner radius 0.35.
+- The numbers live only in `configs/a3_release.json` `len_slot_fit`. Change them only
+  on the owner's explicit instruction, never to make a check pass.
+- `compensate_len_slots()` applies to every product; there is no allow-list, and a new
+  product gets it by having a `*_revision` block with `family`. Non-standard slots are
+  declared in that block as an entry with `source_slot_mm` and `tab_width_mm`.
+- Verification scans every cut file in every release ZIP (all PDF pages and every cut
+  SVG) and fails on any nominal slot or a slot-count mismatch.
+
+## Builder conventions
+- Print rasters are used as-is: no redraw, no rescale, no regenerated art.
+- Cut line = alpha contour plus the product config's `clear_border_mm` (1.0 mm for the
+  three current products) via `laser_paths.cut_path()`.
+- Cut layer is red #FF0000 with a 0.001 mm stroke; inner holes and slots come first.
+- 3T and 5T are never mixed in one folder, group or sheet. A3 scale 1, 3 mm gap, 8 mm margin.
+- Product masters under `masters/` are sha256-pinned in `configs/a3_release.json`.
+  A changed master must be rebuilt by its builder, reviewed, and re-pinned.
+- Register new assets and scripts in `configs/repository_inventory.json`
+  (preserved_source_assets sha256, active_source_scripts); `verify_repository.py`
+  fails on unregistered files.
+
+## Before committing
+Run the gate and commit only when every step exits 0:
+```sh
+python scripts/build_a3_release.py && python scripts/package_a3_release.py
+python -m unittest discover -s tests
+python scripts/verify_release.py          # needs VectorCraft CLI
+python scripts/verify_a3_release.py --zips-only && python scripts/verify_repository.py
+```
+CI runs the tests and the last line on every push (any branch) and pull request.
+Do not commit `tmp/` or the extracted sheet folders; release ZIPs are the deliverable.

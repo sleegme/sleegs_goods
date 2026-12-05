@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-06",
+ "source_repository": "dpbr_goods after_days/sleeg at 9f1c9df plus its uncommitted combined-sheet work; fresh history, no archive",
+ "current_output_root": "output/a3_release",
+ "active_source_scripts": [
+  "artifact_hash.py",
+  "build_a3_release.py",
+  "build_gachon_gil_diorama.py",
+  "build_len_diorama_origin.py",
+  "build_sooplin_diorama.py",
+  "laser_paths.py",
+  "nest_contours.py",
+  "package_a3_release.py",
+  "pdf_layers.py",
+  "source_pins.py",
+  "vector_utils.py",
+  "verify_a3_release.py",
+  "verify_laser_paths.py",
+  "verify_release.py",
+  "verify_repository.py"
+ ],
+ "preserved_source_assets": [
+  {
+   "file": "assets/Sooplin/.gitkeep",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "assets/Sooplin/01_sup_rin.png",
+   "sha256": "529aae106f8f4d60c7580a0774a0ca52e7f7b5b19fe42240d94266bca824d742"
+  },
+  {
+   "file": "assets/Sooplin/02_window_background.png",
+   "sha256": "d8392a2c8fbb6befc6c0757d247b74730c6190380fbecd3d31306908d4e40004"
+  },
+  {
+   "file": "assets/Sooplin/03_heart_effect.png",
+   "sha256": "1444404acb2058c4265d0c03d866a2b802c9c5c022701082831f455b6c4d9a6f"
+  },
+  {
+   "file": "assets/Sooplin/04_tree_left.png",
+   "sha256": "e37b5f3b7a1731692b74bf7a6d3fdc78df586dca2c90d9527a9a3c3c728cc8b1"
+  },
+  {
+   "file": "assets/Sooplin/05_tree_right.png",
+   "sha256": "934ded82cd26f515a689f0f2b5366717a3906d7052e1d16173c600f26a76f942"
+  },
+  {
+   "file": "assets/Sooplin/06_lamp.png",
+   "sha256": "af1277a5a415eab8ee98bff1a7956199d1240faf83895f3d5016b7ebb13db8dd"
+  },
+  {
+   "file": "assets/Sooplin/07_bench.png",
+   "sha256": "37a9bd73d6c96b09b2dcfc819865bbdd8be231547ad93f92fa7679f21d5bc0f4"
+  },
+  {
+   "file": "assets/Sooplin/08_books_butterfly.png",
+   "sha256": "38bcc293c38d9ab68ca6e674730b84e35a3a2eb188e4d6b852f7e6d87e4d06c2"
+  },
+  {
+   "file": "assets/Sooplin/09_flower_cluster.png",
+   "sha256": "68f56d806211eb735fbbc11b75c0221572fbda8240341659da84857778239f01"
+  },
+  {
+   "file": "assets/Sooplin/10_flower_left.png",
+   "sha256": "9166815b5442a9b6ad1861da0fce7da3d774af0d30bfda486d8bc90af9ba6c66"
+  },
+  {
+   "file": "assets/Sooplin/11_flower_right.png",
+   "sha256": "e7fb8c138ff5decf473c6a030daf1ef1f308679a6cb3e8a8985b81d8bf7a4066"
+  },
+  {
+   "file": "assets/Sooplin/12_bow_emblem.png",
+   "sha256": "6b7aa5998525b8adbcd425f17b437c4a7099e43122fa244cbd562e5ac782279b"
+  },
+  {
+   "file": "assets/Sooplin/13_base.png",
+   "sha256": "e7dbfccf47cc9477a3b2afc91b6376d2d88778c5e2500ebeebe31c46ddc1db75"
+  },
+  {
+   "file": "assets/Sooplin/14_ribbon_long.png",
+   "sha256": "aeef88bc5ae398798ddf478d9e1765fbae7d1074f647ca10b813e84c0f5f7d63"
+  },
+  {
+   "file": "assets/Sooplin/15_diorama_concept_art.png",
+   "sha256": "4d3562e5bed23b013031520334b7ba4df3fd7431905c5fcfbcedf561ea080d0c"
+  },
+  {
+   "file": "assets/gachon-gil/.gitkeep",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "assets/gachon-gil/00_source_screenshot.jpg",
+   "sha256": "7a7fd17dab08895f16f1070fc1279d29bd2652c1197d08436fe60ce3eab99756"
+  },
+  {
+   "file": "assets/gachon-gil/01_character.png",
+   "sha256": "031b9eb719587084092b5187979a1729a439c51524213bba541c45cfe53906de"
+  },
+  {
+   "file": "assets/gachon-gil/02_book.png",
+   "sha256": "554af2b30654edc3de2581d600a4dca0162b01a59bdd706f45f2cef0665f9e37"
+  },
+  {
+   "file": "assets/gachon-gil/03_platform.png",
+   "sha256": "4195af644bf0ff2a29decf0073c2b123324ee75a1071dab04c00a2eaf3e8a5b5"
+  },
+  {
+   "file": "assets/gachon-gil/04_backdrop.png",
+   "sha256": "27022c7e4f49c9ac09483c56879e4afcc84a248eaadbc254010f9b8ff717212b"
+  },
+  {
+   "file": "assets/len_orgin/01_character.png",
+   "sha256": "1b9c409859694c1d4359fda0d766de09d8d75654e2c11098378dcc2c027ab9c8"
+  },
+  {
+   "file": "assets/len_orgin/02_snake.png",
+   "sha256": "8f94b310ec4b2ce888b5f2134ca51c75da1ba196e3a9b54cd61d071557d035e4"
+  },
+  {
+   "file": "assets/len_orgin/03_blossom_tree.png",
+   "sha256": "4d283d0695c8e519313dbf002b2fda611eac23812c4167e06bfc60d0b5452472"
+  },
+  {
+   "file": "assets/len_orgin/04_moon_clouds.png",
+   "sha256": "f84ea90f667c8b14f27450839aba6bce8062c87031052303f117139f6f145055"
+  },
+  {
+   "file": "assets/len_orgin/05_background.png",
+   "sha256": "aa2c2deef7738a84e7f88997342be35d8306c0ed07d645f952f9efa5aa80151c"
+  },
+  {
+   "file": "assets/len_orgin/06_lattice_doors.png",
+   "sha256": "13d3a1854db1ddf4d7367da93ee0fce827e13cc9c73d5d70d2f6eb7a32d5fffb"
+  },
+  {
+   "file": "assets/len_orgin/07_base_art.png",
+   "sha256": "db2c01a30122121189a3ea445edf78b55aceb47589b9fe9c04e694d54000a450"
+  },
+  {
+   "file": "assets/len_orgin/08_diorama concept art.png",
+   "sha256": "dc73dda988bd05e1c0202fafd403019c263d220b5ae358e5520698696b63d625"
+  }
+ ]
+}

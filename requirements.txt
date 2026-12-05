@@ -1,0 +1,8 @@
+numpy>=2.0
+opencv-python-headless>=4.10
+shapely>=2.1
+PyMuPDF>=1.25
+Pillow>=11
+pypdf>=6
+svgpathtools>=1.6
+scipy>=1.14
