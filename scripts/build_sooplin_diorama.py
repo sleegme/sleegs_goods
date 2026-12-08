@@ -56,6 +56,7 @@ from shapely import affinity
 from shapely.ops import unary_union
 from pypdf import PdfReader
 from laser_paths import cut_path, audit_path
+from slot_fit import mounting_slot_cuts
 from vector_utils import runvc, svg_doc, path, poly_path, layer
 
 CFG = json.loads((ROOT/'configs/sooplin_diorama.json').read_text(encoding='utf-8'))
@@ -119,10 +120,10 @@ def artwork_layer(items):
     return ''.join(f'<g id="{p["name"]}" transform="translate({p["tx"]:.6f} {p["ty"]:.6f})">{p["ink"]}</g>' for p in items)
 
 
-def cut_layer(items, stroke=.001):
+def cut_layer(items, slot_paths, stroke=.001):
     # Interior slots first, closed outside profiles second.
-    holes = [h for p in items for h in p['holes']]
-    return ''.join(path(cut_path(p), 'none', RED, stroke) for p in holes+[p['poly'] for p in items])
+    holes = [cut_path(h) for p in items[:-1] for h in p['holes']]
+    return ''.join(path(c, 'none', RED, stroke) for c in holes+slot_paths+[cut_path(p['poly']) for p in items])
 
 
 def export_native(svg, folder, name='02_MASTER'):
@@ -572,7 +573,9 @@ def make_board(assets, shapes, preset, folder, pieces, base):
     w, h = BOARD
     ink = layer('3_ARTWORK', artwork_layer(items))
     reference = layer('2_CORNER_REFERENCE', f'<rect x="4" y="4" width="{w-8}" height="{h-8}" fill="none" stroke="{BLUE}" stroke-width="0.3"/>')
-    cutting = layer('1_LASER_CUT', cut_layer(items))
+    base_item = items[-1]
+    slot_paths = [c for c, _ in mounting_slot_cuts(base_item['poly'], base_item['holes'], preset['name'], __file__)]
+    cutting = layer('1_LASER_CUT', cut_layer(items, slot_paths))
     master = write_svg(folder/'02_MASTER.svg', w, h, ink+reference+cutting)
     printing = write_svg(folder/'01_PRINT.svg', w, h, ink+reference)
     write_svg(folder/'03_CUT_ONLY.svg', w, h, cutting)
@@ -589,7 +592,7 @@ def make_board(assets, shapes, preset, folder, pieces, base):
         + svg_text(13, 410, plist, 3.1)
         + svg_text(13, 417, f'clear rim {CFG["clear_border_mm"]:.1f} on every plate / heart middle stays clear acrylic / V2: V1a layout minus the bench (owner deprecated the bench asset)', 3.1))
     preview = write_svg(folder/'preview/flat_layout.svg', w, h,
-        f'<rect width="{w}" height="{h}" fill="#fffdf8"/>'+ink+reference+cut_layer(items, .17)+labels)
+        f'<rect width="{w}" height="{h}" fill="#fffdf8"/>'+ink+reference+cut_layer(items, slot_paths, .17)+labels)
     render(preview, folder/'preview/pieces.png', 2.2)
     preview.unlink()
     return items, gap, slot_gap

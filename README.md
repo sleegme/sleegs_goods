@@ -25,15 +25,15 @@
 공식: 폭 = 판 두께 + 두께 여유 − 커프, 길이 = 돌기 폭 + 옆 여유 − 2×커프. 모서리 반경 0.35mm. 표준 시작값이며 실측 전입니다(Issue #1).
 넓은 돌기 홈도 같은 공식입니다(수프린 36mm 돌기 → 3T 35.9mm, 가천길 책 27mm 돌기 → 3T 26.9mm).
 
-보정은 허용 목록 없이 **모든 제품에 기본으로** 적용됩니다. A3 빌드가 원본 칼선에서 18.8mm × 판 두께인 홈과, 각 제품이 선언한 넓은 홈을 찾아 보정 홈으로 다시 그립니다.
-검사(`verify_a3_release.py`)는 어떤 제품이든, 어떤 재단 파일이든(PDF의 모든 페이지와 모든 재단 SVG) 보정 전(nominal) 홈이 하나라도 남아 있으면 실패하고, 홈 개수가 맞지 않아도 실패합니다. CI가 모든 브랜치 push와 PR에서 이를 확인합니다.
+보정은 허용 목록 없이 **모든 제품의 마스터를 만들 때** 기본으로 적용됩니다. 제품 빌더가 18.8mm × 판 두께인 홈과 제품이 선언한 넓은 홈을 다시 그려 `02_MASTER.ai`와 `03_CUT_ONLY.pdf`에 넣습니다. A3는 이 칼선을 다시 보정하지 않고 배치만 합니다.
+검사는 제품별 마스터(`verify_repository.py`)와 A3 ZIP의 모든 재단 PDF·SVG(`verify_a3_release.py`)에서 보정 전(nominal) 홈이 하나라도 남아 있거나 홈 개수가 맞지 않으면 실패합니다. CI가 모든 브랜치 push와 PR에서 이를 확인합니다.
 
 ## 제품 추가 방법
 
-1. 그림 에셋을 `assets/<제품>/`에 넣고, 제품 빌더(`scripts/build_<제품>.py`)와 설정(`configs/<제품>.json`)을 기존 세 빌더처럼 만듭니다. 인쇄 이미지는 그대로 쓰고, 칼선은 알파 외곽 + 제품 설정의 `clear_border_mm`(현재 세 제품은 1.0mm) 투명 테두리(`laser_paths.cut_path`), 빨강 0.001mm로 그립니다. 받침 홈은 **원래 치수(18.8mm × 판 두께, 18mm 돌기용)**로 그립니다 — 보정 전 치수가 마스터의 입력 규격이고, 미리 줄여 그리지 않습니다. 보정은 A3 빌드가 합니다.
+1. 그림 에셋을 `assets/<제품>/`에 넣고, 제품 빌더(`scripts/build_<제품>.py`)와 설정(`configs/<제품>.json`)을 기존 세 빌더처럼 만듭니다. 인쇄 이미지는 그대로 쓰고, 칼선은 알파 외곽 + 제품 설정의 `clear_border_mm`(현재 세 제품은 1.0mm) 투명 테두리(`laser_paths.cut_path`), 빨강 0.001mm로 그립니다. 받침 홈은 **원래 치수(18.8mm × 판 두께, 18mm 돌기용)**로 모델링하고, 마스터의 칼선을 내보낼 때 `slot_fit.mounting_slot_cuts(받침, 홈, 두께, __file__)`이 반환한 경로를 사용합니다.
 2. 빌더 출력(`output/<제품>_vN/{3T,5T}/02_MASTER.ai`, `03_CUT_ONLY.pdf`, `3T/preview/assembly.png`)을 검토한 뒤 `masters/<제품>_vN/`로 옮기고, 각 파일의 sha256을 `configs/a3_release.json`의 `sources`에 등록합니다.
-3. `configs/a3_release.json`에 `<제품>_revision` 블록을 추가합니다. 필수 키: `family`(예: `11_new`), `slug`, `product`, `source_dir`, `preview`, `pieces`, `closed_paths`, `slots`, `base_mm`, `clear_border_mm`, `builder`, `config`. 18mm가 아닌 돌기가 있으면 `{"source_slot_mm": 원래 홈 길이, "tab_width_mm": 돌기 폭}` 항목을 블록 안에 하나 더 넣습니다(예: Sooplin `wide_slot`).
-   **칼 폭 보정 설정은 건드리지 않습니다.** 블록이 생기면 빌드·검사·패키지가 자동으로 그 제품을 포함하고 모든 홈을 보정합니다(`tests/test_len_slot_fit.py`가 설정 변경 없는 새 제품의 보정을 검사합니다).
+3. `configs/a3_release.json`에 `<제품>_revision` 블록을 추가합니다. 필수 키: `family`(예: `11_new`), `slug`, `product`, `source_dir`, `preview`, `pieces`, `closed_paths`, `slots`, `base_mm`, `clear_border_mm`, `builder`, `config`. 18mm가 아닌 돌기가 있으면 **2단계 빌드 전에** 블록에 `{"source_slot_mm": 원래 홈 길이, "tab_width_mm": 돌기 폭}` 항목을 추가합니다(예: Sooplin `wide_slot`).
+   **공통 칼 폭 보정 설정은 건드리지 않습니다.** 표준 홈은 블록을 등록하기 전에도 제품 빌더가 기본으로 보정합니다(`tests/test_len_slot_fit.py`). 블록을 등록하면 A3 빌드·검사·패키지가 그 제품을 포함합니다.
 4. `current_groups`에 `11_new/3T`, `11_new/5T` 조각 수를 넣습니다. 배치는 `configs/a3_placements.json`에 검토한 좌표가 있으면 그대로 재현하고, 없으면 15° 윤곽 배치로 새로 찾습니다. 새 배치를 검토한 뒤 좌표를 등록하세요. 통합 배치에 넣으려면 `combined_revision.families`와 조각 수·장수를 갱신합니다.
 5. **새 에셋과 새 스크립트를 등록합니다.** `configs/repository_inventory.json`의 `preserved_source_assets`에 `assets/<제품>/` 아래 파일별 sha256을 추가하고(계산: `python -c "import sys; sys.path.insert(0,'scripts'); from artifact_hash import artifact_sha256; from pathlib import Path; print(artifact_sha256(Path('assets/<제품>/파일.png')))"`), 새 빌더 스크립트 이름을 `active_source_scripts`에 추가합니다. 등록하지 않으면 `verify_repository.py`가 실패합니다.
 6. 아래 검사를 모두 통과한 뒤 커밋합니다. 제품을 추가할 때는 2~4단계(빌드와 배치 좌표 등록)를 먼저 마칩니다. 새 제품의 좌표가 `a3_placements.json`에 등록되기 전, ZIP이 패키징되기 전에는 검사가 실패하는 것이 정상입니다(배치 인벤토리·ZIP이 불완전함).

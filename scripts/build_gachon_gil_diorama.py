@@ -27,6 +27,7 @@ from shapely.ops import unary_union
 
 from artifact_hash import artifact_sha256
 from laser_paths import audit_path, cut_path
+from slot_fit import mounting_slot_cuts
 from vector_utils import layer, path, runvc, svg_doc
 from verify_laser_paths import inspect_pdf, native_pdf
 
@@ -399,8 +400,10 @@ def build(preset: dict) -> None:
     gap = min(a.distance(b) for a, b in combinations(outsides, 2))
     require(gap >= 6 and all(box(8, 8, W-8, H-6).contains(p) for p in outsides), 'Board spacing')
     openings = [affinity.translate(p.opening, *p.board_xy) for p in parts if p.opening is not None]
-    polygons = [affinity.translate(s, bx, by) for s in slots]+openings+outsides
-    contours = [cut_path(poly) for poly in polygons]
+    slot_cuts = mounting_slot_cuts(outsides[-1], [affinity.translate(s, bx, by) for s in slots],
+                                  preset['name'], __file__)
+    polygons = [p for _, p in slot_cuts]+openings+outsides
+    contours = [c for c, _ in slot_cuts]+[cut_path(poly) for poly in openings+outsides]
     art = layer('3_ARTWORK', ''.join(place_image(p, p.board_xy) for p in parts))
     ref = layer('2_CORNER_REFERENCE', f'<rect x="4" y="4" width="{W-8}" height="{H-8}" '
                 f'fill="none" stroke="{BLUE}" stroke-width=".3"/>')

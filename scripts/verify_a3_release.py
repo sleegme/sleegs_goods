@@ -13,7 +13,8 @@ import numpy as np
 import pymupdf as fitz
 from PIL import Image
 from shapely.geometry import Polygon
-from build_a3_release import polygon_of,extract_layers,MM,CONFIG,len_slot_fit,product_revisions,extra_nominals
+from build_a3_release import polygon_of,extract_layers,MM
+from slot_fit import CONFIG,len_slot_fit,product_revisions,extra_nominals
 from verify_laser_paths import contours,native_pdf,inspect_pdf
 from artifact_hash import artifact_sha256
 
@@ -53,14 +54,28 @@ def _count_slot_size(poly,refs,counts):
     for key,ref in refs:
         if all(abs(a-b)<.005 for a,b in zip(size,ref)):counts[key]+=1
 
-def slot_counts(source,thickness):
+def slot_counts(source,thickness,*,cut_layer_only=False):
     """Count nominal vs kerf-compensated mounting slots on EVERY page of a cut PDF."""
     doc=fitz.open(stream=source,filetype='pdf') if isinstance(source,(bytes,bytearray)) else fitz.open(source)
     refs=_slot_refs(thickness);counts={'nominal':0,'compensated':0}
-    for page in doc:
-        for d in page.get_drawings():
-            for s in contours(d):_count_slot_size(polygon_of(s).buffer(0),refs,counts)
+    with doc:
+        if cut_layer_only:
+            ocgs=doc.get_ocgs()
+            cut=[i for i,g in ocgs.items() if g['name']=='1_LASER_CUT']
+            assert cut,(source,'missing master cut layer')
+            doc.set_layer(-1,basestate='OFF',on=cut,off=[i for i in ocgs if i not in cut])
+            return slot_counts(doc.tobytes(),thickness)
+        for page in doc:
+            for d in page.get_drawings():
+                for s in contours(d):_count_slot_size(polygon_of(s).buffer(0),refs,counts)
     return counts
+
+def check_product_master_slots(folder,thickness,expected):
+    """Check each product master independently, including the layered AI cut plate."""
+    for file in (folder/'02_MASTER.ai',folder/'03_CUT_ONLY.pdf'):
+        counts=slot_counts(file,thickness,cut_layer_only=file.suffix=='.ai')
+        assert counts['nominal']==0,(file,'nominal (uncompensated) slot in a product master',counts)
+        assert counts['compensated']==expected,(file,'compensated slot count changed',counts)
 
 def svg_cut_paths(source):
     """Every cut-layer path string of a released cut SVG."""

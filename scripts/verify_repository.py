@@ -41,6 +41,8 @@ def main():
     policy=json.loads((ROOT/'configs/repository_inventory.json').read_text(encoding='utf-8'))
     from artifact_hash import artifact_sha256
     from source_pins import verify_inputs
+    from verify_a3_release import check_product_master_slots
+    from slot_fit import CONFIG,product_revisions
     source_assets=[]
     for asset in policy['preserved_source_assets']:
         assert artifact_sha256(ROOT/asset['file'])==asset['sha256'],('Source asset changed without review',asset['file'])
@@ -51,6 +53,9 @@ def main():
     scripts={p.name for p in (ROOT/'scripts').glob('*.py')}
     assert scripts==set(policy['active_source_scripts']),('Unregistered scripts',scripts^set(policy['active_source_scripts']))
     pinned=verify_inputs()
+    for rev in product_revisions().values():
+        for thickness in CONFIG['thicknesses']:
+            check_product_master_slots(ROOT/rev['source_dir']/thickness,thickness,rev['slots'])
     files=output_inventory(ROOT/'output')
     report={'date':policy['date'],'errors':[],'current_output_files':files,
         'pinned_masters_sha256_checked':[p.relative_to(ROOT).as_posix() for p in pinned],

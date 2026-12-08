@@ -4,18 +4,18 @@ Products: Len Origin (07_len_origin), Sooplin (08_sooplin), Gachon-gil (09_gacho
 and their combined A3 sheet (10_combined). Owner: sleegme.
 
 ## Kerf compensation is always on
-- Product masters are built with nominal mounting slots (18.8 x T, plus any declared
-  wide/stem slot); that is the input convention, not a defect.
-- Every RELEASED cut path is drawn kerf-compensated instead: 3T 17.9 x 2.9 mm
+- Product builders start with nominal mounting slots (18.8 x T, plus any declared
+  wide/stem slot), then use `slot_fit.mounting_slot_cuts()` when writing the cut layer.
+- Both master cut files carry compensated slots, and A3 places these cuts as-is: 3T 17.9 x 2.9 mm
   (kerf 0.15), 5T 17.8 x 4.85 mm (kerf 0.2), from 18 mm tabs, thickness clearance
   0.05, side clearance 0.2, corner radius 0.35.
 - The numbers live only in `configs/a3_release.json` `len_slot_fit`. Change them only
   on the owner's explicit instruction, never to make a check pass.
-- `compensate_len_slots()` applies to every product; there is no allow-list, and a new
-  product gets it by having a `*_revision` block with `family`. Non-standard slots are
-  declared in that block as an entry with `source_slot_mm` and `tab_width_mm`.
-- Verification scans every cut file in every release ZIP (all PDF pages and every cut
-  SVG) and fails on any nominal slot or a slot-count mismatch.
+- The shared builder helper compensates standard slots without an allow-list or revision
+  entry. Non-standard slots use `source_slot_mm` and `tab_width_mm` in the builder's
+  `*_revision` block.
+- Verification scans both cut master files per product and thickness and every cut file
+  in every release ZIP. Any nominal slot or slot-count mismatch fails.
 
 ## Builder conventions
 - Print rasters are used as-is: no redraw, no rescale, no regenerated art.

@@ -305,6 +305,7 @@ from shapely import affinity, concave_hull
 from shapely.ops import unary_union
 from pypdf import PdfReader
 from laser_paths import cut_path, audit_path
+from slot_fit import mounting_slot_cuts
 from vector_utils import runvc, svg_doc, path, poly_path, layer
 
 OUT = ROOT/'output/len_diorama_origin_v16'
@@ -373,10 +374,10 @@ def artwork_layer(items):
     return ''.join(f'<g id="{p["name"]}" transform="translate({p["tx"]:.6f} {p["ty"]:.6f})">{p["ink"]}</g>' for p in items)
 
 
-def cut_layer(items, stroke=.001):
+def cut_layer(items, slot_paths, stroke=.001):
     # Interior slots first, closed outside profiles second.
-    holes = [h for p in items for h in p['holes']]
-    return ''.join(path(cut_path(p), 'none', RED, stroke) for p in holes+[p['poly'] for p in items])
+    holes = [cut_path(h) for p in items[:-1] for h in p['holes']]
+    return ''.join(path(c, 'none', RED, stroke) for c in holes+slot_paths+[cut_path(p['poly']) for p in items])
 
 
 def export_native(svg, folder, name='02_MASTER'):
@@ -1375,7 +1376,9 @@ def make_board(assets, shapes, preset, folder):
     w, h = BOARD
     ink = layer('3_ARTWORK', artwork_layer(items))
     reference = layer('2_CORNER_REFERENCE', f'<rect x="4" y="4" width="{w-8}" height="{h-8}" fill="none" stroke="{BLUE}" stroke-width="0.3"/>')
-    cutting = layer('1_LASER_CUT', cut_layer(items))
+    base = items[-1]
+    slot_paths = [c for c, _ in mounting_slot_cuts(base['poly'], base['holes'], preset['name'], __file__)]
+    cutting = layer('1_LASER_CUT', cut_layer(items, slot_paths))
     master = write_svg(folder/'02_MASTER.svg', w, h, ink+reference+cutting)
     printing = write_svg(folder/'01_PRINT.svg', w, h, ink+reference)
     write_svg(folder/'03_CUT_ONLY.svg', w, h, cutting)
@@ -1392,7 +1395,7 @@ def make_board(assets, shapes, preset, folder):
         + svg_text(13, 410, f'{SLOT_COUNT} SLOTS 18.8 x {preset["slot_width_mm"]:.2f} / rows y {depths} (backdrop: 3 tabs) / {nop} cut-out openings', 3.1)
         + svg_text(13, 417, f'BACKDROP {shapes["backdrop"]["poly"].bounds[2]-shapes["backdrop"]["poly"].bounds[0]:.0f}x{bd["h"]:.0f} (sky extended into the door zones + moon/clouds printed on it)  TREE one piece {tr["w"]:.0f}x{tr["h"]:.0f} canvas ({CFG["tree_one_piece"]["art_height_mm"]:.1f} mm art = 0.90x the V10 103.5 mm, 1.06x the V8 88 mm, top 9.1 mm below the panel top line, standing on row 52.5 BEHIND the characters (trunk pulled left to x 89.1, 1.06 mm from the left door frame - the V16 pull; doors front row 11, back panel row 58), V8 skeleton at the {CFG["tree_one_piece"]["skeleton_ref_mm"]:g} mm reference, rotated {CFG["tree_one_piece"]["rotate_deg"]:g} deg clockwise, wood + blossoms printed, {ti["openings"]} openings, {ti["connectors"]} connectors {ti["connector_width_mm"]} mm, {tr["rasters"][0]["effective_ppi"]} ppi)  DOORS L/R {dl["w"]:.1f}x{dl["h"]:.1f} / {dr["w"]:.1f}x{dr["h"]:.1f} ({dl["rasters"][0]["art_height_mm_config"]:.2f} mm art, cut tops 96.0 mm above the base top, 4.0 mm above the back panel on the clear no-ink riser strip under the art, lattice openings cut, FRONT-most row 11 in front of every plate)  SNAKE {assets["snake"]["w"]:.0f}x{assets["snake"]["h"]:.0f} at x 124.0 (51.5 mm art, V13 size; tab, slot, riser and rims NOT scaled)  CHARACTER whole {ch["w"]:.0f}x{ch["h"]:.1f} at x 179.0 ({ch["rasters"][0]["art_height_mm_config"]:.1f} mm art, V13 size, no crop, clear riser in the tab window; both shifted 2.0 mm further right, Len re-rowed 12 -> 17 behind the front doors, the physical depth-air rule replaces the ink rule)  / clear rim {CFG["clear_border_mm"]:.1f}', 3.0))
     preview = write_svg(folder/'preview/flat_layout.svg', w, h,
-        f'<rect width="{w}" height="{h}" fill="#fffdf8"/>'+ink+reference+cut_layer(items, .17)+labels)
+        f'<rect width="{w}" height="{h}" fill="#fffdf8"/>'+ink+reference+cut_layer(items, slot_paths, .17)+labels)
     render(preview, folder/'preview/flat_layout.png', 2.2)
     preview.unlink()
     return items, gap, slot_gap

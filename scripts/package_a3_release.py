@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,zipfile,shutil
 from source_pins import source_path
-from build_a3_release import len_slot_fit,product_revisions
+from slot_fit import len_slot_fit,product_revisions
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'output';BASE=OUT/'a3_release'
 ZIP_MEMBERS=['01_PRINT_300ppi.png','03_CUT_ONLY.pdf','03_CUT_ONLY.svg','04_WHITE_INK_MASK_300ppi.png','preview.png','cut_detail.png','README.md','validation.json']

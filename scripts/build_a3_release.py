@@ -13,18 +13,18 @@ import numpy as np
 import pymupdf as fitz
 from pypdf import PdfReader, PdfWriter
 from pypdf.generic import ContentStream, NameObject
-from shapely.geometry import Polygon, Point, box
+from shapely.geometry import Polygon, box
 from shapely import affinity
 from svgpathtools import parse_path, Line, CubicBezier
-from laser_paths import audit_path, cut_path, flatten_cubic, slot_path
+from laser_paths import audit_path, cut_path, flatten_cubic
 from verify_laser_paths import contours
 from vector_utils import runvc, svg_doc, layer
 from pdf_layers import mark_pdf_layers
 from source_pins import source_path, verify_inputs
+from slot_fit import CONFIG, product_revisions
 from nest_contours import rotated,contour_nest
 
 MM=72/25.4
-CONFIG=json.loads((ROOT/'configs/a3_release.json').read_text(encoding='utf-8'))
 SIZE=tuple(CONFIG['canvas_mm'])
 MARGIN=CONFIG['page_margin_mm']
 GAP=CONFIG['piece_gap_mm']
@@ -94,50 +94,6 @@ def pieces_from(cut,art,white,slug,protected_drawings=(),smooth=False):
             paths=members,art=art,white=white,source_rect=cut[0].rect,source=slug))
     assert sum(len(p['paths']) for p in result)==len(entries)
     return result
-
-def len_slot_fit(thickness,tab_width=None):
-    """Drawn slot (length, width) after kerf and fit compensation (issue #1)."""
-    fit=CONFIG['len_slot_fit'];t=fit['thickness'][thickness]
-    width=t['part_thickness_mm']+t['thickness_clearance_mm']-t['kerf_mm']
-    length=(fit['tab_width_mm'] if tab_width is None else tab_width)+t['side_clearance_mm']-2*t['kerf_mm']
-    return round(length,6),round(width,6)
-
-def compensate_len_slots(pieces,thickness,extra_nominals=None):
-    """Replace nominal mounting slots by kerf-compensated slots (always on).
-
-    Only interior slots matching a nominal mounting slot are changed. Outer
-    contours, artwork, tabs and other holes are kept. The standard 18.8 x T
-    slot always applies; extra_nominals maps further nominal slot lengths (mm)
-    to their tab widths (Sooplin's 36 mm stand, Gachon-gil's 27 mm book stem).
-    """
-    fit=CONFIG['len_slot_fit'];thickness_mm=float(thickness.removesuffix('T'))
-    nominals={fit['source_slot_mm'][0]:fit['tab_width_mm']}
-    nominals.update({float(k):v for k,v in (extra_nominals or {}).items()})
-    radius=fit['corner_radius_mm'];changed=0
-    for piece in pieces:
-        outer=max(piece['paths'],key=lambda e:e['poly'].area)
-        for e in piece['paths']:
-            if e is outer or e['protected']:continue
-            rect=np.array(e['poly'].minimum_rotated_rectangle.exterior.coords)
-            a,b=rect[1]-rect[0],rect[2]-rect[1]
-            long,short=(a,b) if np.hypot(*a)>=np.hypot(*b) else (b,a)
-            nominal=next((L for L in nominals if abs(np.hypot(*long)-L)<.01),None)
-            if nominal is None or abs(np.hypot(*short)-thickness_mm)>.01:continue
-            length,width=len_slot_fit(thickness,nominals[nominal])
-            angle=math.degrees(math.atan2(long[1],long[0]))
-            # Source slots sit on the 15-degree layout grid; snap fitting noise.
-            snapped=round(angle/15)*15
-            if abs(angle-snapped)<.1:angle=float(snapped)
-            aligned=affinity.rotate(e['poly'],-angle,origin=(0,0)).bounds
-            mid=affinity.rotate(Point((aligned[0]+aligned[2])/2,(aligned[1]+aligned[3])/2),angle,origin=(0,0))
-            center=(mid.x,mid.y)
-            path=slot_path(center,angle,length,width,radius)
-            stats,poly=audit_path(path)
-            assert outer['poly'].contains(poly)
-            e.update(path=path,poly=poly,stats=stats,slot_fit={'nominal_mm':[nominal,thickness_mm],
-                'drawn_mm':[length,width],'center_mm':list(center),'angle_degrees':angle})
-            changed+=1
-    return changed
 
 def nest_pages(pieces,trials=48,resolution=.75):
     """Deterministic multi-page nesting: reuse the single-page contour_nest per sheet.
@@ -357,26 +313,14 @@ def write_page(folder,placements):
     print(folder.relative_to(ROOT),len(report),count,'gap',gap,flush=True)
     return {'folder':folder.relative_to(ROOT/'output').as_posix(),'pieces':len(report),'contours':count}
 
-def product_revisions():
-    """Every *_revision block naming a family is a product; there is no allow-list."""
-    return {rev['family']:rev for key,rev in CONFIG.items() if key.endswith('_revision') and 'family' in rev}
-
-def extra_nominals(rev):
-    """Non-standard slots a product declares as {source_slot_mm, tab_width_mm} entries."""
-    return {v['source_slot_mm']:v['tab_width_mm'] for v in rev.values()
-            if isinstance(v,dict) and {'source_slot_mm','tab_width_mm'}<=v.keys()}
-
-def prepare_product(pieces,rev,thickness):
-    name=f'{rev["family"]}/{thickness}'
-    assert len(pieces)==rev['pieces'] and sum(len(p['paths']) for p in pieces)==rev['closed_paths'],(name,'inventory changed')
-    assert compensate_len_slots(pieces,thickness,extra_nominals(rev))==rev['slots'],(name,'slot count changed')
-    return pieces
-
 def product_pieces(rev,thickness):
     folder=f'{rev["source_dir"]}/{thickness}'
     art=extract_layers(source_path(folder+'/02_MASTER.ai'),['3_ARTWORK'])
     cut=fitz.open(source_path(folder+'/03_CUT_ONLY.pdf'))
-    return prepare_product(pieces_from(cut,art,None,f'{rev["slug"]}_{thickness}'),rev,thickness)
+    pieces=pieces_from(cut,art,None,f'{rev["slug"]}_{thickness}')
+    assert len(pieces)==rev['pieces'] and sum(len(p['paths']) for p in pieces)==rev['closed_paths'],(
+        rev['family'],thickness,'inventory changed')
+    return pieces
 
 def inputs(only=None):
     verify_inputs()

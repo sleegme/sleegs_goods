@@ -6,8 +6,9 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT/'scripts'),str(ROOT/'tmp/pylibs')]
 import numpy as np
 import pymupdf as fitz
-from build_a3_release import polygon_of,draw_path,MM,len_slot_fit
+from build_a3_release import polygon_of,draw_path,MM
 from laser_paths import slot_path
+from slot_fit import len_slot_fit
 from verify_laser_paths import contours
 
 ZIP='output/a3_release/07_len_origin_3T_A3.zip'

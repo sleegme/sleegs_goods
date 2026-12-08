@@ -35,7 +35,7 @@
  "len_slot_fit": {
   "status": "standard starting values; not physically measured",
   "reason": "Issue #1: Len slots were drawn at the nominal sheet thickness with no kerf compensation, so parts were loose.",
-  "scope": "Always on. Every A3 build compensates every interior slot whose size is source_slot_mm (18.8 x part thickness), plus each product revision's declared extra slots (any revision entry with source_slot_mm and tab_width_mm). Verification rejects any released cut path that still holds a nominal slot. Numbers change only on the owner's instruction.",
+  "scope": "Always on. Product builders compensate slots whose size is source_slot_mm (18.8 x part thickness), plus each product revision's declared extra slots (any revision entry with source_slot_mm and tab_width_mm). A3 places the compensated master cuts as-is. Verification rejects nominal slots in product masters and A3 cuts. Numbers change only on the owner's instruction.",
   "source_slot_mm": [
    18.8,
    "thickness"
@@ -64,7 +64,7 @@
  "sources": [
   {
    "file": "masters/len_diorama_origin_v16/3T/02_MASTER.ai",
-   "sha256": "cd50625c4ad0cad78511ccc0ac3b14efde13b12f0f907d41ae28f3ad2a79dc05",
+   "sha256": "c67defeb6f0bfb591419981c1c4b4ca71c8d56b40c1be704fd52a1f13a1b88e5",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "92a56bfbcfce4a6833beabe41669f1506ed1949f",
@@ -73,7 +73,7 @@
   },
   {
    "file": "masters/len_diorama_origin_v16/3T/03_CUT_ONLY.pdf",
-   "sha256": "1326f102503aaaaed0cc2217ebcab2c43b84568b3ca16b6b90b49d6c012e91b1",
+   "sha256": "a3a6d917b956b4f9bab0fc22285c812bd43ee19e764d7ce985cb27397abe445f",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "92a56bfbcfce4a6833beabe41669f1506ed1949f",
@@ -82,7 +82,7 @@
   },
   {
    "file": "masters/len_diorama_origin_v16/5T/02_MASTER.ai",
-   "sha256": "4cddb7dabb4a2aa0da000096fbae5c9a88c8b229d1a500b8f26a749c34d4431f",
+   "sha256": "65875c5ba7e7fc87ababbca33499c199ab692ea7aaf1e081743318dad7995f05",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "92a56bfbcfce4a6833beabe41669f1506ed1949f",
@@ -91,7 +91,7 @@
   },
   {
    "file": "masters/len_diorama_origin_v16/5T/03_CUT_ONLY.pdf",
-   "sha256": "4781a5c233a6d35f0d84e7fe985e142896f3c2438baa63778865ad6bdd09dccf",
+   "sha256": "a9dac41ba583ee695434a7f655562bbee6da303b243e5bb8a5e1e787360b54aa",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "92a56bfbcfce4a6833beabe41669f1506ed1949f",
@@ -100,7 +100,7 @@
   },
   {
    "file": "masters/sooplin_diorama_v2/3T/02_MASTER.ai",
-   "sha256": "f946876c35c80a6777fa04167281b463ce141c60e4a619b03f0c9d37d8d4158d",
+   "sha256": "58cc03b375bd31f98291d2c98c26a19c68d3b13f2702385bc5fe044d77057948",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
@@ -109,7 +109,7 @@
   },
   {
    "file": "masters/sooplin_diorama_v2/3T/03_CUT_ONLY.pdf",
-   "sha256": "56f29f1b9bbb851d1771231bd3c491053eabb147f598ea92c52483a23baca960",
+   "sha256": "671c45497622cc373d151929d35c9e428061420c59e3f7d5e19b77686a03cf8b",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
@@ -118,7 +118,7 @@
   },
   {
    "file": "masters/sooplin_diorama_v2/5T/02_MASTER.ai",
-   "sha256": "0128424fe8a136a92abfceef66b4a256517e7b06202ebd4d274a921fdb3c12b2",
+   "sha256": "913a103b2af47394c813b7bd2493a113c540afcde1b9053406ff790b60b790bd",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
@@ -127,7 +127,7 @@
   },
   {
    "file": "masters/sooplin_diorama_v2/5T/03_CUT_ONLY.pdf",
-   "sha256": "83803dc3608cfa71ffb88a0e8529dd82019cbad8fcbd14b7f77d442ed79a1674",
+   "sha256": "934b6ff57a198da0b593e6e0cfcf7f145729321bfa7430ab8c5f2022081221e5",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "d4d584d0b6407c25bbcc7e7ce0bc5d25493f8886",
@@ -136,7 +136,7 @@
   },
   {
    "file": "masters/gachon_gil_diorama_v1/3T/02_MASTER.ai",
-   "sha256": "4491984ebda4bea6cfd4d18f4a6a1025a6b5e39926321907a5de9a262a43b2e6",
+   "sha256": "a783de0fa05b8b5a453c9a11c2be804ae2500b84d188911f2261b40727c083fd",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "9f1c9dfd7e6be4a57074d81c3d22406746db52ef",
@@ -146,7 +146,7 @@
   },
   {
    "file": "masters/gachon_gil_diorama_v1/3T/03_CUT_ONLY.pdf",
-   "sha256": "e674f5c8ddf4e48317316d487a10602500ad518bc32dee9bc52baf30f61b705b",
+   "sha256": "f992398a2b0e9b34be2c1cc0e1fd9023842a829b9e412cfe0db8348f66a08f11",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "9f1c9dfd7e6be4a57074d81c3d22406746db52ef",
@@ -156,7 +156,7 @@
   },
   {
    "file": "masters/gachon_gil_diorama_v1/5T/02_MASTER.ai",
-   "sha256": "ec6e6a2578d201f75e790affcb1fd22ca37214401643a667020179fa308a53c1",
+   "sha256": "180e3a7f15d61718de7ebd6cc63c96da39be482d416f2626d2e969f1edf19b19",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "9f1c9dfd7e6be4a57074d81c3d22406746db52ef",
@@ -166,7 +166,7 @@
   },
   {
    "file": "masters/gachon_gil_diorama_v1/5T/03_CUT_ONLY.pdf",
-   "sha256": "b349fa7f65e22256f6b366d4d0fa9b064ce60d48fc4f12bb38962b31006365b9",
+   "sha256": "6e09e4231465f6f8e5ae8bf0626022c13f2a615d3c1bf33dbbb27ffcbe7a5d46",
    "origin": {
     "repository": "dpbr_goods",
     "commit": "9f1c9dfd7e6be4a57074d81c3d22406746db52ef",
@@ -1143,7 +1143,7 @@
    "tab_width_mm": 36.0,
    "source_slot_mm": 36.8,
    "plinth_foot_mm": 44.0,
-   "reason": "2026-11-30 owner request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자'): the stand under Sup Rin's seat doubled - 36 mm tab / 36.8 mm slot / 44 mm plinth foot (2x the V1a footprint of 18/18.8/26), same centre (scene x 141) and row 36, nearly the base art's own drawn front-centre rectangle (x 126.1-159.4); the A3 slot compensation applies the same kerf formula to this width (len_slot_fit with tab_width 36)."
+   "reason": "2026-11-30 owner request ('숲린이 발판이 좀 작네 불안하니까 좀더 키우자'): the stand under Sup Rin's seat doubled - 36 mm tab / 36.8 mm slot / 44 mm plinth foot (2x the V1a footprint of 18/18.8/26), same centre (scene x 141) and row 36, nearly the base art's own drawn front-centre rectangle (x 126.1-159.4); the product builder applies the same kerf formula to this width (len_slot_fit with tab_width 36)."
   },
   "plate_mounts": {
    "window": 2,
@@ -1394,7 +1394,7 @@
     50
    ],
    "stem_min_leg_mm": 12,
-   "reason": "The book's reinforced stem blends into a flat book edge with 4.5 mm root fillets, so its tongue enters the slot 27.0 mm wide (18+2r) and the base slot is drawn 27.8 mm long (18.8+2r) - the same 0.8 mm total clearance as the standard 18/18.8 pair; the A3 slot compensation applies the same kerf formula to this width (len_slot_fit with tab_width 27)."
+   "reason": "The book's reinforced stem blends into a flat book edge with 4.5 mm root fillets, so its tongue enters the slot 27.0 mm wide (18+2r) and the nominal base slot is 27.8 mm long (18.8+2r) - the same 0.8 mm total clearance as the standard 18/18.8 pair; the product builder applies the same kerf formula to this width (len_slot_fit with tab_width 27)."
   },
   "plate_mounts": {
    "backdrop": 2,
@@ -1513,7 +1513,7 @@
    "source": "assets/gachon-gil (4 RGBA pieces + 00_source_screenshot.jpg concept) traced without resampling at ~299 ppi effective; alpha silhouettes + 1.0 mm clear rims, ink kept 0.5 mm inside cuts"
   },
   "reason": "Owner approved the Gachon-gil Diorama V1.1 (output/gachon_gil_diorama_v1 validation_report: 5 pieces, 6 slots, 12 closed paths, 340x280 review board) and asked to register it as the 09 optional A3 group and SEE the A3 sheet before it is final; 3T geometry is byte-identical to the approved standalone master (03_CUT_ONLY.svg sha256 unchanged), 5T only deepens the tabs/slots to the 5 mm plate the way Sooplin's presets do. New product - nothing superseded.",
-  "registration_status": "Registered: the 4 master sources and preview are committed under masters/gachon_gil_diorama_v1 and sha256-pinned in sources (provenance: dpbr_goods working-tree build, never committed there). 3T cut geometry is byte-identical to the approved standalone V1.1; the combined A3 sheet carries the same pieces.",
+  "registration_status": "Registered: the 4 regenerated master cuts and original preview are committed under masters/gachon_gil_diorama_v1 and sha256-pinned in sources. Origin records refer to the original imports. The combined A3 sheet carries the same cuts as the compensated masters.",
   "family": "09_gachon_gil",
   "slug": "gachon_gil"
  },

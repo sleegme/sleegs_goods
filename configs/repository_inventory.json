@@ -12,6 +12,7 @@
   "nest_contours.py",
   "package_a3_release.py",
   "pdf_layers.py",
+  "slot_fit.py",
   "source_pins.py",
   "vector_utils.py",
   "verify_a3_release.py",

@@ -1,6 +1,7 @@
 """Kerf/fit compensation for mounting slots (issue #1): always on, for every product."""
 import sys,unittest,math
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tmp/pylibs'));sys.path.insert(0,str(ROOT/'scripts'))
@@ -8,9 +9,10 @@ import numpy as np
 import pymupdf as fitz
 from shapely.geometry import box
 from laser_paths import slot_path,audit_path,cut_path
-import build_a3_release
-from build_a3_release import len_slot_fit,compensate_len_slots,prepare_product,product_revisions,draw_path,MM,CONFIG
-from verify_a3_release import check_slots,slot_counts,slot_counts_svg
+from build_a3_release import draw_path,MM
+from slot_fit import CONFIG,compensate_len_slots,len_slot_fit,mounting_slot_cuts,product_revisions
+from pdf_layers import mark_pdf_layers
+from verify_a3_release import check_product_master_slots,check_slots,slot_counts,slot_counts_svg
 from vector_utils import svg_doc,layer
 
 def size(poly):
@@ -60,26 +62,47 @@ class LenSlotFitTests(unittest.TestCase):
         for e in [outer,other_hole,guarded]:self.assertEqual(e['path'],before[id(e)])
 
     def test_new_product_is_compensated_without_config_changes(self):
-        def dummy(t):
-            outer=entry(box(0,0,200,60));thick=float(t[0])
-            standard=[entry(rounded(40,20,18.8,thick)),entry(rounded(100,20,18.8,thick))]
-            wide=entry(rounded(160,20,30.8,thick))
-            return [dict(paths=[outer,*standard,wide],bounds=outer['poly'].bounds)],standard,wide
-        rev={'family':'99_dummy','slug':'dummy','pieces':1,'closed_paths':4,'slots':2}
-        revision_blocks={k:v for k,v in CONFIG.items() if k.endswith('_revision')}
-        with patch.dict(build_a3_release.CONFIG,{'dummy_revision':rev}):
-            self.assertIn('99_dummy',product_revisions())
-            for t,drawn in [('3T',(17.9,2.9)),('5T',(17.8,4.85))]:
-                pieces,standard,wide=dummy(t)
-                prepare_product(pieces,rev,t)
-                for e in standard:
-                    for a,b in zip(drawn,size(e['poly'])):self.assertAlmostEqual(a,b,4)
-                self.assertNotIn('slot_fit',wide)
-                declared={**rev,'slots':3,'wide_slot':{'source_slot_mm':30.8,'tab_width_mm':30}}
-                pieces,standard,wide=dummy(t)
-                prepare_product(pieces,declared,t)
-                for a,b in zip(len_slot_fit(t,30),size(wide['poly'])):self.assertAlmostEqual(a,b,4)
-        self.assertEqual({k:v for k,v in CONFIG.items() if k.endswith('_revision')},revision_blocks)
+        plate=box(0,0,200,60)
+        builder='scripts/build_dummy.py'
+        for t,drawn in [('3T',(17.9,2.9)),('5T',(17.8,4.85))]:
+            thick=float(t[0])
+            standard=[rounded(40,20,18.8,thick),rounded(100,20,18.8,thick)]
+            cuts=mounting_slot_cuts(plate,standard,t,builder)
+            self.assertEqual(len(cuts),len(standard))
+            for _,poly in cuts:
+                for a,b in zip(drawn,size(poly)):self.assertAlmostEqual(a,b,4)
+            declared={'family':'99_dummy','builder':builder,'slots':3,
+                      'wide_slot':{'source_slot_mm':30.8,'tab_width_mm':30}}
+            with patch.dict(CONFIG,{'dummy_revision':declared}):
+                self.assertIn('99_dummy',product_revisions())
+                _,wide=mounting_slot_cuts(plate,[*standard,rounded(160,20,30.8,thick)],t,builder)[-1]
+                for a,b in zip(len_slot_fit(t,30),size(wide)):self.assertAlmostEqual(a,b,4)
+
+    def test_verify_rejects_nominal_slots_in_either_product_master(self):
+        def write_master(file, nominal):
+            with fitz.open() as doc:
+                page=doc.new_page()
+                length,width=(18.8,3) if nominal else (17.9,2.9)
+                draw_path(page,slot_path((40,30),0,length,width,.35))
+                if file.suffix=='.ai':
+                    cut=doc.add_ocg('1_LASER_CUT',on=False)
+                    art=doc.add_ocg('3_ARTWORK')
+                    draw_path(page,slot_path((70,30),0,18.8,3,.35))
+                    first,last=page.get_contents()
+                    mark_pdf_layers(page,{cut:[doc.xref_stream(first)],art:[doc.xref_stream(last)]})
+                doc.save(file)
+        with TemporaryDirectory() as root:
+            folder=Path(root)
+            masters=[folder/'02_MASTER.ai',folder/'03_CUT_ONLY.pdf']
+            for bad in [None,*masters]:
+                with self.subTest(master=bad):
+                    for file in masters:
+                        write_master(file,file==bad)
+                    if bad is None:
+                        check_product_master_slots(folder,'3T',1)
+                    else:
+                        with self.assertRaisesRegex(AssertionError,bad.name+'.*nominal'):
+                            check_product_master_slots(folder,'3T',1)
 
     def test_every_registered_product_is_in_the_release(self):
         revs=product_revisions()
