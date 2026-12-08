@@ -1889,7 +1889,7 @@ def validate(assets, shapes, preset, items, gap, slot_gap, split):
         'tab_depth_mm': shapes['backdrop']['depth'],
         'slot_length_mm': CFG['slot_length_mm'], 'slot_width_mm': preset['slot_width_mm'],
         'minimum_slot_gap_mm': slot_gap,
-        'dimensions_are': 'nominal 18.8 x T cut-path centerlines; kerf and fit compensation is applied by scripts/build_a3_release.py (len_slot_fit, issue #1 policy)',
+        'dimensions_are': 'nominal 18.8 x T mounting-slot dimensions; the product builder applies kerf and fit compensation via scripts/slot_fit.py (len_slot_fit, issue #1 policy), so the exported master cut paths are already compensated',
         'fit_status': 'UNTESTED; no fit-test pieces by repo policy',
         'physical_fit_test': False, 'test_pieces_included': False,
         'minimum_piece_gap_mm': gap, 'ai_layers': names,
