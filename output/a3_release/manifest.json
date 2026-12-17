@@ -54,8 +54,8 @@
       },
       {
         "folder": "a3_release/10_combined/3T/sheet_02",
-        "pieces": 5,
-        "contours": 7
+        "pieces": 13,
+        "contours": 25
       }
     ],
     "10_combined/5T": [
@@ -66,13 +66,27 @@
       },
       {
         "folder": "a3_release/10_combined/5T/sheet_02",
-        "pieces": 6,
-        "contours": 8
+        "pieces": 14,
+        "contours": 26
+      }
+    ],
+    "11_amd_stand/3T": [
+      {
+        "folder": "a3_release/11_amd_stand/3T/sheet_01",
+        "pieces": 8,
+        "contours": 18
+      }
+    ],
+    "11_amd_stand/5T": [
+      {
+        "folder": "a3_release/11_amd_stand/5T/sheet_01",
+        "pieces": 8,
+        "contours": 18
       }
     ]
   },
   "physical_cut_test": false,
-  "revision": "SG-2026-12-06-v1",
+  "revision": "SG-2026-12-17-amd-v1",
   "test_pieces_included": false,
   "selected_thickness": "3T"
 }

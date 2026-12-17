@@ -1,7 +1,8 @@
 # Rules for every agent working in this repository
 
-Products: Len Origin (07_len_origin), Sooplin (08_sooplin), Gachon-gil (09_gachon_gil)
-and the combined A3 sheet of Len Origin + Sooplin (10_combined; Gachon-gil excluded). Owner: sleegme.
+Products: Len Origin (07_len_origin), Sooplin (08_sooplin), Gachon-gil (09_gachon_gil),
+AMD CPU Timeline (11_amd_stand). Combined A3 (10_combined) includes Len Origin +
+Sooplin + AMD only. Keep all eight AMD parts on sheet 2 per thickness. Owner: sleegme.
 
 ## Kerf compensation is always on
 - Product builders start with nominal mounting slots (18.8 x T, plus any declared
@@ -20,7 +21,7 @@ and the combined A3 sheet of Len Origin + Sooplin (10_combined; Gachon-gil exclu
 ## Builder conventions
 - Print rasters are used as-is: no redraw, no rescale, no regenerated art.
 - Cut line = alpha contour plus the product config's `clear_border_mm` (1.0 mm for the
-  three current products) via `laser_paths.cut_path()`.
+  four current products) via `laser_paths.cut_path()`.
 - Cut layer is red #FF0000 with a 0.001 mm stroke; inner holes and slots come first.
 - 3T and 5T are never mixed in one folder, group or sheet. A3 scale 1, 3 mm gap, 8 mm margin.
 - A multi-page group is front-loaded: the first sheet takes as much material as

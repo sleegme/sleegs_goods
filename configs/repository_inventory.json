@@ -1,10 +1,11 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-17",
  "source_repository": "dpbr_goods after_days/sleeg at 9f1c9df plus its uncommitted combined-sheet work; fresh history, no archive",
  "current_output_root": "output/a3_release",
  "active_source_scripts": [
   "artifact_hash.py",
   "build_a3_release.py",
+  "build_amd_stand.py",
   "build_gachon_gil_diorama.py",
   "build_len_diorama_origin.py",
   "build_sooplin_diorama.py",
@@ -21,6 +22,19 @@
   "verify_repository.py"
  ],
  "preserved_source_assets": [
+  {"file":"assets/amd_stand/amd_polysilicon.jpg","sha256":"272a265107d6cb95945dbd7465ae50b651ce8739968fd6dff17c99ca80782934"},
+  {"file":"assets/amd_stand/zeppelin.jpg","sha256":"dde83eae95f3b3011d63697d820e8a122aa794f296f17bbfa30e5625cf9670e3"},
+  {"file":"assets/amd_stand/SOURCES.md","sha256":"f29d4980cbd7d7d7e501bcb0cbe5525036b79ff66bb466e42f73077b98b8a133"},
+  {"file":"assets/amd_stand/00_reference.png","sha256":"ca6cf5f1ec15e68c12c34e71ef088e00c6ea739d75e8ede41ddf60f012d44c52"},
+  {"file":"assets/amd_stand/01_backplate.png","sha256":"f0275c829479227bc22ce96a71941253cff20f745440d69895eecc7a606e350d"},
+  {"file":"assets/amd_stand/01_backplate_clear_alt.png","sha256":"00ab77eb9d6f964cc70918890fa17b13e511b3bc727177fee53f6b761c124d98"},
+  {"file":"assets/amd_stand/02_chip_bulldozer.png","sha256":"b57845601c968de30d7dc6c63402717b164036a7717bb590ab33c2af38fe79b3"},
+  {"file":"assets/amd_stand/03_chip_piledriver.png","sha256":"aebab51472f6972c6fe7a2e2b54cdfea88f0a10acdc3c627978f79b459e6794e"},
+  {"file":"assets/amd_stand/04_chip_steamroller.png","sha256":"91fd46e008b1305df418b89fa48497c925aa38bc14f1c468ce12cbc8b10b97fb"},
+  {"file":"assets/amd_stand/05_chip_excavator.png","sha256":"e3d259acc41947115f9a61db4f9c43a7b781ce6b291d5e8aa3f784590e3915cb"},
+  {"file":"assets/amd_stand/06_chip_zen.png","sha256":"6441cfbf4ce7b82dd0d1275e28a30abb3b9fecc1d9632b4ba51661e64112372a"},
+  {"file":"assets/amd_stand/07_name_band.png","sha256":"a7b6ab4770b56e93698cbde7a3e8b5e8464ed0fc54e458079063349157b4deef"},
+  {"file":"assets/amd_stand/08_base.png","sha256":"2f8743ce8e546cffe8ec27ec67a15130b321636a14b5f58407d14385195bb16f"},
   {
    "file": "assets/Sooplin/.gitkeep",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"

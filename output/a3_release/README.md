@@ -7,7 +7,8 @@
 | [Len Diorama ORIGIN V16](07_len_origin) | [3T](07_len_origin_3T_A3.zip) · [5T](07_len_origin_5T_A3.zip) | 7조각 / A3 1장 |
 | [Sooplin Diorama V2](08_sooplin) | [3T](08_sooplin_3T_A3.zip) · [5T](08_sooplin_5T_A3.zip) | 12조각 / A3 1장 |
 | [Gachon-gil Diorama V1](09_gachon_gil) | [3T](09_gachon_gil_3T_A3.zip) · [5T](09_gachon_gil_5T_A3.zip) | 5조각 / A3 1장 |
-| [통합 배치](10_combined) | [3T](10_combined_3T_A3.zip) · [5T](10_combined_5T_A3.zip) | 19조각 / A3 2장 |
+| [AMD CPU Architecture Timeline Stand V1](11_amd_stand) | [3T](11_amd_stand_3T_A3.zip) · [5T](11_amd_stand_5T_A3.zip) | 8조각 / A3 1장 |
+| [통합 배치](10_combined) | [3T](10_combined_3T_A3.zip) · [5T](10_combined_5T_A3.zip) | 27조각 / A3 2장 |
 
 제품별 시트를 따로 출력하거나, 세 제품을 통합 배치로 한 번에 출력합니다(둘 중 하나).
 

@@ -1,5 +1,5 @@
 {
- "revision": "SG-2026-12-06-v1",
+ "revision": "SG-2026-12-17-amd-v1",
  "based_on": "A3-2026-12-04-combined-v1 (dpbr_goods after_days/sleeg working tree at 9f1c9df)",
  "canvas_mm": [
   420,
@@ -22,8 +22,10 @@
   "08_sooplin/5T": 12,
   "09_gachon_gil/3T": 5,
   "09_gachon_gil/5T": 5,
-  "10_combined/3T": 19,
-  "10_combined/5T": 19
+  "10_combined/3T": 27,
+  "10_combined/5T": 27,
+  "11_amd_stand/3T": 8,
+  "11_amd_stand/5T": 8
  },
  "layout": {
   "method": "contour_nesting",
@@ -62,6 +64,11 @@
   }
  },
  "sources": [
+  {"file":"masters/amd_stand_v1/3T/02_MASTER.ai","sha256":"45f60ee34d69532aee93eda47d6616a1c2dbb003b917853ee7355d89d656757e","origin":{"path":"tmp/amd_stand_v1/3T/02_MASTER.ai"}},
+  {"file":"masters/amd_stand_v1/3T/03_CUT_ONLY.pdf","sha256":"32805a937a62caa3534583668fc75a48b780364aa98b96d889bfd4f6af6f3c60","origin":{"path":"tmp/amd_stand_v1/3T/03_CUT_ONLY.pdf"}},
+  {"file":"masters/amd_stand_v1/3T/preview/assembly.png","sha256":"a7a5e80ae67efcd907e5e66e8d3c356a6e8e095774aa7a763e0a2895c8620d70","origin":{"path":"tmp/amd_stand_v1/3T/preview/assembly.png"}},
+  {"file":"masters/amd_stand_v1/5T/02_MASTER.ai","sha256":"3b008916c0bc8efa283552ba3b42aad2a99e59229e54190884846fa37026bdbf","origin":{"path":"tmp/amd_stand_v1/5T/02_MASTER.ai"}},
+  {"file":"masters/amd_stand_v1/5T/03_CUT_ONLY.pdf","sha256":"303c99a3c51fd7e016563dcd43780e55eda42212099ce41655c360fc3ca23ddf","origin":{"path":"tmp/amd_stand_v1/5T/03_CUT_ONLY.pdf"}},
   {
    "file": "masters/len_diorama_origin_v16/3T/02_MASTER.ai",
    "sha256": "c67defeb6f0bfb591419981c1c4b4ca71c8d56b40c1be704fd52a1f13a1b88e5",
@@ -1517,17 +1524,33 @@
   "family": "09_gachon_gil",
   "slug": "gachon_gil"
  },
+ "amd_stand_revision": {
+  "family": "11_amd_stand",
+  "credits": "assets/amd_stand/SOURCES.md",
+  "slug": "amd",
+  "product": "AMD CPU Architecture Timeline Stand V1",
+  "source_dir": "masters/amd_stand_v1",
+  "preview": "masters/amd_stand_v1/3T/preview/assembly.png",
+  "pieces": 8,
+  "closed_paths": 18,
+  "slots": 10,
+  "base_mm": [254, 86],
+  "clear_border_mm": 1.0,
+  "builder": "scripts/build_amd_stand.py",
+  "config": "configs/amd_stand.json"
+ },
  "combined_revision": {
-  "product": "Combined A3 release (Len ORIGIN + Sooplin; Gachon-gil excluded)",
+  "product": "Combined A3 release (Len ORIGIN + Sooplin + AMD; Gachon-gil excluded)",
   "families": [
    "07_len_origin",
-   "08_sooplin"
+   "08_sooplin",
+   "11_amd_stand"
   ],
   "copies": "one per physical piece; no retired variants or test pieces",
   "thickness_policy": "3T and 5T kept as separate combined groups",
   "pieces": {
-   "3T": 19,
-   "5T": 19
+   "3T": 27,
+   "5T": 27
   },
   "sheets": {
    "3T": 2,
@@ -1535,14 +1558,14 @@
   },
   "reason": "2026-12-04 owner request ('아 A3에 숲린, after_day_sleeg도 다 컴바인 해줘'), narrowed by the follow-up ('after_day_sleeg에는 그 이후에 것만 넣자'): only the families created on after_days/sleeg after it forked from main (merge-base 36d0640) - 07_len_origin, 08_sooplin, 09_gachon_gil - nested together on shared A3 sheets per thickness; 02_extra_sheet, 05_len and 06_len_pad existed at the merge-base and are excluded. Standalone product masters and the per-family groups stay unchanged. 2026-12-16 owner request ('메인에 output combine Gachon gil만 빼고 해줄래?'): 09_gachon_gil removed from the combined sheets; its standalone group stays.",
   "material_mm2": {
-   "3T": 111084,
-   "5T": 111117
+   "3T": 166138,
+   "5T": 166187
   },
   "area_lower_bound_sheets": {
    "3T": 2,
    "5T": 2
   },
   "layout_method": "15-degree contour nesting via nest_pages (front-loaded: densest_page fills the first sheet with as much material as bottom-left sweeps manage, contour_nest holds the remainder; deterministic seed, 120 trials)",
-  "note": "one-sheet proof per thickness at unchanged 3 mm gap and 8 mm margin: net material (holes subtracted) is 111,084 mm2 (3T) / 111,117 mm2 (5T), 97.9% of the 404x281 usable area; pieces kept 3 mm apart exclude disjoint 1.5 mm envelopes totalling 122,025 mm2 (3T) / 122,901 mm2 (5T), 105.6% / 106.3% of the usable area grown by the same 1.5 mm (115,588 mm2), so one sheet is impossible; the lower bound is 2 sheets and the registered 2-page layout meets it. A3_VALIDATION.json recomputes this proof from the placed geometry"
+  "note": "2026-12-17: AMD occupies spare space on page 2 only. All previous front-loaded placements are unchanged. A3_VALIDATION.json proves the two-sheet lower bound from placed contours."
  }
 }

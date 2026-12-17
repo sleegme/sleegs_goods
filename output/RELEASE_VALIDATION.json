@@ -1,8 +1,8 @@
 {
-  "revision": "SG-2026-12-06-v1",
+  "revision": "SG-2026-12-17-amd-v1",
   "errors": [],
   "repository": {
-    "date": "2026-12-06",
+    "date": "2026-12-17",
     "errors": [],
     "current_output_files": [
       "LASER_PATH_AUDIT.json",
@@ -164,11 +164,48 @@
       "a3_release/10_combined/README.md",
       "a3_release/10_combined_3T_A3.zip",
       "a3_release/10_combined_5T_A3.zip",
+      "a3_release/11_amd_stand/3T/sheet_01/01_PRINT.pdf",
+      "a3_release/11_amd_stand/3T/sheet_01/01_PRINT_300ppi.png",
+      "a3_release/11_amd_stand/3T/sheet_01/02_MASTER.ai",
+      "a3_release/11_amd_stand/3T/sheet_01/02_MASTER.pdf",
+      "a3_release/11_amd_stand/3T/sheet_01/02_MASTER.vectorcraft",
+      "a3_release/11_amd_stand/3T/sheet_01/03_CUT_ONLY.pdf",
+      "a3_release/11_amd_stand/3T/sheet_01/03_CUT_ONLY.svg",
+      "a3_release/11_amd_stand/3T/sheet_01/04_WHITE_INK_MASK.pdf",
+      "a3_release/11_amd_stand/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+      "a3_release/11_amd_stand/3T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
+      "a3_release/11_amd_stand/3T/sheet_01/README.md",
+      "a3_release/11_amd_stand/3T/sheet_01/cut_detail.png",
+      "a3_release/11_amd_stand/3T/sheet_01/preview.png",
+      "a3_release/11_amd_stand/3T/sheet_01/validation.json",
+      "a3_release/11_amd_stand/5T/sheet_01/01_PRINT.pdf",
+      "a3_release/11_amd_stand/5T/sheet_01/01_PRINT_300ppi.png",
+      "a3_release/11_amd_stand/5T/sheet_01/02_MASTER.ai",
+      "a3_release/11_amd_stand/5T/sheet_01/02_MASTER.pdf",
+      "a3_release/11_amd_stand/5T/sheet_01/02_MASTER.vectorcraft",
+      "a3_release/11_amd_stand/5T/sheet_01/03_CUT_ONLY.pdf",
+      "a3_release/11_amd_stand/5T/sheet_01/03_CUT_ONLY.svg",
+      "a3_release/11_amd_stand/5T/sheet_01/04_WHITE_INK_MASK.pdf",
+      "a3_release/11_amd_stand/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+      "a3_release/11_amd_stand/5T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
+      "a3_release/11_amd_stand/5T/sheet_01/README.md",
+      "a3_release/11_amd_stand/5T/sheet_01/cut_detail.png",
+      "a3_release/11_amd_stand/5T/sheet_01/preview.png",
+      "a3_release/11_amd_stand/5T/sheet_01/validation.json",
+      "a3_release/11_amd_stand/README.md",
+      "a3_release/11_amd_stand/assembly.png",
+      "a3_release/11_amd_stand_3T_A3.zip",
+      "a3_release/11_amd_stand_5T_A3.zip",
       "a3_release/A3_VALIDATION.json",
       "a3_release/README.md",
       "a3_release/manifest.json"
     ],
     "pinned_masters_sha256_checked": [
+      "masters/amd_stand_v1/3T/02_MASTER.ai",
+      "masters/amd_stand_v1/3T/03_CUT_ONLY.pdf",
+      "masters/amd_stand_v1/3T/preview/assembly.png",
+      "masters/amd_stand_v1/5T/02_MASTER.ai",
+      "masters/amd_stand_v1/5T/03_CUT_ONLY.pdf",
       "masters/len_diorama_origin_v16/3T/02_MASTER.ai",
       "masters/len_diorama_origin_v16/3T/03_CUT_ONLY.pdf",
       "masters/len_diorama_origin_v16/5T/02_MASTER.ai",
@@ -186,6 +223,19 @@
       "masters/gachon_gil_diorama_v1/3T/preview/assembly.png"
     ],
     "preserved_source_assets_sha256_checked": [
+      "assets/amd_stand/amd_polysilicon.jpg",
+      "assets/amd_stand/zeppelin.jpg",
+      "assets/amd_stand/SOURCES.md",
+      "assets/amd_stand/00_reference.png",
+      "assets/amd_stand/01_backplate.png",
+      "assets/amd_stand/01_backplate_clear_alt.png",
+      "assets/amd_stand/02_chip_bulldozer.png",
+      "assets/amd_stand/03_chip_piledriver.png",
+      "assets/amd_stand/04_chip_steamroller.png",
+      "assets/amd_stand/05_chip_excavator.png",
+      "assets/amd_stand/06_chip_zen.png",
+      "assets/amd_stand/07_name_band.png",
+      "assets/amd_stand/08_base.png",
       "assets/Sooplin/.gitkeep",
       "assets/Sooplin/01_sup_rin.png",
       "assets/Sooplin/02_window_background.png",
@@ -224,13 +274,13 @@
     ]
   },
   "laser_path_audit": {
-    "checked_files": 50,
+    "checked_files": 60,
     "errors": [],
     "protected_original_findings": []
   },
   "a3_release": {
-    "revision": "SG-2026-12-06-v1",
-    "checked_pages": 10,
+    "revision": "SG-2026-12-17-amd-v1",
+    "checked_pages": 12,
     "native_geometry_checked": true,
     "slot_fit": {
       "status": "standard starting values; not physically measured",
@@ -307,11 +357,11 @@
           },
           "a3_release/10_combined/3T/sheet_02/03_CUT_ONLY.pdf": {
             "nominal": 0,
-            "compensated": 0
+            "compensated": 10
           },
           "a3_release/10_combined/3T/sheet_02/03_CUT_ONLY.svg": {
             "nominal": 0,
-            "compensated": 0
+            "compensated": 10
           }
         },
         "10_combined/5T": {
@@ -325,11 +375,31 @@
           },
           "a3_release/10_combined/5T/sheet_02/03_CUT_ONLY.pdf": {
             "nominal": 0,
-            "compensated": 0
+            "compensated": 10
           },
           "a3_release/10_combined/5T/sheet_02/03_CUT_ONLY.svg": {
             "nominal": 0,
-            "compensated": 0
+            "compensated": 10
+          }
+        },
+        "11_amd_stand/3T": {
+          "a3_release/11_amd_stand/3T/sheet_01/03_CUT_ONLY.pdf": {
+            "nominal": 0,
+            "compensated": 10
+          },
+          "a3_release/11_amd_stand/3T/sheet_01/03_CUT_ONLY.svg": {
+            "nominal": 0,
+            "compensated": 10
+          }
+        },
+        "11_amd_stand/5T": {
+          "a3_release/11_amd_stand/5T/sheet_01/03_CUT_ONLY.pdf": {
+            "nominal": 0,
+            "compensated": 10
+          },
+          "a3_release/11_amd_stand/5T/sheet_01/03_CUT_ONLY.svg": {
+            "nominal": 0,
+            "compensated": 10
           }
         }
       }
@@ -365,15 +435,15 @@
           "03_CUT_ONLY.svg": "fec0abf42b5281d588fec1284fb180bb0a263f01f65041d1f1db4940aa4336b8",
           "validation.json": "884030f833936adfd835264486ca96585667074f53acd4b034d2d93faa344ba4",
           "README.md": "052378eb410cb844405f2413a20cb2b63e8ee556fe0abc9c46f0b7d1d90cee75",
-          "01_PRINT.pdf": "106cb051693615ef07d7279c63079fabc93ad60a91bd06610101280a09afdb46",
+          "01_PRINT.pdf": "706ac44c3a6f6670e117b814d2956ece9c49340cffff9f6e66c255075e0ecb96",
           "01_PRINT_300ppi.png": "39bbdd70182d382c24cc1f54ffffb2775f02c862ba2663d169ec66b8361f37d9",
-          "03_CUT_ONLY.pdf": "de44dd21e3cf71d71cc3babeccde4dfdeb1c18827e70aee9359954a86eb1f406",
-          "04_WHITE_INK_MASK.pdf": "91d09352d3a76b7e4c88a537b95759fd4fe7a4c499c003ad3a49b7ec2540c3c8",
+          "03_CUT_ONLY.pdf": "d61a4f396229fdbca306f90efb9b7e11c07eaf285a8ea5fd9f11940037dccd0b",
+          "04_WHITE_INK_MASK.pdf": "720f9b5ccf91ca0dcf1c61b6eef57f2a79a115e089204602d500a7439e127c8f",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "213b9c731c8c2965a7c79c39ff0e35007a6a9ecc7c9fcfec73ab67b96105b9d6",
-          "02_MASTER.vectorcraft": "298219f888853438ba6c07da7b3fd1c186e00dcb3a5470f643f17626f41086df",
-          "02_MASTER.pdf": "fa194ee6315f5e32ceb2d3d729382a69a92cd90ee373cec9ebdabc95c09777ea",
-          "PREVIEW_NOT_FOR_CUT.pdf": "0703b66e16a8c8045e9961203f7563c414920f66b7a2703d9f412ca82198e103",
+          "02_MASTER.ai": "37a3c9b45ae2a8b2adfb72bf32641603f413636363e729ad73dc2d0381aa0386",
+          "02_MASTER.vectorcraft": "439d651af87af2565ce79e811238319bb2ce77bd93e4fe3480a526a7df904c45",
+          "02_MASTER.pdf": "6e51917bec302fcaacb8eaa6388947d9cf1230d6dc94a57c864b2189f9575a18",
+          "PREVIEW_NOT_FOR_CUT.pdf": "58f2be2ceab36840d3838416044849829f76cac9464a343ad62cc6ec1ef2278a",
           "preview.png": "b9566107209ee6d2c1c84f6ae806a27cf21c4c7cee3aac2966cc232049d90ed7",
           "cut_detail.png": "0e62a0de1d5a9c992a9505df74bc4f8cbb7b04f2cf549092b0300ec73212b6c3"
         }
@@ -408,15 +478,15 @@
           "03_CUT_ONLY.svg": "513ba11a947d05516698bee73c89d8f47485a72f573b290f9973efdd78960eff",
           "validation.json": "93359cf8b0432fb4b4848a3f008290b5021fb7716d0f37127d15d327de2d5c94",
           "README.md": "052378eb410cb844405f2413a20cb2b63e8ee556fe0abc9c46f0b7d1d90cee75",
-          "01_PRINT.pdf": "7641f2ee13abeec0b25beaac2533ce91c92d7b68379e91c11159ec5e64f55955",
+          "01_PRINT.pdf": "99b098c4d8c9e59421885cd13f623abc030dc32ef8a2de1e387f6a5086101b10",
           "01_PRINT_300ppi.png": "7d8a41cad752d1b84a7e30b6753543d27261c54ca5415fa6c12acfda074b9c4d",
-          "03_CUT_ONLY.pdf": "0c3c5ce37f67363a23a2c78411babb3b4f0dabeb7d99d4905c2c22b783c5cc6b",
-          "04_WHITE_INK_MASK.pdf": "9e8e4d3a582256f0c822c3f0e85d03882198bdc93359b9796bfbd0d61ae31512",
+          "03_CUT_ONLY.pdf": "9eb85a2deb2de2a902cb75f9523cc0413fbb40cc7cedf7a347b68546eb8aa555",
+          "04_WHITE_INK_MASK.pdf": "f88baa67481f0696b7eb431ce6ea92bb26a4f13176135a28147f46a915a01add",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "d6b6c3118b6b1e4f7e02d2c703e9bb9ba20d7dd7d2514a950461f58a46fe51fa",
-          "02_MASTER.vectorcraft": "4ab64358e18392e0fc8b9a12a45b9c1acf458d1297a32df83415759fccb3c620",
-          "02_MASTER.pdf": "d6e8dc353cb99cb2bfae663a46d1c5a0d26f565c78f2a96bf3a1b33e71bc6766",
-          "PREVIEW_NOT_FOR_CUT.pdf": "9dd876231ad9e9bc1a0922b0de8c4f777c3fb39ede4e5b30733a1c3d040eed6f",
+          "02_MASTER.ai": "53407bcf6fd2ae519cc83b3aec4f255d269ea7a10f978a1a1d0c9aaf130ea0f5",
+          "02_MASTER.vectorcraft": "8d6f90b58862f0e0e79076c03b21843a6427a0ac1155c11bb72a2d9e63fcb355",
+          "02_MASTER.pdf": "05497f8edce659e3229ca9ccdf46d086df51d9582e328b04ea407dec6395f8ef",
+          "PREVIEW_NOT_FOR_CUT.pdf": "a337115ab166a9d6106a9039cd6e973bd1a4a75dbd459fb0e71a10eba666d6b9",
           "preview.png": "fd3b79e8232758955dea160ef2b78848d8467921158e2927294cf7ff39764eaf",
           "cut_detail.png": "eb84125a49fed595d7e5e28656d6d9558fb9aa24a9faa0747a092efbf908c71d"
         }
@@ -451,15 +521,15 @@
           "03_CUT_ONLY.svg": "a21e9de7a368afb49f0639a4c51bb53029178569babec3b9ea4bdbfd14c723bd",
           "validation.json": "5de0c63ccb4adbec5c10a51a0385d6533f81f73bef47fde2c8b9b9ba15717365",
           "README.md": "4758810109dce95483627bebbd7aac2973f2f84a118368c27fef3c2739e5a433",
-          "01_PRINT.pdf": "17959c75d345c46fbd0754eb41ad64e5a7078469707f7ef5d62041dc8a5ad1b5",
+          "01_PRINT.pdf": "a10806fffbd46282b7db61d2d760ff0a8aa9705514a8965f4ec0c1b0913a1cc4",
           "01_PRINT_300ppi.png": "54cd4a47c32ebefa53b0fce39e415c82031a8ca60d86ed9ea00f64887fd99a0f",
-          "03_CUT_ONLY.pdf": "451407b5754870956c82b1a42a79aecf1bd70fc8e52282252c51625fc22c966b",
-          "04_WHITE_INK_MASK.pdf": "1ea34aa81a4604e1202b064f16660bb620756c71eb7ca413ffda0012fc7b1695",
+          "03_CUT_ONLY.pdf": "1531afe8025122431dbd762228e50496e92c2f66c89dd7a99b5b07af2d381574",
+          "04_WHITE_INK_MASK.pdf": "a8b5f6b74517463fbd34c0f7c51b16795403e1ac0ec68c50b13fad3787a3b4b9",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "963f896b4d3b2230396e46a3d2279e853d5cb94ca4dbf347fa49674c6a443b37",
-          "02_MASTER.vectorcraft": "5172314954513577c777420849c676eb4731be315fecb96a8aafefe99e2cd209",
-          "02_MASTER.pdf": "3c935ee1e3e038d190fd77afdbbaed251c05dce4dae4a79cb89c2e5b7cef9c5c",
-          "PREVIEW_NOT_FOR_CUT.pdf": "b3642b7d052de403bc453c7e87f53bea19cd154558a20f2f98e026b474c1cdf4",
+          "02_MASTER.ai": "624ad9f4717b66f74cac8764ea6b0a2f74de4599d599f7a6d7d90dc86d5900f8",
+          "02_MASTER.vectorcraft": "870ed2df9a4ad70ea285d7859264e56b9ae610c2f7b73e6d2353f02418a9d4c2",
+          "02_MASTER.pdf": "bc935ce9656aed152e38f9e004ce95d291ce484e4c44f49a9a1cf8b490104cb6",
+          "PREVIEW_NOT_FOR_CUT.pdf": "dbcb1797cf2b9d8afc593201adb54b9893538b27a242840f5c114413d84badf3",
           "preview.png": "fc1683adbc56174900506445a934c909e2b3f0101f2e85054d15b67db721e2af",
           "cut_detail.png": "39eccb12d1bf4151d8455ad63d52cb83325aa5b365fa476fc699624b29cb6d77"
         }
@@ -494,15 +564,15 @@
           "03_CUT_ONLY.svg": "a50c5900ce0a8b5cd1d42c1aea5f1c97da979cdec15ca491d6f9b9edc676b606",
           "validation.json": "897da2cdb8b86e01bfc6ee5422f7485d454828cc882d0f569b5d5726cee1063a",
           "README.md": "4758810109dce95483627bebbd7aac2973f2f84a118368c27fef3c2739e5a433",
-          "01_PRINT.pdf": "e209904a6ab196cb026e3c79ee5e6c889301acb95e58ee116c46a1eb1663d71b",
+          "01_PRINT.pdf": "cc9e3d4544d0962dea984e1456fc7f516ac2f5dc5305be7c570f70f772f64811",
           "01_PRINT_300ppi.png": "56afe54aa3480d465171fe07e587bf35f82cd636f265e66dd159fdd9f347a8b5",
-          "03_CUT_ONLY.pdf": "35db98645b8cfffc92a145d4103440e23f59e2b4d082aedf751fe6c2450aa36d",
-          "04_WHITE_INK_MASK.pdf": "0f8aa6f2f0266172f85c436a1133fa8840cac9e94985f79d58b3a8d4cc5b61c2",
+          "03_CUT_ONLY.pdf": "c58fca4df12b9f89410f8ab6685d99f3746026d9560d7ebbacf2a9a9c7600dde",
+          "04_WHITE_INK_MASK.pdf": "967c92cbc026a11440c2faa8c2339f00d8092ca9daf950fc771a9e39539f5b5b",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "e8b688fc76b885fc08258ada9156e6f4f3bdba4ebdd6cc362434e76b3e568c21",
-          "02_MASTER.vectorcraft": "4dac9560d6de2ca1d2184211fe7c0035dc3b691b355a7ab9d7537bca14645df2",
-          "02_MASTER.pdf": "f697c275f613e3d6e32c43f600b76e627d142924c8a4dd378c4f216e55e27b4e",
-          "PREVIEW_NOT_FOR_CUT.pdf": "d9ffaaaca2169b04b1be7b221a005a5aa3107c1f601429fb9231e8d66d87fdfe",
+          "02_MASTER.ai": "753c77d0ca8fa4cf571e1f7c25db08c50cf4f8522b8bae0e3b47d4bf92ee4d6b",
+          "02_MASTER.vectorcraft": "8cae10f235d0f07a3029567dabc0ae750076c7c80dedd1fa923da3ddcfc64a09",
+          "02_MASTER.pdf": "b46cdb4cd74b5f52287976786f058d09a238b20291c85acefb57e0567d8b55ac",
+          "PREVIEW_NOT_FOR_CUT.pdf": "86bd091a8074a07b91b7f06c563fbf7fd6788397f163cdeefa700c78aada400b",
           "preview.png": "4f6b1e75dc98f969c73948eacee51a957d6e2d479a7f476acce3c844b3ff019b",
           "cut_detail.png": "bbfaf7522ad3d245ded1f9faad4bf78658097019ce493ef8e9d46e76b650145b"
         }
@@ -537,15 +607,15 @@
           "03_CUT_ONLY.svg": "6cc3fb25543db8e9636daa992f3c9a79c47b001b6ea493eaec75e928ce9e03a5",
           "validation.json": "63cde2df0fb19cbea402ae16d8941dcd314b3fcafddecd3fe45b8b6481357590",
           "README.md": "bbdd5f8ab9422a041121b6bb4073f233ed118ab0a9ee8e7554fef67f249e93be",
-          "01_PRINT.pdf": "c8694110816925ac0d746136d621111560db52a75a887d2731c546a0dea051ad",
+          "01_PRINT.pdf": "92a93cb14ca430127cd21b2f478bad514a55a43c30dc0429cb1a31c5eee2e8ae",
           "01_PRINT_300ppi.png": "69dc87a1c66b1102770dddda930196841214a322b661dcf90fa955c56f2be900",
-          "03_CUT_ONLY.pdf": "3c58a535a6be3879a9dcce4fe1481b6a6b967e70185a3002deb3b83d3107f458",
-          "04_WHITE_INK_MASK.pdf": "22b6737dc21f4fcf4037e8a29a22d7dfa5fb1a2b015cc4fa7ada08bdf5f75ad6",
+          "03_CUT_ONLY.pdf": "a904e4d1db85db8b8a5de4a6c78ffd4122eda09f46036f724aa50ca80bb24665",
+          "04_WHITE_INK_MASK.pdf": "c3cfb93bb191131ec8222798a6844ed6a8eee121bed30fcce78028f5e62c3b30",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "8bf2f94dbb010d91532a94ce131e78e6df952d877d3bba22c31d595761b995ef",
-          "02_MASTER.vectorcraft": "81c8f63df8606d72a230b91dc1c0422580a69b232267e4a8c63793de77e0e48b",
-          "02_MASTER.pdf": "10f6e3b8840fef5f7ecb94501ba071fd2858643aa1de74de9e9d6bfa57fb4c9c",
-          "PREVIEW_NOT_FOR_CUT.pdf": "972acdb31cd8a08db3e19fb8badc81d3ac2185c3c75dcb91e959f1d97f69db68",
+          "02_MASTER.ai": "ee564edda4f0af2932587672849a038b5d8c5a35a652f25d15ccd180ee624067",
+          "02_MASTER.vectorcraft": "fbc87d0c7f91b934cdfa3280879b520c309a5ec8d9ad949887d8109f3762c9b5",
+          "02_MASTER.pdf": "fc2042fbd5530fb5787f157681524a7d933fa0cac3c5a7ed0ccb70086a532f05",
+          "PREVIEW_NOT_FOR_CUT.pdf": "372a15609ec7036cec7785dfe59c123859c9e7cd5a1befefbe7646d7404464b4",
           "preview.png": "c3d38c4238bff7282c510ad0f692da58e39ea05973cdc96202c2ee3cc9441ec7",
           "cut_detail.png": "9780c92e9e0b8f7c8f7e6c75a646a428f49a13e6274dd637b5bbde2b312000c6"
         }
@@ -580,15 +650,15 @@
           "03_CUT_ONLY.svg": "d23e15962dac904f4df4095809606212b423358cdde3e34d087ca7d04fa72b1e",
           "validation.json": "3ab6664ce9e191f8f5773cf431eb9f3e937bc8d225548346818dbf7874ee1a74",
           "README.md": "bbdd5f8ab9422a041121b6bb4073f233ed118ab0a9ee8e7554fef67f249e93be",
-          "01_PRINT.pdf": "73266ef21a8f3b4a3c0a8f96998d0cb5b895bb6dd54009b82c12325c7e2b8a12",
+          "01_PRINT.pdf": "a78647682039bb2340574f11c97eb1f0a2519845349338849be8e71f9679ba47",
           "01_PRINT_300ppi.png": "efd137e82049a1e2586ad51b4d965e57c6bd972b01573b2d0632e6487560d840",
-          "03_CUT_ONLY.pdf": "8fd2501526fa309a71bcbdb612e783db8426f6ad93e6c28076dc6c946895a2fb",
-          "04_WHITE_INK_MASK.pdf": "e37a2ae220f3eb33e717b5a1314b2559d6926a89378bbdae2f6d184083d1caa4",
+          "03_CUT_ONLY.pdf": "716b5746824426fa935bf207dcccbec99c68ae200b14413883ca36bdf0a13779",
+          "04_WHITE_INK_MASK.pdf": "5acd21ab0d206743cb4a8004ee4f45e6bc75e863bf73f7ed963075a9fa7b4659",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "3949d3ab97faf838a2e6f86b8156cda9a6004654d125c70d607c4f2eba42fa55",
-          "02_MASTER.vectorcraft": "f5fa240e6183cce4650cb04d230c9a6106b4de6aeea911acda4ed52e0344d843",
-          "02_MASTER.pdf": "f04bb71ffe55eb43665677f0f93c0dd6727422492fcf740b585457b181d690b7",
-          "PREVIEW_NOT_FOR_CUT.pdf": "602b58347842c2613981d9ab8dc895dfa680c64c683b1d4a28dcd7fce8be9a07",
+          "02_MASTER.ai": "134ec8313a4b853e68616ba38371bb6426d2d7f17233b39b81b509f7138cd6ea",
+          "02_MASTER.vectorcraft": "846549cd03897798fb4ad79d80e27f0f4bce066517fecfa85b9993076188c378",
+          "02_MASTER.pdf": "8cf5d44e63f8a79b950da1e39bd05bf05bcba81ab05b7816fc12e5eb7eb0d595",
+          "PREVIEW_NOT_FOR_CUT.pdf": "c290b5bd49ce49727c1f84e20afbca081459b3b84fb09b22e4ca15cfadd13a22",
           "preview.png": "382d05752e5eaa362f6f961e453f17df233d14bb44815d4747bbac23b2f55e22",
           "cut_detail.png": "fe55fc8bb5033d76745f6790d127595bbaad31259e11500d337b55e2d7b05cab"
         }
@@ -623,26 +693,26 @@
           "03_CUT_ONLY.svg": "d06b16163351320286ad44d6b8deb84003003fb5a55ed44838ddf52dd42015dd",
           "validation.json": "f18b090209e3507fe6c132866efa500d0649afeb71cc43807c2fd2ba29aadddb",
           "README.md": "e29c8d6040aa15fb7e2207a1489d3631c60464b3e88fc6e8ee15597d7cb1dba5",
-          "01_PRINT.pdf": "39ee131f6c00b14d1fcf53e542b869e25c7e628950c27b8eba4f2e9abab81430",
+          "01_PRINT.pdf": "16063e646952c06c698a1608d8b9727b5fa78394fb260920f40d790a893e7fcb",
           "01_PRINT_300ppi.png": "db9e2633160c2c494ab5199e73cc382bc9ad719b1a63ce488128a1ceca250c24",
-          "03_CUT_ONLY.pdf": "c13243c3e275bfdebae364adaf1f9bfdd8847c41cc04f2b91a57f886b9310417",
-          "04_WHITE_INK_MASK.pdf": "c797a7c909b1ee7e5349bfd51fd51e61ee2bbad65f3fd58e0699a9fa47c5d8b9",
+          "03_CUT_ONLY.pdf": "b86accb31f8b8e984fc3f644901b3736e6a3c8ad0db60ecedd9507a7e58eee64",
+          "04_WHITE_INK_MASK.pdf": "53fa9e1bf121ce1e51c44931ca2e48f88ffe2f9b890456f37cdd22d7cf4c3021",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "58f33393ab1be6bc7f63fb2af8e703ea70654a09fa4ce63f438e4e8be1023be0",
-          "02_MASTER.vectorcraft": "c9b9ef6793a753d4b1782ac9216396cce0ae69613b0cdc1be124680690148afd",
-          "02_MASTER.pdf": "78fc5a4d965f48a2efc53f95f40b8847ecc592c3af627c89642d56e43f1caa37",
-          "PREVIEW_NOT_FOR_CUT.pdf": "1e2f4f2f008a713a98367728f471b46819f49dff5813a02056355cf3d54a37b7",
+          "02_MASTER.ai": "36ea88617ec88450a6efa683306600109306c10a6572aa8fc29b59a9e56019ad",
+          "02_MASTER.vectorcraft": "f3861e8d00b0e28cff997a8af952baa705d4ca9ee6478d6f1e84a57a981ae4e5",
+          "02_MASTER.pdf": "e635382ac7fdeaac37fd564bd48fd51198adc5d54c1b9e03349dc07c264ece3d",
+          "PREVIEW_NOT_FOR_CUT.pdf": "79bb2d66589a998fb25b62713330555e9f575909dd8df8f670baeb7b4916b665",
           "preview.png": "1b6c016b9ef89318380ceaed884c3cb3234410f21d87c87931bd0d468f9984f8",
           "cut_detail.png": "0e62a0de1d5a9c992a9505df74bc4f8cbb7b04f2cf549092b0300ec73212b6c3"
         }
       },
       {
         "folder": "a3_release/10_combined/3T/sheet_02",
-        "pieces": 5,
-        "contours": 7,
+        "pieces": 13,
+        "contours": 25,
         "max_export_deviation_mm": {
-          "03_CUT_ONLY.pdf": 0.0006572089553536373,
-          "02_MASTER.pdf": 0.0006572089553536373,
+          "03_CUT_ONLY.pdf": 0.0007491499626441239,
+          "02_MASTER.pdf": 0.0007491499626441239,
           "02_MASTER.ai": 0.0007084312212079593,
           "02_MASTER.vectorcraft": 0.0007084312212079593
         },
@@ -663,20 +733,20 @@
           }
         ],
         "sha256": {
-          "03_CUT_ONLY.svg": "9d8e22271f157ef214952a9b14ef31dfff7924ce669ee1a744a9dd3d503c005a",
-          "validation.json": "146915134967f9f483c2639eda7f9ac29ba6b4cd7cb7b3bb4dd7e3038b64b1b8",
-          "README.md": "4693f5c54cd59a6f0fa96afa02deace5f6edb92b1acbae123d8be91aa23fbcf9",
-          "01_PRINT.pdf": "bcd441a2c3921d7c30ff059eeb37ac67e57153f25c3c4449f33deb132df76b6a",
-          "01_PRINT_300ppi.png": "2475c72509b12032800c183afa1763275f610e60ef82069ea20ebe7e6101a97e",
-          "03_CUT_ONLY.pdf": "17656b834c2179255edd0f716c1c8e56969cf3bd7552707bb8a3f02af48ed0ce",
-          "04_WHITE_INK_MASK.pdf": "04229451d39001919b78865fe06dd21f913ac6351ce90219d1c69437998f76f5",
+          "03_CUT_ONLY.svg": "bf440913c8e91cea37724644773240b256a9786c1cac3f08e6c78cd0fe03d41b",
+          "validation.json": "5cddf6cfd072971d035a396e07ad403904cd41b2e627873c5a93f63b74170d09",
+          "README.md": "01cfb7ded3212600439c4c42074245cd8cbb167d977766556df7a3b0e67722ab",
+          "01_PRINT.pdf": "d667af0955bd2afde63ec90cc23d2b1fffb1d5628522e886aa90fe034af167e3",
+          "01_PRINT_300ppi.png": "ec32e312fba3ad8c1b6bb160ebccb4489737c70c32dde54b5629986f9317deb5",
+          "03_CUT_ONLY.pdf": "1e77d3bf94f960c3b98de1d7a97bab3f8a745f79b361b534df9de88269f0649a",
+          "04_WHITE_INK_MASK.pdf": "7ae4b40516b5a60b98cfd9d80c76c7ded5b5c7b390dac08f6fbb3cec195db18b",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "e2ac9e198d2adbb6a7c600b9ff1032de0b5c25b6937fe3b8768cbf5eaa0876ab",
-          "02_MASTER.vectorcraft": "fb69fda0e931f7c79727396cb95a32bc4492e2648a515bd5c9832ba5d1a0ac34",
-          "02_MASTER.pdf": "2c14c2cf67a64fea32522266dc20af199508f1e5de62cd633910b0669badd87b",
-          "PREVIEW_NOT_FOR_CUT.pdf": "c468c0cdb1b4bdbcb027416b27a5d49f8cbc388bdb65128c93a52d24315c9329",
-          "preview.png": "12d7ce4a8eed8d42ffbaabd76a3e009454e4806c58d2917c6bf637901f39164f",
-          "cut_detail.png": "255c285ead6ae044ee7ab393928509604d8382e120c4f0f8513aa08af0c5d801"
+          "02_MASTER.ai": "96e86bb56e0403e06fde6bdfb9471ba2a81172e8eb594b23ceac7ffdaded724f",
+          "02_MASTER.vectorcraft": "eb7fdd8fbd3eba7ddaf1b12aad6e9058e34e40814a7562d4792505b75ad59b92",
+          "02_MASTER.pdf": "7dec703fe0842d29ab8b27c08ad69b4b6e5c1be7c619b139699ab7ea710a6c3c",
+          "PREVIEW_NOT_FOR_CUT.pdf": "9f1949e809453282ab54dbda7c01645555bdd3a732e931a50f208b037a2191df",
+          "preview.png": "1503f5a500f97336d4f30ca502d23144c269d4b1705122284d4f4b308211f53a",
+          "cut_detail.png": "d3d4ab223af8608df1858151e34e8b58134a09ef22715ddb1ce8d349d33822a9"
         }
       },
       {
@@ -709,28 +779,28 @@
           "03_CUT_ONLY.svg": "c3cea9662d0dc48db832d6f7e10d5d175a07d46ed87475865227617ebba1961a",
           "validation.json": "b9c5dad49bb871156c6867c950f5cdca0ad4cc7ffca14e0e44cff00292bb6a2b",
           "README.md": "63e35891d34b1af63ae73a622c025a315ab787d7705623bda48698f135a3af63",
-          "01_PRINT.pdf": "166baa9d31bf5f99e4b61c51d539542622049a5ff48956ab5701f89afe8a6e80",
+          "01_PRINT.pdf": "7da73eb0367f4f843b1898731eeec13c37ca8d51a250e71abeae910e18fb4c6b",
           "01_PRINT_300ppi.png": "76be818f9eacc63bcf8f0d182be5e237434a7cb6b2d6f569f6466e9a09dd3995",
-          "03_CUT_ONLY.pdf": "4984393832f0eb9b01c746f42d801e42e6cfe6b37f930f9cb26d804b3348e447",
-          "04_WHITE_INK_MASK.pdf": "eeea47bae6f7e8bdf8d23a57282f90f21edc802bee3be3fbe8f04a4787874967",
+          "03_CUT_ONLY.pdf": "2eee1cd11f6974007a76b2322069c018e912f7da1b13da9a9af2be23dd710c00",
+          "04_WHITE_INK_MASK.pdf": "834a8ed58495d55988cb10666b3332eb4874049b47463751e636d2c14c1870c5",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "cfa15663eea7ba354a6c7b3c40b0ab05b7966cd11951a328b148e936a49210c1",
-          "02_MASTER.vectorcraft": "0f21b90e2d4b2a2ebc312108fdbabeed671c61265ed7cbbc1f3e339f47f81c0c",
-          "02_MASTER.pdf": "c9756d190a2915172801ec7fdf5a695bb7bdd3470887a0e324242ddc1452df82",
-          "PREVIEW_NOT_FOR_CUT.pdf": "5c04945166de52228e110e6a54f354ab0be2d21d68c7fe109fe615997603715a",
+          "02_MASTER.ai": "d785e88425d9fe957cdfe47ca183f60b356ea22516f415a9db891446daeaef03",
+          "02_MASTER.vectorcraft": "251e0b274613369705e14d791d815c2012f99627d8fa32f4e466a59a5c9bd386",
+          "02_MASTER.pdf": "12e1267a295d1aca35a776a7a6d32725679fae0b38b418aeff70b1677b086cd9",
+          "PREVIEW_NOT_FOR_CUT.pdf": "5eda7a2c560ebaa493935765c7f22df3686291e955422e16d47f893b7276eae5",
           "preview.png": "58eb1da635527737893faa187bdb95599289d242bc55cdd7bd55c145737a4640",
           "cut_detail.png": "ddebaa35d598a50350fafdab425b592fb019aac9b86405454285caf8f9a8646c"
         }
       },
       {
         "folder": "a3_release/10_combined/5T/sheet_02",
-        "pieces": 6,
-        "contours": 8,
+        "pieces": 14,
+        "contours": 26,
         "max_export_deviation_mm": {
           "03_CUT_ONLY.pdf": 0.0005667162503715072,
           "02_MASTER.pdf": 0.0005667162503715072,
-          "02_MASTER.ai": 0.0005667162503715072,
-          "02_MASTER.vectorcraft": 0.0005667162503715072
+          "02_MASTER.ai": 0.00074709850345458,
+          "02_MASTER.vectorcraft": 0.00074709850345458
         },
         "png": [
           {
@@ -749,72 +819,168 @@
           }
         ],
         "sha256": {
-          "03_CUT_ONLY.svg": "12e3e0ff0cf9483a5f627a4a8612e98e9b5a0bf0c8df90520a2f81082741f653",
-          "validation.json": "d9d1e6687a29bfe985d8fd6820769cb3e81ac97c9b7d001627359e61dadd26a0",
-          "README.md": "2c8edac93281ab9e771d9e3c84e0478bbd71191bd883fe558202eb771d28fa65",
-          "01_PRINT.pdf": "a4d84918011b31ade57feabc372ca4ecb040751fc7d1780f685af099407c4b1b",
-          "01_PRINT_300ppi.png": "2ee9989c89e74f8d3277a4680958ebf4ff9956e9babd12e2f87a9b68cdbdd829",
-          "03_CUT_ONLY.pdf": "dd803467794083801affbba1a3b1860da77fe9ad93a1056bcae45eeeb2307bc3",
-          "04_WHITE_INK_MASK.pdf": "8026a742bbdf3d03c6142312c541a307c74c93070621b10c3dddd865217b3097",
+          "03_CUT_ONLY.svg": "76507fcaf49c94521bd2f9b2675070a463342028bffe8ecfe49ec7441cf569b0",
+          "validation.json": "345f8e16a62e045cb316dcd019b0076ada677d40fdddc713e654044a838abf10",
+          "README.md": "1d3a6a9cd539e3c2f3d9118de57a8d492d8036d83adaefd94878952f21e95af1",
+          "01_PRINT.pdf": "336cba6bd571f384b818243ac2e3417a35fd23688e01acfd29549447be58cdeb",
+          "01_PRINT_300ppi.png": "f2d943fe528b5cc017c5712588975293640f9d86860f4c018a9609d1340c7511",
+          "03_CUT_ONLY.pdf": "4ee111ca092a3c6005f9927f1da5e45f50df50c148f3ff5a17444b8351b381ce",
+          "04_WHITE_INK_MASK.pdf": "a6d7be8ef4ff54480bbb4d7ad3c0a845f8272ecffe7d341e17314b230a88556a",
           "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
-          "02_MASTER.ai": "1a5c8f1c129ae882a34a93e0c6a190a5179d4694b31b826e14ca10176b353c7c",
-          "02_MASTER.vectorcraft": "5228ceb28adeda641965aaac8c6d6efaeecd69c21692c3ef80c5ae9fba3ee48b",
-          "02_MASTER.pdf": "c770460418426a87c27008f470a1d17af0521d276fe6e406d291195017cac881",
-          "PREVIEW_NOT_FOR_CUT.pdf": "cb4c0c4e3e19a972bba430deab01a06464500f9daebe59fd9aef72d45c3dd41f",
-          "preview.png": "d8656f42cdb3bfa301cf575a99b90882295613240d15000b5b112446aaaf0ea1",
-          "cut_detail.png": "d211eaf722d6d7875c322b6c7fb1d9f42437b82a674a63f69c6d3abadfd5741a"
+          "02_MASTER.ai": "c224ec0e874d4affd3712f9b45d16610c1d35384a5a30bcd2564c7e8cf601a24",
+          "02_MASTER.vectorcraft": "63d4ba09d3ea6900238128e52e390b5bf2d6f08799c3e852ef0dd84c606ab122",
+          "02_MASTER.pdf": "fb6b9ef02d817de30f6501907ada9acc83017c9679c9c5800351d4095c3560b1",
+          "PREVIEW_NOT_FOR_CUT.pdf": "ad370ede0c75cd0104a3d9b84eac8059b6d3365b879dbbbaa5f6a59518686de9",
+          "preview.png": "c0efd65525dd82444ca02570a360862352d7784a947d510d4cdfaba5c93621b5",
+          "cut_detail.png": "62d436bad399665f28cad5279bffabab4827734305b0044172ac9339eddabcb5"
+        }
+      },
+      {
+        "folder": "a3_release/11_amd_stand/3T/sheet_01",
+        "pieces": 8,
+        "contours": 18,
+        "max_export_deviation_mm": {
+          "03_CUT_ONLY.pdf": 1.3441726105834791e-05,
+          "02_MASTER.pdf": 1.3441726105834791e-05,
+          "02_MASTER.ai": 0.0007484032403141913,
+          "02_MASTER.vectorcraft": 0.0007484032403141913
+        },
+        "png": [
+          {
+            "file": "a3_release/11_amd_stand/3T/sheet_01/01_PRINT_300ppi.png",
+            "pixels": [
+              4961,
+              3508
+            ]
+          },
+          {
+            "file": "a3_release/11_amd_stand/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+            "pixels": [
+              4961,
+              3508
+            ]
+          }
+        ],
+        "sha256": {
+          "03_CUT_ONLY.svg": "d40d441d38fed313b82c7fa4e7849f7ce5e2dfe300dfef0ded9d51ad495c6a37",
+          "validation.json": "81242115b1bcf085d1bc684230e3eca6b02ce180bb1bb2d3e5db4a2352addc63",
+          "README.md": "ab7cc41662c907718d67e4685f42d87eb7f93cdf7bab3fe17db1833732a8a37c",
+          "01_PRINT.pdf": "5a7b45ef3a19d92e7b0951c8c6a3113aa64f99ad0cc5f79a228b6abece806498",
+          "01_PRINT_300ppi.png": "786429df841854bb92463ccaddf2e39591b93047740051534f2f6f518cad3937",
+          "03_CUT_ONLY.pdf": "875ae039ba17a3a51dee1858829e07281ee7d92673e9f0cad99e48a232ade952",
+          "04_WHITE_INK_MASK.pdf": "83929b1f030fdc1f349e6114d7ed31225c9630538ac97bf7cdad5e9b939bae01",
+          "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+          "02_MASTER.ai": "45d379df42718e95655c6de8aee6421d1a8419977fc23ba766ec2dc925c1ece1",
+          "02_MASTER.vectorcraft": "be388dc83179a13bbdff2f1b7a90e136a6e729e0677c4f134770417343c056a0",
+          "02_MASTER.pdf": "683767923ec0e518d410b9a42091ee911564e76d5de685c49ef933291caec988",
+          "PREVIEW_NOT_FOR_CUT.pdf": "697833faf2358e2cc397aa027de0cbbda5a912765bdadd590b3d82e537552b89",
+          "preview.png": "08e151196ad14ed27d5144960cb6cafe91e3f248a078853dfda8b7becad29763",
+          "cut_detail.png": "4ac79209255ccaa7f1d700755a4b9cac9ab76dd5194a51a0849cc2b274d7a7b9"
+        }
+      },
+      {
+        "folder": "a3_release/11_amd_stand/5T/sheet_01",
+        "pieces": 8,
+        "contours": 18,
+        "max_export_deviation_mm": {
+          "03_CUT_ONLY.pdf": 9.929753283129429e-06,
+          "02_MASTER.pdf": 9.929753283129429e-06,
+          "02_MASTER.ai": 0.0007484032403141913,
+          "02_MASTER.vectorcraft": 0.0007484032403141913
+        },
+        "png": [
+          {
+            "file": "a3_release/11_amd_stand/5T/sheet_01/01_PRINT_300ppi.png",
+            "pixels": [
+              4961,
+              3508
+            ]
+          },
+          {
+            "file": "a3_release/11_amd_stand/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+            "pixels": [
+              4961,
+              3508
+            ]
+          }
+        ],
+        "sha256": {
+          "03_CUT_ONLY.svg": "9f8a7b2a08f5eba99c0f41707e4d495d041abd8561e6e90713f84f5a04885141",
+          "validation.json": "46ab0f4b15b6da791a1857d2183076e00680367eca20f95a1ef5d544311963cc",
+          "README.md": "ab7cc41662c907718d67e4685f42d87eb7f93cdf7bab3fe17db1833732a8a37c",
+          "01_PRINT.pdf": "ec70b3c7a66ece47afd287407cbfdca7e45e3c2e0c7351cd10068d5a54c87236",
+          "01_PRINT_300ppi.png": "97b27010e7fc937e50abe355e03ef9d88514d9744a3ee1c42054903e9f67edea",
+          "03_CUT_ONLY.pdf": "1500996dc235aeb83a78c9854caea39525a46bc6fa29937db6595be200a5d848",
+          "04_WHITE_INK_MASK.pdf": "6a1576172a050751d0607d96ea09e03355444048eb056736a47078b168d2c6dc",
+          "04_WHITE_INK_MASK_300ppi.png": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9",
+          "02_MASTER.ai": "24f03e41d7313cddbb92fac89be3d2483fd52951a89ebdf6d1f74e7b47b6e46e",
+          "02_MASTER.vectorcraft": "9b345e29280a078dec4dd28af87424757585221fd404ae4c1d19fdbf3449fcad",
+          "02_MASTER.pdf": "dd9f4dc7ecac0f07c5a117f46f2f51a2f20c2e906b657c358c0ce27ea09b0f08",
+          "PREVIEW_NOT_FOR_CUT.pdf": "925b36426a8ea4e71ad2e7f99bb2aef9c66142e26e18d5a4fbba5f4afad4f8b8",
+          "preview.png": "75048c62fd7ad4d16444067fb6dcd08930a5ee7b4b21cf95946edfa4d0e1e0e5",
+          "cut_detail.png": "235eea8101559ceb406aa0f54fc68f1bc996662698429c6a72f6ed67f2204e07"
         }
       }
     ],
     "packages": [
       {
         "file": "a3_release/07_len_origin_3T_A3.zip",
-        "bytes": 13339536,
-        "sha256": "ad195aea3107221231ff53fc4abd8f843fdf859c93281d663a1d817a34f1b065"
+        "bytes": 13339584,
+        "sha256": "087bf9f7a5b3da974e022e22ef1d4ccbb51d1feb2ef8db0578cfdc99a43a384e"
       },
       {
         "file": "a3_release/07_len_origin_5T_A3.zip",
-        "bytes": 13284739,
-        "sha256": "0b784e8e5453c20a945d892b9f3af3c097605c5a2c5726b220cab6b922f8c3ca"
+        "bytes": 13284787,
+        "sha256": "df1c17656bf82f45b6a59790750da4030bc2f612734b6feb4580a54a36b63fa6"
       },
       {
         "file": "a3_release/08_sooplin_3T_A3.zip",
-        "bytes": 13450206,
-        "sha256": "b001eb801e7bb8e4694e87e0aa27cda9eac4f76a7ecae334ff88938e0b97b0b4"
+        "bytes": 13450256,
+        "sha256": "4a00eb9d2e2eeafb3fcaa21964753ea3aeb1801760195f6ad7dd1bd5d819e584"
       },
       {
         "file": "a3_release/08_sooplin_5T_A3.zip",
-        "bytes": 12961250,
-        "sha256": "adb7aded22f5c340f2efd06a81d38c4e69bf1f2ec96efda737078e4863853e38"
+        "bytes": 12961302,
+        "sha256": "cf1b67a5a0d82a82ebc5f837e78e23d63da276c48675d62332a98029e165e7f1"
       },
       {
         "file": "a3_release/09_gachon_gil_3T_A3.zip",
-        "bytes": 1858192,
-        "sha256": "74a4c9ee14bf0958fce9b61ebeb799af93bb111228e50c8422122cd22ff5c789"
+        "bytes": 1858241,
+        "sha256": "074ece0a400302f5448da77e8cc6e77984a077b28f12c21598fa17d25490c42f"
       },
       {
         "file": "a3_release/09_gachon_gil_5T_A3.zip",
-        "bytes": 1855883,
-        "sha256": "51231a121a4dc19ed09915f20cdd06a0a94c11c7512f46b5401e46f97d3a68d0"
+        "bytes": 1855931,
+        "sha256": "6b7eb39e91f444e00772a5017d5d4ffc9a92b3976a13814235615fda9ae18401"
       },
       {
         "file": "a3_release/10_combined_3T_A3.zip",
-        "bytes": 26912554,
-        "sha256": "db1142e09a28122985ee686c944645227b132275bd305e3d49cedf4a5fc758ea"
+        "bytes": 30972785,
+        "sha256": "0bc8b247c08edf4991dccb8866f20313da3df45ab1ce6cf4a1e3bdf3a1f233cb"
       },
       {
         "file": "a3_release/10_combined_5T_A3.zip",
-        "bytes": 26714596,
-        "sha256": "32ff7a89a49649c63163f8518b32120938b32f7ee8e971f8446624c857cd30c8"
+        "bytes": 30702351,
+        "sha256": "613f9cc2721d3c369e170d7e403465eac0bc180f12545fa5394709ded8bba3d6"
+      },
+      {
+        "file": "a3_release/11_amd_stand_3T_A3.zip",
+        "bytes": 3866143,
+        "sha256": "2105a781c06898aa3c3f002a114e32dfcb5529bd04939fbf6b1d862f96626ad5"
+      },
+      {
+        "file": "a3_release/11_amd_stand_5T_A3.zip",
+        "bytes": 3848828,
+        "sha256": "00b8900d382aff08824ef618a79608d2c29ea7aa7bf9dd88d6123236a873ce88"
       }
     ],
     "errors": [],
     "selected_thickness": "3T",
     "combined_minimum_sheet_proof": {
       "3T": {
-        "net_material_area_mm2": 111084.05110109715,
+        "net_material_area_mm2": 166138.0502194417,
         "single_A3_area_mm2": 124740,
-        "half_gap_footprint_mm2": 122024.64452248235,
+        "half_gap_footprint_mm2": 181807.70957824498,
         "usable_area_mm2": 113524,
         "usable_area_with_half_gap_mm2": 115588,
         "area_lower_bound_sheets": 2,
@@ -822,9 +988,9 @@
         "optimal_sheet_count_proven": true
       },
       "5T": {
-        "net_material_area_mm2": 111116.70447704878,
+        "net_material_area_mm2": 166186.50198087358,
         "single_A3_area_mm2": 124740,
-        "half_gap_footprint_mm2": 122900.75589509662,
+        "half_gap_footprint_mm2": 183103.82133876666,
         "usable_area_mm2": 113524,
         "usable_area_with_half_gap_mm2": 115588,
         "area_lower_bound_sheets": 2,
@@ -844,243 +1010,291 @@
   "rendered_pdf_and_ai_pages": [
     {
       "file": "a3_release/07_len_origin/3T/sheet_01/01_PRINT.pdf",
-      "sha256": "106cb051693615ef07d7279c63079fabc93ad60a91bd06610101280a09afdb46"
+      "sha256": "706ac44c3a6f6670e117b814d2956ece9c49340cffff9f6e66c255075e0ecb96"
     },
     {
       "file": "a3_release/07_len_origin/3T/sheet_01/02_MASTER.ai",
-      "sha256": "213b9c731c8c2965a7c79c39ff0e35007a6a9ecc7c9fcfec73ab67b96105b9d6"
+      "sha256": "37a3c9b45ae2a8b2adfb72bf32641603f413636363e729ad73dc2d0381aa0386"
     },
     {
       "file": "a3_release/07_len_origin/3T/sheet_01/02_MASTER.pdf",
-      "sha256": "fa194ee6315f5e32ceb2d3d729382a69a92cd90ee373cec9ebdabc95c09777ea"
+      "sha256": "6e51917bec302fcaacb8eaa6388947d9cf1230d6dc94a57c864b2189f9575a18"
     },
     {
       "file": "a3_release/07_len_origin/3T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "de44dd21e3cf71d71cc3babeccde4dfdeb1c18827e70aee9359954a86eb1f406"
+      "sha256": "d61a4f396229fdbca306f90efb9b7e11c07eaf285a8ea5fd9f11940037dccd0b"
     },
     {
       "file": "a3_release/07_len_origin/3T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "91d09352d3a76b7e4c88a537b95759fd4fe7a4c499c003ad3a49b7ec2540c3c8"
+      "sha256": "720f9b5ccf91ca0dcf1c61b6eef57f2a79a115e089204602d500a7439e127c8f"
     },
     {
       "file": "a3_release/07_len_origin/3T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "0703b66e16a8c8045e9961203f7563c414920f66b7a2703d9f412ca82198e103"
+      "sha256": "58f2be2ceab36840d3838416044849829f76cac9464a343ad62cc6ec1ef2278a"
     },
     {
       "file": "a3_release/07_len_origin/5T/sheet_01/01_PRINT.pdf",
-      "sha256": "7641f2ee13abeec0b25beaac2533ce91c92d7b68379e91c11159ec5e64f55955"
+      "sha256": "99b098c4d8c9e59421885cd13f623abc030dc32ef8a2de1e387f6a5086101b10"
     },
     {
       "file": "a3_release/07_len_origin/5T/sheet_01/02_MASTER.ai",
-      "sha256": "d6b6c3118b6b1e4f7e02d2c703e9bb9ba20d7dd7d2514a950461f58a46fe51fa"
+      "sha256": "53407bcf6fd2ae519cc83b3aec4f255d269ea7a10f978a1a1d0c9aaf130ea0f5"
     },
     {
       "file": "a3_release/07_len_origin/5T/sheet_01/02_MASTER.pdf",
-      "sha256": "d6e8dc353cb99cb2bfae663a46d1c5a0d26f565c78f2a96bf3a1b33e71bc6766"
+      "sha256": "05497f8edce659e3229ca9ccdf46d086df51d9582e328b04ea407dec6395f8ef"
     },
     {
       "file": "a3_release/07_len_origin/5T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "0c3c5ce37f67363a23a2c78411babb3b4f0dabeb7d99d4905c2c22b783c5cc6b"
+      "sha256": "9eb85a2deb2de2a902cb75f9523cc0413fbb40cc7cedf7a347b68546eb8aa555"
     },
     {
       "file": "a3_release/07_len_origin/5T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "9e8e4d3a582256f0c822c3f0e85d03882198bdc93359b9796bfbd0d61ae31512"
+      "sha256": "f88baa67481f0696b7eb431ce6ea92bb26a4f13176135a28147f46a915a01add"
     },
     {
       "file": "a3_release/07_len_origin/5T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "9dd876231ad9e9bc1a0922b0de8c4f777c3fb39ede4e5b30733a1c3d040eed6f"
+      "sha256": "a337115ab166a9d6106a9039cd6e973bd1a4a75dbd459fb0e71a10eba666d6b9"
     },
     {
       "file": "a3_release/08_sooplin/3T/sheet_01/01_PRINT.pdf",
-      "sha256": "17959c75d345c46fbd0754eb41ad64e5a7078469707f7ef5d62041dc8a5ad1b5"
+      "sha256": "a10806fffbd46282b7db61d2d760ff0a8aa9705514a8965f4ec0c1b0913a1cc4"
     },
     {
       "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.ai",
-      "sha256": "963f896b4d3b2230396e46a3d2279e853d5cb94ca4dbf347fa49674c6a443b37"
+      "sha256": "624ad9f4717b66f74cac8764ea6b0a2f74de4599d599f7a6d7d90dc86d5900f8"
     },
     {
       "file": "a3_release/08_sooplin/3T/sheet_01/02_MASTER.pdf",
-      "sha256": "3c935ee1e3e038d190fd77afdbbaed251c05dce4dae4a79cb89c2e5b7cef9c5c"
+      "sha256": "bc935ce9656aed152e38f9e004ce95d291ce484e4c44f49a9a1cf8b490104cb6"
     },
     {
       "file": "a3_release/08_sooplin/3T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "451407b5754870956c82b1a42a79aecf1bd70fc8e52282252c51625fc22c966b"
+      "sha256": "1531afe8025122431dbd762228e50496e92c2f66c89dd7a99b5b07af2d381574"
     },
     {
       "file": "a3_release/08_sooplin/3T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "1ea34aa81a4604e1202b064f16660bb620756c71eb7ca413ffda0012fc7b1695"
+      "sha256": "a8b5f6b74517463fbd34c0f7c51b16795403e1ac0ec68c50b13fad3787a3b4b9"
     },
     {
       "file": "a3_release/08_sooplin/3T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "b3642b7d052de403bc453c7e87f53bea19cd154558a20f2f98e026b474c1cdf4"
+      "sha256": "dbcb1797cf2b9d8afc593201adb54b9893538b27a242840f5c114413d84badf3"
     },
     {
       "file": "a3_release/08_sooplin/5T/sheet_01/01_PRINT.pdf",
-      "sha256": "e209904a6ab196cb026e3c79ee5e6c889301acb95e58ee116c46a1eb1663d71b"
+      "sha256": "cc9e3d4544d0962dea984e1456fc7f516ac2f5dc5305be7c570f70f772f64811"
     },
     {
       "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.ai",
-      "sha256": "e8b688fc76b885fc08258ada9156e6f4f3bdba4ebdd6cc362434e76b3e568c21"
+      "sha256": "753c77d0ca8fa4cf571e1f7c25db08c50cf4f8522b8bae0e3b47d4bf92ee4d6b"
     },
     {
       "file": "a3_release/08_sooplin/5T/sheet_01/02_MASTER.pdf",
-      "sha256": "f697c275f613e3d6e32c43f600b76e627d142924c8a4dd378c4f216e55e27b4e"
+      "sha256": "b46cdb4cd74b5f52287976786f058d09a238b20291c85acefb57e0567d8b55ac"
     },
     {
       "file": "a3_release/08_sooplin/5T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "35db98645b8cfffc92a145d4103440e23f59e2b4d082aedf751fe6c2450aa36d"
+      "sha256": "c58fca4df12b9f89410f8ab6685d99f3746026d9560d7ebbacf2a9a9c7600dde"
     },
     {
       "file": "a3_release/08_sooplin/5T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "0f8aa6f2f0266172f85c436a1133fa8840cac9e94985f79d58b3a8d4cc5b61c2"
+      "sha256": "967c92cbc026a11440c2faa8c2339f00d8092ca9daf950fc771a9e39539f5b5b"
     },
     {
       "file": "a3_release/08_sooplin/5T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "d9ffaaaca2169b04b1be7b221a005a5aa3107c1f601429fb9231e8d66d87fdfe"
+      "sha256": "86bd091a8074a07b91b7f06c563fbf7fd6788397f163cdeefa700c78aada400b"
     },
     {
       "file": "a3_release/09_gachon_gil/3T/sheet_01/01_PRINT.pdf",
-      "sha256": "c8694110816925ac0d746136d621111560db52a75a887d2731c546a0dea051ad"
+      "sha256": "92a93cb14ca430127cd21b2f478bad514a55a43c30dc0429cb1a31c5eee2e8ae"
     },
     {
       "file": "a3_release/09_gachon_gil/3T/sheet_01/02_MASTER.ai",
-      "sha256": "8bf2f94dbb010d91532a94ce131e78e6df952d877d3bba22c31d595761b995ef"
+      "sha256": "ee564edda4f0af2932587672849a038b5d8c5a35a652f25d15ccd180ee624067"
     },
     {
       "file": "a3_release/09_gachon_gil/3T/sheet_01/02_MASTER.pdf",
-      "sha256": "10f6e3b8840fef5f7ecb94501ba071fd2858643aa1de74de9e9d6bfa57fb4c9c"
+      "sha256": "fc2042fbd5530fb5787f157681524a7d933fa0cac3c5a7ed0ccb70086a532f05"
     },
     {
       "file": "a3_release/09_gachon_gil/3T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "3c58a535a6be3879a9dcce4fe1481b6a6b967e70185a3002deb3b83d3107f458"
+      "sha256": "a904e4d1db85db8b8a5de4a6c78ffd4122eda09f46036f724aa50ca80bb24665"
     },
     {
       "file": "a3_release/09_gachon_gil/3T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "22b6737dc21f4fcf4037e8a29a22d7dfa5fb1a2b015cc4fa7ada08bdf5f75ad6"
+      "sha256": "c3cfb93bb191131ec8222798a6844ed6a8eee121bed30fcce78028f5e62c3b30"
     },
     {
       "file": "a3_release/09_gachon_gil/3T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "972acdb31cd8a08db3e19fb8badc81d3ac2185c3c75dcb91e959f1d97f69db68"
+      "sha256": "372a15609ec7036cec7785dfe59c123859c9e7cd5a1befefbe7646d7404464b4"
     },
     {
       "file": "a3_release/09_gachon_gil/5T/sheet_01/01_PRINT.pdf",
-      "sha256": "73266ef21a8f3b4a3c0a8f96998d0cb5b895bb6dd54009b82c12325c7e2b8a12"
+      "sha256": "a78647682039bb2340574f11c97eb1f0a2519845349338849be8e71f9679ba47"
     },
     {
       "file": "a3_release/09_gachon_gil/5T/sheet_01/02_MASTER.ai",
-      "sha256": "3949d3ab97faf838a2e6f86b8156cda9a6004654d125c70d607c4f2eba42fa55"
+      "sha256": "134ec8313a4b853e68616ba38371bb6426d2d7f17233b39b81b509f7138cd6ea"
     },
     {
       "file": "a3_release/09_gachon_gil/5T/sheet_01/02_MASTER.pdf",
-      "sha256": "f04bb71ffe55eb43665677f0f93c0dd6727422492fcf740b585457b181d690b7"
+      "sha256": "8cf5d44e63f8a79b950da1e39bd05bf05bcba81ab05b7816fc12e5eb7eb0d595"
     },
     {
       "file": "a3_release/09_gachon_gil/5T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "8fd2501526fa309a71bcbdb612e783db8426f6ad93e6c28076dc6c946895a2fb"
+      "sha256": "716b5746824426fa935bf207dcccbec99c68ae200b14413883ca36bdf0a13779"
     },
     {
       "file": "a3_release/09_gachon_gil/5T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "e37a2ae220f3eb33e717b5a1314b2559d6926a89378bbdae2f6d184083d1caa4"
+      "sha256": "5acd21ab0d206743cb4a8004ee4f45e6bc75e863bf73f7ed963075a9fa7b4659"
     },
     {
       "file": "a3_release/09_gachon_gil/5T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "602b58347842c2613981d9ab8dc895dfa680c64c683b1d4a28dcd7fce8be9a07"
+      "sha256": "c290b5bd49ce49727c1f84e20afbca081459b3b84fb09b22e4ca15cfadd13a22"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_01/01_PRINT.pdf",
-      "sha256": "39ee131f6c00b14d1fcf53e542b869e25c7e628950c27b8eba4f2e9abab81430"
+      "sha256": "16063e646952c06c698a1608d8b9727b5fa78394fb260920f40d790a893e7fcb"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_01/02_MASTER.ai",
-      "sha256": "58f33393ab1be6bc7f63fb2af8e703ea70654a09fa4ce63f438e4e8be1023be0"
+      "sha256": "36ea88617ec88450a6efa683306600109306c10a6572aa8fc29b59a9e56019ad"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_01/02_MASTER.pdf",
-      "sha256": "78fc5a4d965f48a2efc53f95f40b8847ecc592c3af627c89642d56e43f1caa37"
+      "sha256": "e635382ac7fdeaac37fd564bd48fd51198adc5d54c1b9e03349dc07c264ece3d"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "c13243c3e275bfdebae364adaf1f9bfdd8847c41cc04f2b91a57f886b9310417"
+      "sha256": "b86accb31f8b8e984fc3f644901b3736e6a3c8ad0db60ecedd9507a7e58eee64"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "c797a7c909b1ee7e5349bfd51fd51e61ee2bbad65f3fd58e0699a9fa47c5d8b9"
+      "sha256": "53fa9e1bf121ce1e51c44931ca2e48f88ffe2f9b890456f37cdd22d7cf4c3021"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "1e2f4f2f008a713a98367728f471b46819f49dff5813a02056355cf3d54a37b7"
+      "sha256": "79bb2d66589a998fb25b62713330555e9f575909dd8df8f670baeb7b4916b665"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/01_PRINT.pdf",
-      "sha256": "bcd441a2c3921d7c30ff059eeb37ac67e57153f25c3c4449f33deb132df76b6a"
+      "sha256": "d667af0955bd2afde63ec90cc23d2b1fffb1d5628522e886aa90fe034af167e3"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/02_MASTER.ai",
-      "sha256": "e2ac9e198d2adbb6a7c600b9ff1032de0b5c25b6937fe3b8768cbf5eaa0876ab"
+      "sha256": "96e86bb56e0403e06fde6bdfb9471ba2a81172e8eb594b23ceac7ffdaded724f"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/02_MASTER.pdf",
-      "sha256": "2c14c2cf67a64fea32522266dc20af199508f1e5de62cd633910b0669badd87b"
+      "sha256": "7dec703fe0842d29ab8b27c08ad69b4b6e5c1be7c619b139699ab7ea710a6c3c"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/03_CUT_ONLY.pdf",
-      "sha256": "17656b834c2179255edd0f716c1c8e56969cf3bd7552707bb8a3f02af48ed0ce"
+      "sha256": "1e77d3bf94f960c3b98de1d7a97bab3f8a745f79b361b534df9de88269f0649a"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/04_WHITE_INK_MASK.pdf",
-      "sha256": "04229451d39001919b78865fe06dd21f913ac6351ce90219d1c69437998f76f5"
+      "sha256": "7ae4b40516b5a60b98cfd9d80c76c7ded5b5c7b390dac08f6fbb3cec195db18b"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "c468c0cdb1b4bdbcb027416b27a5d49f8cbc388bdb65128c93a52d24315c9329"
+      "sha256": "9f1949e809453282ab54dbda7c01645555bdd3a732e931a50f208b037a2191df"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_01/01_PRINT.pdf",
-      "sha256": "166baa9d31bf5f99e4b61c51d539542622049a5ff48956ab5701f89afe8a6e80"
+      "sha256": "7da73eb0367f4f843b1898731eeec13c37ca8d51a250e71abeae910e18fb4c6b"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_01/02_MASTER.ai",
-      "sha256": "cfa15663eea7ba354a6c7b3c40b0ab05b7966cd11951a328b148e936a49210c1"
+      "sha256": "d785e88425d9fe957cdfe47ca183f60b356ea22516f415a9db891446daeaef03"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_01/02_MASTER.pdf",
-      "sha256": "c9756d190a2915172801ec7fdf5a695bb7bdd3470887a0e324242ddc1452df82"
+      "sha256": "12e1267a295d1aca35a776a7a6d32725679fae0b38b418aeff70b1677b086cd9"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_01/03_CUT_ONLY.pdf",
-      "sha256": "4984393832f0eb9b01c746f42d801e42e6cfe6b37f930f9cb26d804b3348e447"
+      "sha256": "2eee1cd11f6974007a76b2322069c018e912f7da1b13da9a9af2be23dd710c00"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_01/04_WHITE_INK_MASK.pdf",
-      "sha256": "eeea47bae6f7e8bdf8d23a57282f90f21edc802bee3be3fbe8f04a4787874967"
+      "sha256": "834a8ed58495d55988cb10666b3332eb4874049b47463751e636d2c14c1870c5"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "5c04945166de52228e110e6a54f354ab0be2d21d68c7fe109fe615997603715a"
+      "sha256": "5eda7a2c560ebaa493935765c7f22df3686291e955422e16d47f893b7276eae5"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/01_PRINT.pdf",
-      "sha256": "a4d84918011b31ade57feabc372ca4ecb040751fc7d1780f685af099407c4b1b"
+      "sha256": "336cba6bd571f384b818243ac2e3417a35fd23688e01acfd29549447be58cdeb"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/02_MASTER.ai",
-      "sha256": "1a5c8f1c129ae882a34a93e0c6a190a5179d4694b31b826e14ca10176b353c7c"
+      "sha256": "c224ec0e874d4affd3712f9b45d16610c1d35384a5a30bcd2564c7e8cf601a24"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/02_MASTER.pdf",
-      "sha256": "c770460418426a87c27008f470a1d17af0521d276fe6e406d291195017cac881"
+      "sha256": "fb6b9ef02d817de30f6501907ada9acc83017c9679c9c5800351d4095c3560b1"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/03_CUT_ONLY.pdf",
-      "sha256": "dd803467794083801affbba1a3b1860da77fe9ad93a1056bcae45eeeb2307bc3"
+      "sha256": "4ee111ca092a3c6005f9927f1da5e45f50df50c148f3ff5a17444b8351b381ce"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/04_WHITE_INK_MASK.pdf",
-      "sha256": "8026a742bbdf3d03c6142312c541a307c74c93070621b10c3dddd865217b3097"
+      "sha256": "a6d7be8ef4ff54480bbb4d7ad3c0a845f8272ecffe7d341e17314b230a88556a"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/PREVIEW_NOT_FOR_CUT.pdf",
-      "sha256": "cb4c0c4e3e19a972bba430deab01a06464500f9daebe59fd9aef72d45c3dd41f"
+      "sha256": "ad370ede0c75cd0104a3d9b84eac8059b6d3365b879dbbbaa5f6a59518686de9"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/01_PRINT.pdf",
+      "sha256": "5a7b45ef3a19d92e7b0951c8c6a3113aa64f99ad0cc5f79a228b6abece806498"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/02_MASTER.ai",
+      "sha256": "45d379df42718e95655c6de8aee6421d1a8419977fc23ba766ec2dc925c1ece1"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/02_MASTER.pdf",
+      "sha256": "683767923ec0e518d410b9a42091ee911564e76d5de685c49ef933291caec988"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/03_CUT_ONLY.pdf",
+      "sha256": "875ae039ba17a3a51dee1858829e07281ee7d92673e9f0cad99e48a232ade952"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/04_WHITE_INK_MASK.pdf",
+      "sha256": "83929b1f030fdc1f349e6114d7ed31225c9630538ac97bf7cdad5e9b939bae01"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
+      "sha256": "697833faf2358e2cc397aa027de0cbbda5a912765bdadd590b3d82e537552b89"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/01_PRINT.pdf",
+      "sha256": "ec70b3c7a66ece47afd287407cbfdca7e45e3c2e0c7351cd10068d5a54c87236"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/02_MASTER.ai",
+      "sha256": "24f03e41d7313cddbb92fac89be3d2483fd52951a89ebdf6d1f74e7b47b6e46e"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/02_MASTER.pdf",
+      "sha256": "dd9f4dc7ecac0f07c5a117f46f2f51a2f20c2e906b657c358c0ce27ea09b0f08"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/03_CUT_ONLY.pdf",
+      "sha256": "1500996dc235aeb83a78c9854caea39525a46bc6fa29937db6595be200a5d848"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/04_WHITE_INK_MASK.pdf",
+      "sha256": "6a1576172a050751d0607d96ea09e03355444048eb056736a47078b168d2c6dc"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/PREVIEW_NOT_FOR_CUT.pdf",
+      "sha256": "925b36426a8ea4e71ad2e7f99bb2aef9c66142e26e18d5a4fbba5f4afad4f8b8"
     }
   ],
   "png_files_checked": [
@@ -1198,7 +1412,7 @@
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/01_PRINT_300ppi.png",
-      "sha256": "2475c72509b12032800c183afa1763275f610e60ef82069ea20ebe7e6101a97e"
+      "sha256": "ec32e312fba3ad8c1b6bb160ebccb4489737c70c32dde54b5629986f9317deb5"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/04_WHITE_INK_MASK_300ppi.png",
@@ -1206,11 +1420,11 @@
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/cut_detail.png",
-      "sha256": "255c285ead6ae044ee7ab393928509604d8382e120c4f0f8513aa08af0c5d801"
+      "sha256": "d3d4ab223af8608df1858151e34e8b58134a09ef22715ddb1ce8d349d33822a9"
     },
     {
       "file": "a3_release/10_combined/3T/sheet_02/preview.png",
-      "sha256": "12d7ce4a8eed8d42ffbaabd76a3e009454e4806c58d2917c6bf637901f39164f"
+      "sha256": "1503f5a500f97336d4f30ca502d23144c269d4b1705122284d4f4b308211f53a"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_01/01_PRINT_300ppi.png",
@@ -1230,7 +1444,7 @@
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/01_PRINT_300ppi.png",
-      "sha256": "2ee9989c89e74f8d3277a4680958ebf4ff9956e9babd12e2f87a9b68cdbdd829"
+      "sha256": "f2d943fe528b5cc017c5712588975293640f9d86860f4c018a9609d1340c7511"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/04_WHITE_INK_MASK_300ppi.png",
@@ -1238,19 +1452,51 @@
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/cut_detail.png",
-      "sha256": "d211eaf722d6d7875c322b6c7fb1d9f42437b82a674a63f69c6d3abadfd5741a"
+      "sha256": "62d436bad399665f28cad5279bffabab4827734305b0044172ac9339eddabcb5"
     },
     {
       "file": "a3_release/10_combined/5T/sheet_02/preview.png",
-      "sha256": "d8656f42cdb3bfa301cf575a99b90882295613240d15000b5b112446aaaf0ea1"
+      "sha256": "c0efd65525dd82444ca02570a360862352d7784a947d510d4cdfaba5c93621b5"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/01_PRINT_300ppi.png",
+      "sha256": "786429df841854bb92463ccaddf2e39591b93047740051534f2f6f518cad3937"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+      "sha256": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/cut_detail.png",
+      "sha256": "4ac79209255ccaa7f1d700755a4b9cac9ab76dd5194a51a0849cc2b274d7a7b9"
+    },
+    {
+      "file": "a3_release/11_amd_stand/3T/sheet_01/preview.png",
+      "sha256": "08e151196ad14ed27d5144960cb6cafe91e3f248a078853dfda8b7becad29763"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/01_PRINT_300ppi.png",
+      "sha256": "97b27010e7fc937e50abe355e03ef9d88514d9744a3ee1c42054903e9f67edea"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/04_WHITE_INK_MASK_300ppi.png",
+      "sha256": "33f6daad5cde8807033659b2a11a40b41a145ef618d502f876a78068dd9afed9"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/cut_detail.png",
+      "sha256": "235eea8101559ceb406aa0f54fc68f1bc996662698429c6a72f6ed67f2204e07"
+    },
+    {
+      "file": "a3_release/11_amd_stand/5T/sheet_01/preview.png",
+      "sha256": "75048c62fd7ad4d16444067fb6dcd08930a5ee7b4b21cf95946edfa4d0e1e0e5"
     }
   ],
   "physical_cut_test": false,
   "coverage": {
-    "current_pages_including_thickness_alternatives": 10,
-    "current_cut_formats": 50,
-    "packages": 8,
-    "rendered_pdf_and_ai_pages": 60
+    "current_pages_including_thickness_alternatives": 12,
+    "current_cut_formats": 60,
+    "packages": 10,
+    "rendered_pdf_and_ai_pages": 72
   },
   "limitations": [
     "Software checks do not validate physical kerf, material thickness or printer registration.",

@@ -25,6 +25,8 @@ def main():
     m.update(revision=cfg['revision'],selected_thickness=cfg['selected_thickness'],test_pieces_included=False)
     write(BASE/'manifest.json',json.dumps(m,ensure_ascii=False,indent=2)+'\n')
     revs=product_revisions()
+    credits={family:'\n'+(ROOT/rev['credits']).read_text(encoding='utf-8')
+             for family,rev in revs.items() if 'credits' in rev}
     crev=cfg['combined_revision'];sheets={t:len(m['groups'][f'10_combined/{t}']) for t in cfg['thicknesses']};bound=crev['area_lower_bound_sheets']
     rows=[]
     for family,rev in revs.items():
@@ -37,7 +39,7 @@ def main():
               f', 투명 테두리 {rev["clear_border_mm"]:.1f}mm. 그림·돌기·홈 위치는 원본 크기 그대로이며 시험편은 없습니다.\n'
               f'모든 홈은 칼 폭 보정이 적용된 크기로 그려집니다: {slot_line(cfg)}.\n\n'
               f'원본 마스터: `{rev["source_dir"]}` · 빌더: `{rev["builder"]}` · 설정: `{rev["config"]}`\n\n![조립 참고](assembly.png)\n')
-        write(BASE/family/'README.md',text+'\n실물 검증 전입니다. [전체 출력 안내](../README.md)\n')
+        write(BASE/family/'README.md',text+'\n실물 검증 전입니다. [전체 출력 안내](../README.md)\n'+credits.get(family,''))
         rows.append(f'| [{rev["product"]}]({family}) | [3T]({zip_name(family+"/3T")}) · [5T]({zip_name(family+"/5T")}) | {rev["pieces"]}조각 / A3 1장 |')
     names=' · '.join(revs[f]['product'] for f in crev['families'])
     write(BASE/'10_combined'/'README.md',
@@ -46,7 +48,8 @@ def main():
         f'{names}의 모든 조각을 두께별로 한 번씩 섞어 배치했습니다. 배율 1, 조각 간격 3mm, 가장자리 8mm, 인쇄·백색·칼선은 같은 강체 변환입니다. '
         f'간격과 여백을 반영한 재료 면적의 하한이 3T {bound["3T"]}장 · 5T {bound["5T"]}장이고 실제 배치가 그 장수에 들어가므로 최소 장수입니다(`A3_VALIDATION.json`). '
         f'첫 장에 최대한 채우고 다음 장에는 나머지만 둡니다.\n'
-        f'제품별 시트의 치수·홈·돌기는 그대로이며, 홈은 제품별 시트와 같은 칼 폭 보정 크기입니다.\n\n실물 검증 전입니다. [전체 출력 안내](../README.md)\n')
+        f'제품별 시트의 치수·홈·돌기는 그대로이며, 홈은 제품별 시트와 같은 칼 폭 보정 크기입니다.\n\n실물 검증 전입니다. [전체 출력 안내](../README.md)\n'
+        + ''.join(credits.get(f,'') for f in crev['families']))
     rows.append(f'| [통합 배치](10_combined) | [3T]({zip_name("10_combined/3T")}) · [5T]({zip_name("10_combined/5T")}) | '
                 f'{cfg["current_groups"]["10_combined/3T"]}조각 / A3 {sheets["3T"]}장 |')
     write(BASE/'README.md',f'''# A3 제작 파일 · 현재 {cfg["selected_thickness"]}

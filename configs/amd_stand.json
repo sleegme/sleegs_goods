@@ -1,0 +1,82 @@
+{
+ "product": "AMD CPU Architecture Timeline Stand V1",
+ "source_pack": "assets/amd_stand",
+ "concept": "00_reference.png",
+ "output_dir": "amd_stand_v1",
+ "board_mm": [340, 310],
+ "base_mm": [254, 86],
+ "base_left_scene_mm": 1,
+ "base_slot_ink_clearance_mm": 1.5,
+ "clear_border_mm": 1.0,
+ "contour_sigma_px": 2.5,
+ "tab_width_mm": 18,
+ "tab_bottom_clearance_mm": 0.4,
+ "slot_length_mm": 18.8,
+ "slot_corner_radius_mm": 0.35,
+ "load_path_floor_mm": 12,
+ "min_feature_mm": 2.5,
+ "depth_air_mm": 0.4,
+ "same_row_clearance_mm": 2.0,
+ "presets": [
+  {"name": "3T", "part_thickness_mm": 3, "base_thickness_mm": 3, "slot_width_mm": 3},
+  {"name": "5T", "part_thickness_mm": 5, "base_thickness_mm": 5, "slot_width_mm": 5}
+ ],
+ "design_note": "Clear stepped plate: trace the original silhouette before removing black. Die crops retain colour and aspect on 44 mm clear carriers plus rim. See SOURCES.md. Rows measured from the front.",
+ "carrier_mm": 44,
+ "die_limit_mm": [40, 36],
+ "alternative_assets": [
+  {"file": "01_backplate_clear_alt.png", "status": "unused alternative", "reason": "Clear-plate look with the logo and gold traces on transparency; carries the model's semi-transparent halo (12-15 % of ink pixels at partial alpha), so it is not built. Kept for the owner's clear-vs-black decision (2026-12-17)."}
+ ],
+ "pieces": [
+  {
+   "id": "backplate", "kind": "traced", "label": "AMD back plate",
+   "file": "01_backplate.png", "source_px": [2912, 1184], "mm_per_px": 0.08448, "crop_to_alpha": true, "remove_black": true,
+   "center_scene_x_mm": 128.0, "row_mm": 76, "tabs_scene_x_mm": [40, 128, 216],
+   "board_xy_mm": [10, 10],
+   "note": "Three tabs on row 76, 10 mm from the back edge to slot centres."
+  },
+  {
+   "id": "bulldozer", "kind": "traced", "label": "BULLDOZER",
+   "file": "amd_polysilicon.jpg", "source_px": [687, 1023], "die_crop": [57, 415, 135, 511],
+   "center_scene_x_mm": 32.0, "row_mm": 24, "tabs_scene_x_mm": [32],
+   "board_xy_mm": [264, 10]
+  },
+  {
+   "id": "piledriver", "kind": "traced", "label": "PILEDRIVER",
+   "file": "amd_polysilicon.jpg", "source_px": [687, 1023], "die_crop": [140, 415, 217, 511],
+   "center_scene_x_mm": 80.0, "row_mm": 24, "tabs_scene_x_mm": [80],
+   "board_xy_mm": [264, 68]
+  },
+  {
+   "id": "steamroller", "kind": "traced", "label": "STEAMROLLER",
+   "file": "amd_polysilicon.jpg", "source_px": [687, 1023], "die_crop": [583, 442, 666, 511],
+   "center_scene_x_mm": 128.0, "row_mm": 24, "tabs_scene_x_mm": [128],
+   "board_xy_mm": [10, 123]
+  },
+  {
+   "id": "excavator", "kind": "traced", "label": "EXCAVATOR",
+   "file": "amd_polysilicon.jpg", "source_px": [687, 1023], "die_crop": [77, 559, 141, 652],
+   "center_scene_x_mm": 176.0, "row_mm": 24, "tabs_scene_x_mm": [176],
+   "board_xy_mm": [64, 123]
+  },
+  {
+   "id": "zen", "kind": "traced", "label": "ZEN",
+   "file": "zeppelin.jpg", "source_px": [1024, 448], "die_crop": [0, 0, 1024, 448],
+   "center_scene_x_mm": 224.0, "row_mm": 24, "tabs_scene_x_mm": [224],
+   "board_xy_mm": [118, 123]
+  },
+  {
+   "id": "band", "kind": "traced", "label": "timeline name band",
+   "file": "07_name_band.png", "source_px": [3072, 1024], "mm_per_px": 0.078125,
+   "crop_to_alpha": true,
+   "center_scene_x_mm": 128.0, "row_mm": 12, "tabs_scene_x_mm": [50, 206],
+   "board_xy_mm": [10, 181],
+   "note": "Black band with the gold timeline line, five dots and the five names; the raster is cropped to its alpha bounding box (the generated canvas letterboxes the strip) and centred at scene x 128 on the front row 12, two 18 mm tabs at scene x 50 / 206."
+  }
+ ],
+ "base": {
+  "file": "08_base.png", "source_px": [3072, 1024], "mm_per_px": 0.08203125,
+  "board_xy_mm": [10, 209],
+  "note": "252 x 84 mm PCB print plus 1 mm clear rim; clear ink 1.5 mm around nominal slots."
+ }
+}

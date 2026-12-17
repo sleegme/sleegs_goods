@@ -1,6 +1,6 @@
 {
- "description": "Reviewed rigid placements (rotation multiple of 15 degrees, 3 mm gap, 8 mm edge margin) for the three products and their combined sheets. Copied unchanged from dpbr_goods. 10_combined drops the Gachon-gil pieces (2026-12-16) and was re-searched front-loaded on 2026-12-17: the first sheet takes as much material as contour nesting allows, the second holds the remainder.",
- "revision": "SG-2026-12-06-v1",
+ "description": "Reviewed rigid placements (15-degree grid, 3 mm gap, 8 mm margin). Front-loaded Len + Sooplin preserved; AMD added only on page 2. Gachon-gil standalone only.",
+ "revision": "SG-2026-12-17-amd-v1",
  "groups": {
   "07_len_origin/3T": [
    {
@@ -591,6 +591,14 @@
    }
   ],
   "10_combined/3T": [
+   {"id":"amd_3T_01","x":9,"y":196,"rotation_degrees":0,"page":2,"source_bounds_mm":[10,208.99999,263.99999,295]},
+   {"id":"amd_3T_02","x":9,"y":98,"rotation_degrees":0,"page":2,"source_bounds_mm":[10,9.99993,257.8326,103.97946]},
+   {"id":"amd_3T_03","x":269,"y":98,"rotation_degrees":0,"page":2,"source_bounds_mm":[263.99999,9.99999,310.00001,58.6]},
+   {"id":"amd_3T_04","x":319,"y":98,"rotation_degrees":0,"page":2,"source_bounds_mm":[263.99999,68.00001,310.00001,116.60001]},
+   {"id":"amd_3T_05","x":269,"y":151,"rotation_degrees":0,"page":2,"source_bounds_mm":[10,123.00001,56,171.6]},
+   {"id":"amd_3T_06","x":319,"y":151,"rotation_degrees":0,"page":2,"source_bounds_mm":[64,123.00001,110,171.6]},
+   {"id":"amd_3T_07","x":269,"y":204,"rotation_degrees":0,"page":2,"source_bounds_mm":[118,123.00001,164,171.6]},
+   {"id":"amd_3T_08","x":385,"y":10,"rotation_degrees":90,"page":2,"source_bounds_mm":[10,180.99341,251.92119,195.67811]},
    {
     "id": "len_origin_3T_07",
     "x": 8.0,
@@ -840,6 +848,14 @@
    }
   ],
   "10_combined/5T": [
+   {"id":"amd_5T_01","x":135,"y":110,"rotation_degrees":0,"page":2,"source_bounds_mm":[10,208.99999,263.99999,295]},
+   {"id":"amd_5T_02","x":135,"y":10,"rotation_degrees":0,"page":2,"source_bounds_mm":[10,9.99993,257.8326,105.97947]},
+   {"id":"amd_5T_03","x":135,"y":200,"rotation_degrees":0,"page":2,"source_bounds_mm":[263.99999,9.99999,310.00001,60.6]},
+   {"id":"amd_5T_04","x":185,"y":200,"rotation_degrees":0,"page":2,"source_bounds_mm":[263.99999,68.00001,310.00001,118.6]},
+   {"id":"amd_5T_05","x":235,"y":200,"rotation_degrees":0,"page":2,"source_bounds_mm":[10,123.00001,56,173.6]},
+   {"id":"amd_5T_06","x":285,"y":200,"rotation_degrees":0,"page":2,"source_bounds_mm":[64,123.00001,110,173.6]},
+   {"id":"amd_5T_07","x":335,"y":200,"rotation_degrees":0,"page":2,"source_bounds_mm":[118,123.00001,164,173.6]},
+   {"id":"amd_5T_08","x":135,"y":255,"rotation_degrees":0,"page":2,"source_bounds_mm":[10,180.99341,251.92119,197.67811]},
    {
     "id": "len_origin_5T_01",
     "x": 8.0,
@@ -1087,6 +1103,26 @@
      232.4069812
     ]
    }
+  ],
+  "11_amd_stand/3T": [
+   {"id":"amd_3T_01","x":83,"y":110,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,208.99999,263.99999,295]},
+   {"id":"amd_3T_02","x":86,"y":10,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,9.99993,257.8326,103.97946]},
+   {"id":"amd_3T_03","x":87,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[263.99999,9.99999,310.00001,58.6]},
+   {"id":"amd_3T_04","x":137,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[263.99999,68.00001,310.00001,116.60001]},
+   {"id":"amd_3T_05","x":187,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,123.00001,56,171.6]},
+   {"id":"amd_3T_06","x":237,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[64,123.00001,110,171.6]},
+   {"id":"amd_3T_07","x":287,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[118,123.00001,164,171.6]},
+   {"id":"amd_3T_08","x":89,"y":255,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,180.99341,251.92119,195.67811]}
+  ],
+  "11_amd_stand/5T": [
+   {"id":"amd_5T_01","x":83,"y":110,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,208.99999,263.99999,295]},
+   {"id":"amd_5T_02","x":86,"y":10,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,9.99993,257.8326,105.97947]},
+   {"id":"amd_5T_03","x":87,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[263.99999,9.99999,310.00001,60.6]},
+   {"id":"amd_5T_04","x":137,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[263.99999,68.00001,310.00001,118.6]},
+   {"id":"amd_5T_05","x":187,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,123.00001,56,173.6]},
+   {"id":"amd_5T_06","x":237,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[64,123.00001,110,173.6]},
+   {"id":"amd_5T_07","x":287,"y":200,"rotation_degrees":0,"page":1,"source_bounds_mm":[118,123.00001,164,173.6]},
+   {"id":"amd_5T_08","x":89,"y":255,"rotation_degrees":0,"page":1,"source_bounds_mm":[10,180.99341,251.92119,197.67811]}
   ]
  }
 }
