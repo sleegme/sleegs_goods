@@ -49,25 +49,25 @@
     "10_combined/3T": [
       {
         "folder": "a3_release/10_combined/3T/sheet_01",
-        "pieces": 12,
-        "contours": 28
+        "pieces": 14,
+        "contours": 34
       },
       {
         "folder": "a3_release/10_combined/3T/sheet_02",
-        "pieces": 12,
-        "contours": 25
+        "pieces": 5,
+        "contours": 7
       }
     ],
     "10_combined/5T": [
       {
         "folder": "a3_release/10_combined/5T/sheet_01",
-        "pieces": 11,
-        "contours": 27
+        "pieces": 13,
+        "contours": 33
       },
       {
         "folder": "a3_release/10_combined/5T/sheet_02",
-        "pieces": 13,
-        "contours": 26
+        "pieces": 6,
+        "contours": 8
       }
     ]
   },

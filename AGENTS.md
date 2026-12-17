@@ -1,7 +1,7 @@
 # Rules for every agent working in this repository
 
 Products: Len Origin (07_len_origin), Sooplin (08_sooplin), Gachon-gil (09_gachon_gil)
-and their combined A3 sheet (10_combined). Owner: sleegme.
+and the combined A3 sheet of Len Origin + Sooplin (10_combined; Gachon-gil excluded). Owner: sleegme.
 
 ## Kerf compensation is always on
 - Product builders start with nominal mounting slots (18.8 x T, plus any declared
@@ -23,6 +23,11 @@ and their combined A3 sheet (10_combined). Owner: sleegme.
   three current products) via `laser_paths.cut_path()`.
 - Cut layer is red #FF0000 with a 0.001 mm stroke; inner holes and slots come first.
 - 3T and 5T are never mixed in one folder, group or sheet. A3 scale 1, 3 mm gap, 8 mm margin.
+- A multi-page group is front-loaded: the first sheet takes as much material as
+  contour nesting allows and later sheets hold only the remainder (`nest_pages`).
+- A one-sheet claim for a group is proven by area: the material area lower bound in
+  `verify_a3_release.py` counts each piece's outline grown by half the gap against the
+  usable area grown by the same half gap.
 - Product masters under `masters/` are sha256-pinned in `configs/a3_release.json`.
   A changed master must be rebuilt by its builder, reviewed, and re-pinned.
 - Register new assets and scripts in `configs/repository_inventory.json`

@@ -13,7 +13,7 @@ import numpy as np
 import pymupdf as fitz
 from PIL import Image
 from shapely.geometry import Polygon
-from build_a3_release import polygon_of,extract_layers,MM
+from build_a3_release import polygon_of,extract_layers,MM,GAP,MARGIN
 from slot_fit import CONFIG,len_slot_fit,product_revisions,extra_nominals
 from verify_laser_paths import contours,native_pdf,inspect_pdf
 from artifact_hash import artifact_sha256
@@ -238,15 +238,21 @@ def main(check_zips=True,check_native=True):
         if family=='10_combined':
             assert set(ids)==family_ids[t],(group,'Combined inventory changed')
             assert protected_count==family_protected[t],(group,'Combined protected originals changed')
-            # Subtract through-holes: this is physical material area, not bounding boxes.
-            material_area=0
+            # Subtract through-holes for physical material, not bounding boxes. Pieces
+            # kept GAP apart exclude disjoint half-gap envelopes, so their total area
+            # must fit the usable area grown by the same half gap.
+            material_area=0;footprint=0
             for p in parts:
-                areas=[Polygon(q).area for q in p['expected_paths']]
+                polys=[Polygon(q) for q in p['expected_paths']];areas=[q.area for q in polys]
                 material_area+=2*max(areas)-sum(areas)
-            lower_bound=math.ceil(material_area/(420*297))
+                footprint+=polys[areas.index(max(areas))].buffer(GAP/2).area
+            usable=(CONFIG['canvas_mm'][0]-2*MARGIN)*(CONFIG['canvas_mm'][1]-2*MARGIN)
+            grown=(CONFIG['canvas_mm'][0]-2*MARGIN+GAP)*(CONFIG['canvas_mm'][1]-2*MARGIN+GAP)
+            lower_bound=max(math.ceil(material_area/(420*297)),math.ceil(footprint/grown))
             assert lower_bound==len(pages)==combined['sheets'][t],(group,'combined sheet count is not the area lower bound')
             minimum_proof[t]={'net_material_area_mm2':material_area,'single_A3_area_mm2':420*297,
-                'area_lower_bound_sheets':lower_bound,'feasible_sheets':len(pages),'optimal_sheet_count_proven':True}
+                'half_gap_footprint_mm2':footprint,'usable_area_mm2':usable,'usable_area_with_half_gap_mm2':grown,
+                'area_lower_bound_sheets':lower_bound,'feasible_sheets':len(pages),'optimal_sheet_count_proven':lower_bound==len(pages)}
     packages=[]
     if check_zips:
         for group in sorted(wanted):

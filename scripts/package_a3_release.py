@@ -25,7 +25,7 @@ def main():
     m.update(revision=cfg['revision'],selected_thickness=cfg['selected_thickness'],test_pieces_included=False)
     write(BASE/'manifest.json',json.dumps(m,ensure_ascii=False,indent=2)+'\n')
     revs=product_revisions()
-    crev=cfg['combined_revision'];sheets={t:len(m['groups'][f'10_combined/{t}']) for t in cfg['thicknesses']}
+    crev=cfg['combined_revision'];sheets={t:len(m['groups'][f'10_combined/{t}']) for t in cfg['thicknesses']};bound=crev['area_lower_bound_sheets']
     rows=[]
     for family,rev in revs.items():
         shutil.copy2(source_path(rev['preview']),BASE/family/'assembly.png')
@@ -44,7 +44,8 @@ def main():
         f'# 통합 A3 · {cfg["current_groups"]["10_combined/3T"]}조각 / {sheets["3T"]}장(3T)\n\n'
         f'[3T ZIP](../{zip_name("10_combined/3T")}) · [5T 대안 ZIP](../{zip_name("10_combined/5T")})\n\n'
         f'{names}의 모든 조각을 두께별로 한 번씩 섞어 배치했습니다. 배율 1, 조각 간격 3mm, 가장자리 8mm, 인쇄·백색·칼선은 같은 강체 변환입니다. '
-        f'구멍을 뺀 재료 면적의 하한이 {sheets["3T"]}장이고 실제 배치가 그 장수에 들어가므로 최소 장수입니다(`A3_VALIDATION.json`).\n'
+        f'간격과 여백을 반영한 재료 면적의 하한이 3T {bound["3T"]}장 · 5T {bound["5T"]}장이고 실제 배치가 그 장수에 들어가므로 최소 장수입니다(`A3_VALIDATION.json`). '
+        f'첫 장에 최대한 채우고 다음 장에는 나머지만 둡니다.\n'
         f'제품별 시트의 치수·홈·돌기는 그대로이며, 홈은 제품별 시트와 같은 칼 폭 보정 크기입니다.\n\n실물 검증 전입니다. [전체 출력 안내](../README.md)\n')
     rows.append(f'| [통합 배치](10_combined) | [3T]({zip_name("10_combined/3T")}) · [5T]({zip_name("10_combined/5T")}) | '
                 f'{cfg["current_groups"]["10_combined/3T"]}조각 / A3 {sheets["3T"]}장 |')

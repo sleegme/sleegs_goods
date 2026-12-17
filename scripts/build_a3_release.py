@@ -22,7 +22,7 @@ from vector_utils import runvc, svg_doc, layer
 from pdf_layers import mark_pdf_layers
 from source_pins import source_path, verify_inputs
 from slot_fit import CONFIG, product_revisions
-from nest_contours import rotated,contour_nest
+from nest_contours import rotated,contour_nest,densest_page
 
 MM=72/25.4
 SIZE=tuple(CONFIG['canvas_mm'])
@@ -96,30 +96,17 @@ def pieces_from(cut,art,white,slug,protected_drawings=(),smooth=False):
     return result
 
 def nest_pages(pieces,trials=48,resolution=.75):
-    """Deterministic multi-page nesting: reuse the single-page contour_nest per sheet.
-
-    Pieces are dealt round-robin by descending area across ceil(material*1.35/usable)
-    sheets so each sheet mixes large and small parts at the density the single
-    mixed sheets already achieve; a sheet that cannot nest sheds its smallest
-    part into the next sheet (a standalone page only as the last resort).
-    Geometry, gap and margin rules are exactly the single-page ones.
+    """Front-loaded multi-page nesting at unchanged gap and margin: one page is tried
+    first; otherwise the earliest page takes as much material as contour nesting
+    manages and the last page holds only the remainder.
     """
-    usable=(SIZE[0]-2*MARGIN)*(SIZE[1]-2*MARGIN)
-    def material(p):
-        areas=[e['poly'].area for e in p['paths']];return 2*max(areas)-sum(areas)
-    ordered=sorted(pieces,key=lambda p:p['poly'].area,reverse=True)
-    count=max(1,math.ceil(sum(material(p) for p in ordered)*1.35/usable))
-    chunks=[[] for _ in range(count)]
-    for i,p in enumerate(ordered):chunks[i%count].append(p)
-    pages=[]
-    while chunks:
-        chunk,chunks=chunks[0],chunks[1:]
+    pages=[];rest=list(pieces)
+    while rest:
         try:
-            pages+=contour_nest(chunk,SIZE,MARGIN,GAP,trials=trials,resolution=resolution)
+            pages+=contour_nest(rest,SIZE,MARGIN,GAP,trials=trials,resolution=resolution);rest=[]
         except AssertionError:
-            if len(chunk)<=1:raise
-            shed=chunk[-1];chunk=chunk[:-1]
-            chunks=([chunk]+([[shed]+chunks[0]] if chunks else [[shed]])+chunks[1:])
+            first,rest=densest_page(rest,SIZE,MARGIN,GAP,trials=trials,resolution=resolution)
+            pages.append(first)
     return pages
 
 def shifted_poly(p,placement):

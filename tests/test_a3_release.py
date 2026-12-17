@@ -33,7 +33,7 @@ class A3PackingTests(unittest.TestCase):
             self.assertEqual(len({r['id'] for r in parts}),len(parts))
             self.assertTrue(all(r['rotation_degrees']%15==0 for r in parts))
 
-    def test_combined_group_covers_all_current_families(self):
+    def test_combined_group_covers_its_registered_families(self):
         cfg=json.loads((ROOT/'configs/a3_release.json').read_text())
         fams=cfg['combined_revision']['families']
         for t in ['3T','5T']:
@@ -45,6 +45,20 @@ class A3PackingTests(unittest.TestCase):
             self.assertEqual(len(rows[group]),cfg['current_groups'][group])
             self.assertEqual(sorted({r['page'] for r in rows[group]}),
                              list(range(1,cfg['combined_revision']['sheets'][t]+1)))
+
+    def test_densest_page_front_loads_material_and_reports_the_remainder(self):
+        import io,contextlib
+        from nest_contours import densest_page,contour_nest
+        def piece(name,w,h):
+            poly=box(0,0,w,h);return {'id':name,'bounds':poly.bounds,'poly':poly}
+        pieces=[piece(f'big{i}',150,150) for i in range(3)]+[piece(f'small{i}',30,30) for i in range(4)]
+        with contextlib.redirect_stdout(io.StringIO()):
+            page,left=densest_page(pieces,SIZE,MARGIN,GAP,trials=4)
+            second=contour_nest(left,SIZE,MARGIN,GAP,trials=2)
+        self.assertEqual(len(left),1);self.assertEqual(left[0]['poly'].area,22500)
+        self.assertEqual(len(page['placements']),6)
+        self.assertAlmostEqual(sum(p['piece']['poly'].area for p in page['placements']),48600)
+        self.assertEqual(len(second[0]['placements']),1)
 
     def test_large_source_oblique_cut_avoids_rounded_form_matrix(self):
         import pymupdf as fitz
