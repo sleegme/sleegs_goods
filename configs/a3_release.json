@@ -208,6 +208,181 @@
     "path": "output/gachon_gil_diorama_v1/3T/preview/assembly.png",
     "note": "never committed in dpbr_goods (working-tree build); pinned by sha256 only"
    }
+  },
+  {
+   "file": "masters/yun_diorama/3T/README.md",
+   "sha256": "703008588f5230f190822aa7d1c20ca0a6eb713b2892d63071875b7e03414ec5",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.001",
+   "sha256": "3abc84989d4c33c4c27b1211758ab0102f527c9de25a8ada9422169a13a2a3d3",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.002",
+   "sha256": "22874181908f240446f6d53cb1a6f089fdb1cd8e2396e3040affebf6a632b01d",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.003",
+   "sha256": "8eac369f6c7ee1740938da2277ffd4a8d87ff60c916f92e105f5c458ecea9bd2",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.004",
+   "sha256": "68bdb2debb920d1142ece3b0ae88ba99975de41a9924d64f4648165d8541a62c",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.005",
+   "sha256": "d806493bdf54d254ebf1a832cdb8dcd0257e91a2becdf46f01ccebceae526c07",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.006",
+   "sha256": "558141f9f95b9e9e0e5b70e1799f356727a3c60dbbe8237c41aa60eeb74a48d5",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.007",
+   "sha256": "f4eefeb8495633fc3d4e80a4e8d9aeed82e2cf19d5f93d84f56b06ae5f9911f0",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.008",
+   "sha256": "20e90a930f4af1e51f6fa19120db32437b88f6ac16ec70ef99faf608268141d2",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.009",
+   "sha256": "5d2db45d7b5a519a235387f00944fb32d1d5f6f180ff7eca4efe1e9f18d2768e",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.010",
+   "sha256": "54538b1ef92bbfd7948cc72d98cb247b42b34ee7af14bfb156667c57ab9f35b3",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.011",
+   "sha256": "df131b00179c5b74320648dc69665925a75ee15cf99ffa3f1ece14b4aa3bbf38",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.012",
+   "sha256": "551e4739baf867782223e48c01f7cc63c1aafa27c64dc2e876bf788361447775",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.013",
+   "sha256": "f6d33db9c56788b78cf0de584d6faa8b24c3460e3310a55a47a9f245356acf06",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.014",
+   "sha256": "7eec84bbca8118020f91c09efb07902a51b567e19c9005109db68fae4411271c",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.015",
+   "sha256": "a84e3c948986ec81a4a154ff1a127d6d8392ae4b59723d634a89c7a0137a8cbf",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.016",
+   "sha256": "558415e24b7112e5313276001b369f6ac641363606ab3e97798a2249110b54ca",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.017",
+   "sha256": "c4de8eade07b409d3ce07828717cc4fb6beb6cc3cf5319fddf48643ced4656a6",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.018",
+   "sha256": "69607bcd622a270e3063735fc1d40b77248afe6b468a0088774d33b01ed0d267",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.019",
+   "sha256": "aefe3da96d69451dce054d894773cc2dd479d4137eedcf96cb3159500ae75062",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.020",
+   "sha256": "741e00c0523e20e0ab6d866a560f5a1bc867056142eacf74a3ed7fdb9050ef6f",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.021",
+   "sha256": "4ad5d113de8f172dc27f649cbcb06c7808802b9adbc1b783123cf60e5cdd7967",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.022",
+   "sha256": "de7222677ac3894f7a881eb1d9feff06f8e5f29f59d14904b8451c80cd09d618",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.023",
+   "sha256": "18e2202179f4f6e1200c1f59274d404e426613e1386c43efb5c84c3ae60bf1d6",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
+  },
+  {
+   "file": "masters/yun_diorama/3T/yun_diorama_3T_A3.zip.024",
+   "sha256": "737077eeed5d765f5ba5a808183ea42dc0a60eaf9269553486b3fb562cd94033",
+   "origin": {
+    "note": "Yun 3T A3 artwork archive, four supplied AI sheets. Stored independently of the generated A3 release."
+   }
   }
  ],
  "len_origin_revision": {
