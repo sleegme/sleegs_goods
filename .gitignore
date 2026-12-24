@@ -3,6 +3,8 @@
 !/output/a3_release/
 /output/a3_release/*/3T/
 /output/a3_release/*/5T/
+!/output/print_delivery/
+/output/print_delivery/*/
 /tmp/
 /.venv/
 __pycache__/

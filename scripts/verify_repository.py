@@ -1,6 +1,6 @@
 """Check registered sources and pinned masters, and reject unregistered release artifacts."""
 from pathlib import Path
-import json
+import json,re
 ROOT=Path(__file__).resolve().parents[1]
 PAGE_FILES={'01_PRINT.pdf','01_PRINT_300ppi.png','02_MASTER.pdf','02_MASTER.ai',
     '02_MASTER.vectorcraft','03_CUT_ONLY.pdf','03_CUT_ONLY.svg','04_WHITE_INK_MASK.pdf',
@@ -10,6 +10,24 @@ ROOT_FILES={'README.md','LASER_PATH_AUDIT.json','RELEASE_VALIDATION.json','REPOS
 
 def product_families(config):
     return {rev['family'] for key,rev in config.items() if key.endswith('_revision') and 'family' in rev}
+
+def delivery_output_files(out):
+    root=out/'print_delivery'
+    if not root.is_dir():return set()
+    allowed=set()
+    for path in root.rglob('*'):
+        if not path.is_file():continue
+        rel=path.relative_to(out).as_posix();parts=path.relative_to(root).parts
+        if len(parts)==1 and path.suffix=='.zip':
+            allowed.add(rel);continue
+        if len(parts)!=3 or parts[0].startswith('.'):continue
+        package,sub,name=parts
+        if sub=='delivery' and (name=='README.md' or re.fullmatch(r'.+_(?:PRINT|CUT_WITH_BLUE|WHITE)\.(?:png|ai)',name)):
+            allowed.add(rel)
+        elif sub=='review' and name=='overlay.pdf':allowed.add(rel)
+        elif sub=='audit' and name=='registration.json':allowed.add(rel)
+    return allowed
+
 
 def output_inventory(out,config=None):
     """Committed release = indexes, assembly views and ZIPs; sheet folders are local build output.
@@ -25,7 +43,7 @@ def output_inventory(out,config=None):
         required.add(f'a3_release/{family}/README.md')
         if family in products:required.add(f'a3_release/{family}/assembly.png')
         required.add('a3_release/'+group.replace('/','_')+'_A3.zip')
-    allowed=required|ROOT_FILES|{'a3_release/A3_VALIDATION.json'}
+    allowed=required|ROOT_FILES|{'a3_release/A3_VALIDATION.json'}|delivery_output_files(out)
     actual={p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file()}
     for pages in manifest['groups'].values():
         for page in pages:

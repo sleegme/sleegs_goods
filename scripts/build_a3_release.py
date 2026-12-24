@@ -28,6 +28,8 @@ MM=72/25.4
 SIZE=tuple(CONFIG['canvas_mm'])
 MARGIN=CONFIG['page_margin_mm']
 GAP=CONFIG['piece_gap_mm']
+# Exported curves drift up to .002 mm from the nested polygons; new layouts keep this much room.
+EXPORT_ROOM=.01
 OUT=ROOT/'output/a3_release'
 TMP=ROOT/'tmp/a3_release'
 TMP.mkdir(parents=True,exist_ok=True)
@@ -96,16 +98,16 @@ def pieces_from(cut,art,white,slug,protected_drawings=(),smooth=False):
     return result
 
 def nest_pages(pieces,trials=48,resolution=.75):
-    """Front-loaded multi-page nesting at unchanged gap and margin: one page is tried
+    """Front-loaded multi-page nesting with EXPORT_ROOM over the gap and margin: one page is tried
     first; otherwise the earliest page takes as much material as contour nesting
     manages and the last page holds only the remainder.
     """
-    pages=[];rest=list(pieces)
+    pages=[];rest=list(pieces);margin,gap=MARGIN+EXPORT_ROOM,GAP+EXPORT_ROOM
     while rest:
         try:
-            pages+=contour_nest(rest,SIZE,MARGIN,GAP,trials=trials,resolution=resolution);rest=[]
+            pages+=contour_nest(rest,SIZE,margin,gap,trials=trials,resolution=resolution);rest=[]
         except AssertionError:
-            first,rest=densest_page(rest,SIZE,MARGIN,GAP,trials=trials,resolution=resolution)
+            first,rest=densest_page(rest,SIZE,margin,gap,trials=trials,resolution=resolution)
             pages.append(first)
     return pages
 

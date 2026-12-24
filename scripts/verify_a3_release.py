@@ -156,8 +156,10 @@ def released_zip_audit():
             slots=check_slots(group,cuts)
         records.append({'group':group,'zip':file.name,'pages':len(pages),'slots':slots})
         print(group,'zip ok, slots',slots,flush=True)
+    from print_delivery import verify_delivery_packages
+    deliveries=verify_delivery_packages()
     (tmp/'report.json').write_text(json.dumps(records,indent=2),encoding='utf-8')
-    print(json.dumps({'zips_checked':len(records),'nominal_slots':0,'errors':0}),flush=True)
+    print(json.dumps({'zips_checked':len(records),'delivery_packages':len(deliveries),'nominal_slots':0,'errors':0}),flush=True)
     return records
 
 def main(check_zips=True,check_native=True):

@@ -60,6 +60,20 @@ class A3PackingTests(unittest.TestCase):
         self.assertAlmostEqual(sum(p['piece']['poly'].area for p in page['placements']),48600)
         self.assertEqual(len(second[0]['placements']),1)
 
+    def test_new_layouts_leave_room_for_exported_curve_drift(self):
+        import io,contextlib
+        from build_a3_release import nest_pages
+        pieces=[{'id':f'p{i}','bounds':(0,0,150,150),'poly':box(0,0,150,150)} for i in range(3)]
+        with contextlib.redirect_stdout(io.StringIO()):
+            pages=nest_pages(pieces,trials=2)
+        self.assertEqual([len(p['placements']) for p in pages],[2,1])
+        for page in pages:
+            shapes=[shifted_poly(p['piece']['poly'],p) for p in page['placements']]
+            for i,shape in enumerate(shapes):
+                x0,y0,x1,y1=shape.bounds
+                self.assertGreater(min(x0,y0,SIZE[0]-x1,SIZE[1]-y1),MARGIN+.005)
+                self.assertTrue(all(shape.distance(q)>GAP+.005 for q in shapes[:i]))
+
     def test_large_source_oblique_cut_avoids_rounded_form_matrix(self):
         import pymupdf as fitz
         from build_a3_release import transformed_cut_path

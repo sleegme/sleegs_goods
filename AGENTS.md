@@ -31,6 +31,13 @@ Sooplin + AMD only. Keep all eight AMD parts on sheet 2 per thickness. Owner: sl
   usable area grown by the same half gap.
 - Product masters under `masters/` are sha256-pinned in `configs/a3_release.json`.
   A changed master must be rebuilt by its builder, reviewed, and re-pinned.
+- Print-shop delivery is built only by `scripts/print_delivery.py --revision R01`
+  from the release ZIPs. It stages per-sheet `delivery/`, `review/`, `audit/`
+  packages under `output/print_delivery/`, reopens every finished file, and writes
+  the final folder and ZIP only after `verify_print_clearance.py` and per-piece
+  master registration pass. There is no bypass. `verify_release.py` and
+  `verify_a3_release.py --zips-only` verify every delivery package; archived V1
+  A3 ZIPs are not clearance-checked.
 - Register new assets and scripts in `configs/repository_inventory.json`
   (preserved_source_assets sha256, active_source_scripts); `verify_repository.py`
   fails on unregistered files.
@@ -45,3 +52,11 @@ python scripts/verify_a3_release.py --zips-only && python scripts/verify_reposit
 ```
 CI runs the tests and the last line on every push (any branch) and pull request.
 Do not commit `tmp/` or the extracted sheet folders; release ZIPs are the deliverable.
+
+After V2 parts are regenerated, build and inspect the print-shop packages with:
+```sh
+python scripts/print_delivery.py --revision R01
+python scripts/verify_print_clearance.py output/print_delivery/10_combined_3T_S01_R01.zip
+```
+`print_delivery.py` refuses a failing sheet and leaves no final output; the
+checker also runs on a release ZIP or an extracted delivery folder.

@@ -13,11 +13,13 @@
   "nest_contours.py",
   "package_a3_release.py",
   "pdf_layers.py",
+  "print_delivery.py",
   "slot_fit.py",
   "source_pins.py",
   "vector_utils.py",
   "verify_a3_release.py",
   "verify_laser_paths.py",
+  "verify_print_clearance.py",
   "verify_release.py",
   "verify_repository.py"
  ],

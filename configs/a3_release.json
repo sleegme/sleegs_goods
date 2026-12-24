@@ -8,6 +8,12 @@
  "piece_gap_mm": 3,
  "page_margin_mm": 8,
  "reference_inset_mm": 4,
+ "print_clearance": {
+  "min_ink_to_cut_mm": 3.0,
+  "design_allowance_mm": 0.25,
+  "include_inner_cuts": true,
+  "ink_alpha_min_8bit": 1
+ },
  "scale": 1,
  "thicknesses": [
   "3T",
